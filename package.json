@@ -48,7 +48,8 @@
     "videos:verify": "node scripts/verify-video-channels.mjs",
     "videos:check": "node scripts/verify-video-channels.mjs --data",
     "videos:discover": "node scripts/verify-video-channels.mjs --search",
-    "check:videos": "node scripts/video-library-check.mjs"
+    "check:videos": "node scripts/video-library-check.mjs",
+    "check:ask-library-only": "node scripts/library-only-ask-check.mjs"
   },
   "devDependencies": {
     "playwright-core": "^1.63.0",
