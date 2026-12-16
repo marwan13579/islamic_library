@@ -13,7 +13,7 @@ function sanitizePayload(body){
 }
 function extractOutputText(data){if(typeof data?.output_text==="string"&&data.output_text.trim())return data.output_text.trim();const chunks=[];for(const item of data?.output||[]){if(item.type!=="message"||!Array.isArray(item.content))continue;for(const part of item.content){if((part.type==="output_text"||part.type==="text")&&typeof part.text==="string")chunks.push(part.text)}}return chunks.join("\n").trim()}
 function isOriginAllowed(req){const origin=req.headers.origin;if(!origin)return true;let parsed;try{parsed=new URL(origin)}catch{return false}const host=String(req.headers["x-forwarded-host"]||req.headers.host||"").split(",")[0].trim().toLowerCase();if(host&&parsed.host.toLowerCase()===host)return true;return String(process.env.ALLOWED_ORIGINS||"").split(",").map(x=>x.trim()).filter(Boolean).includes(parsed.origin)}
-function isRateLimited(req){const ip=String(req.headers["x-forwarded-for"]||"").split(",")[0].trim()||String(req.headers["x-real-ip"]||"unknown"),now=Date.now(),cur=rateBuckets.get(ip);if(!cur||now-cur.startedAt>=WINDOW_MS){rateBuckets.set(ip,{startedAt:now,count:1});return false}cur.count++;return cur.count>MAX_REQUESTS}
+function isRateLimited(req){const ip=String(req.headers["x-forwarded-for"]||"").split(",")[0].trim()||String(req.headers["x-real-ip"]||"unknown"),now=Date.now(),cur=rateBuckets.get(ip);if(rateBuckets.size>2000){for(const [k,v] of rateBuckets){if(now-v.startedAt>=WINDOW_MS)rateBuckets.delete(k)}}if(!cur||now-cur.startedAt>=WINDOW_MS){rateBuckets.set(ip,{startedAt:now,count:1});return false}cur.count++;return cur.count>MAX_REQUESTS}
 function instructionsFor(p){
  const levels={beginner:"اشرح بلغة سهلة للمبتدئ وعرّف المصطلحات.",intermediate:"قدّم شرحًا متوسط العمق مع الأدلة والتفصيل اللازم.",advanced:"قدّم معالجة علمية أعمق وميّز بين النصوص والنقول والاستنباطات."};
  const schools={compare:"اعرض المذاهب الفقهية المعتبرة عند الحاجة وبيّن مواضع الاتفاق والاختلاف دون ترجيح متعسف.",hanafi:"اعرض المسألة وفق المذهب الحنفي ونبّه إلى الخلاف المؤثر.",maliki:"اعرض المسألة وفق المذهب المالكي ونبّه إلى الخلاف المؤثر.",shafii:"اعرض المسألة وفق المذهب الشافعي ونبّه إلى الخلاف المؤثر.",hanbali:"اعرض المسألة وفق المذهب الحنبلي ونبّه إلى الخلاف المؤثر."};
@@ -24,11 +24,11 @@ module.exports=async function handler(req,res){
  if(!isOriginAllowed(req))return json(res,403,{error:"تم رفض مصدر الطلب."});
  if(isRateLimited(req))return json(res,429,{error:"تم تجاوز عدد الأسئلة المسموح مؤقتًا. حاول بعد دقيقة."});
  const p=sanitizePayload(parseBody(req));if(!p)return json(res,400,{error:"اكتب سؤالًا واضحًا لا يتجاوز 2500 حرف."});
- const key=process.env.OPENAI_API_KEY;if(!key)return json(res,503,{error:"المعلّم جاهز تقنيًا، لكن لم يُضف مفتاح خدمة الذكاء الاصطناعي إلى إعدادات الاستضافة بعد.",code:"AI_PROVIDER_NOT_CONFIGURED"});
+ const key=process.env.OPENAI_API_KEY;if(!key)return json(res,503,{error:"المعلّم جاهز تقنيًا، لكن لم يُضف مفتاح خدمة الذكاء الاصطناعي إلى إعدادات الاستضافة بعد.",code:"AI_PROVIDER_NOT_CONFIGURED"});const model=process.env.OPENAI_MODEL;if(!model)return json(res,503,{error:"أضف اسم نموذج API متاحًا في متغير OPENAI_MODEL داخل إعدادات الاستضافة.",code:"AI_MODEL_NOT_CONFIGURED"});
  const input={question:p.question,language:p.language,conversation:p.history,retrieved_sources:p.sources.map(s=>({reference:"["+s.ref+"]",title:s.title,excerpt:s.excerpt,category:s.category,type:s.type,source:s.sourceName,url:s.url}))};
  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),28000);
  try{
-  const upstream=await fetch("https://api.openai.com/v1/responses",{method:"POST",signal:controller.signal,headers:{"Authorization":"Bearer "+key,"Content-Type":"application/json"},body:JSON.stringify({model:process.env.OPENAI_MODEL||"gpt-5.5",instructions:instructionsFor(p),input:JSON.stringify(input),max_output_tokens:2200,store:false})});
+  const upstream=await fetch("https://api.openai.com/v1/responses",{method:"POST",signal:controller.signal,headers:{"Authorization":"Bearer "+key,"Content-Type":"application/json"},body:JSON.stringify({model,instructions:instructionsFor(p),input:JSON.stringify(input),max_output_tokens:2200,store:false})});
   const data=await upstream.json().catch(()=>({}));
   if(!upstream.ok)return json(res,upstream.status===429?429:502,{error:upstream.status===429?"الخدمة مشغولة أو تم بلوغ حد الاستخدام. حاول لاحقًا.":"تعذر الحصول على إجابة الآن. حاول مرة أخرى بعد قليل."});
   const answer=extractOutputText(data);if(!answer)return json(res,502,{error:"لم تصل إجابة نصية صالحة من خدمة المعلّم."});
