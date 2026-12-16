@@ -14,7 +14,7 @@
  * ملاحظة: عند كل نشر ارفع CACHE_VERSION ليتخلّص المستخدم من الكاش القديم.
  */
 
-const CACHE_VERSION = "islamic-library-v46";
+const CACHE_VERSION = "islamic-library-v47";
 const CACHE = CACHE_VERSION;
 
 /**
@@ -125,7 +125,7 @@ const SHELL = [
    "./src/data/hijri-events.js", "./src/data/app-daily.js", "./src/data/cities.js",
 "./src/data/encyclopedia-categories.js", "./src/lib/encyclopedia.js", "./src/components/related-content.js", "./src/lib/progress.js",
     "./src/app/encyclopedia-main.js",   "./src/lib/progress-tracker.js", "./src/components/export-import.js",
-  "./ask.html",
+  "./ask.html", "./islamic-teacher.html", "./islamic-teacher.js",
   "./src/lib/i18n.js", "./src/data/learning-paths.js",
   "./src/components/language-selector.js", "./src/lib/accessibility.js",
   "./src/components/accessibility-widget.js",
