@@ -340,7 +340,9 @@ export function assembleAnswer(rawQuery, results, options = {}) {
   const query = options.normalizedQuery || normalizeAr(rawQuery);
   const intent = options.intent || classifyQuestion(rawQuery);
   const topics = detectSubTopics(query);
-  const deduped = deduplicateResults(results);
+  // حارس نهائي: لا يُسمح لمحرك الإجابة بعرض أي نتيجة موسومة كمصدر خارجي.
+  const libraryResults = (Array.isArray(results) ? results : []).filter((result) => result && !result.externalSource);
+  const deduped = deduplicateResults(libraryResults);
   const { clusters, fallback } = clusterResultsByTopic(deduped, topics);
 
   const internalResults = [];

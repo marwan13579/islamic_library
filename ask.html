@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title data-i18n="tools.اسأل الموقع — محرك البحث والمعرفة الإسلامية">اسأل الموقع — محرك البحث والمعرفة الإسلامية</title>
-<meta name="description" content="محرك بحث معرفي إسلامي ذكي يبحث في جميع محتويات الموقع والمصادر الإسلامية الموثقة محلياً، مع الأدلة والتفاسير والمصادر دون ذكاء اصطناعي خارجي.">
+<meta name="description" content="محرك معرفي يبحث حصريًا في محتوى المكتبة الإسلامية المنشور، ويعرض المراجع والروابط الداخلية دون استخدام مصادر خارجية أو ذكاء اصطناعي خارجي.">
 <meta name="theme-color" content="#0b3d2c">
 <link rel="canonical" href="./ask.html">
 <meta property="og:type" content="website">
@@ -443,7 +443,7 @@
   </div>
 
   <h1 id="ask-heading">اسأل الموقع — Islamic Knowledge Search & Answer Engine</h1>
-    <p>محرك بحث معرفي إسلامي ذكي يبحث في جميع محتويات الموقع والمصادر الإسلامية الموثقة محلياً، مع الأدلة والتفاسير والمصادر دون ذكاء اصطناعي خارجي.</p>
+    <p>محرك معرفي يبحث حصريًا في محتوى المكتبة الإسلامية المنشور، ويعرض المراجع والروابط الداخلية دون استخدام مصادر خارجية أو ذكاء اصطناعي خارجي.</p>
 
     <!-- Search container -->
     <div class="search-container" role="search">
@@ -471,11 +471,8 @@
       <div id="autocomplete-dropdown" class="autocomplete-dropdown" role="listbox"></div>
     </div>
 
-    <!-- Search Mode Pills -->
-    <div class="mode-row" role="radiogroup" aria-label="نطاق البحث">
-      <button class="mode-btn active" data-mode="all" type="button" role="radio" aria-checked="true">🔎 بحث شامل</button>
-      <button class="mode-btn" data-mode="internal" type="button" role="radio" aria-checked="false">🏠 محتوى الموقع فقط</button>
-      <button class="mode-btn" data-mode="external" type="button" role="radio" aria-checked="false">🌐 المصادر الخارجية فقط</button>
+    <div class="mode-row" aria-label="نطاق البحث">
+      <span class="mode-btn active" aria-live="polite">🔒 البحث محصور في محتوى المكتبة الإسلامية المنشور</span>
     </div>
 
     <p id="ask-hint" style="font-size:.78rem;color:var(--ink-soft);margin-top:4px;">اضغط Enter للبحث · اختصار لوحة المفاتيح: Ctrl+K للتركيز</p>
@@ -503,7 +500,6 @@
     <button class="filter-btn" data-filter="history">🏛️ التاريخ</button>
     <button class="filter-btn" data-filter="quiz">🧠 الاختبارات</button>
     <button class="filter-btn" data-filter="tools">🛠️ الأدوات</button>
-    <button class="filter-btn" data-filter="external">🌐 خارجي</button>
   </div>
 
   <!-- Answer Output Region -->
@@ -541,7 +537,6 @@
   const suggestionsEl = document.getElementById("suggestions-container");
   const acDropdown = document.getElementById("autocomplete-dropdown");
   const filters = document.querySelectorAll(".filter-btn");
-  const modeBtns = document.querySelectorAll(".mode-btn");
   const themeBtn = document.getElementById("themeBtn");
   const diagBtn = document.getElementById("diagBtn");
   const diagModal = document.getElementById("diagModal");
@@ -552,7 +547,6 @@
   const clearHistoryBtn = document.getElementById("clearHistoryBtn");
 
   let currentFilter = "all";
-  let currentMode = "all";
   let lastQuery = "";
   let acTimer = null;
   let currentAnswerData = null;
@@ -676,8 +670,6 @@
       const res = await ask(query, {
         limit: 35,
         category: currentFilter === "all" ? null : currentFilter,
-        includeExternal: currentMode !== "internal",
-        searchMode: currentMode,
       });
 
       if (lastQuery !== query) return;
@@ -843,32 +835,6 @@
       }
     }
 
-    // 4. ## 🌐 من المصادر الخارجية (Separated Clearly)
-    if (answer.external?.sections && answer.external.sections.length > 0) {
-      html += `
-        <div class="answer-card" style="border-color:var(--gold-soft);">
-          <div class="card-header">
-            <h2 class="card-title">🌐 من المصادر الخارجية الموثقة</h2>
-            <span class="external-tag">مصادر خارجية</span>
-          </div>
-          <p style="font-size:.82rem;color:var(--ink-soft);margin-top:0;">المعلومات التالية من مصادر إسلامية خارجية مضافة للمشروع ويتم فتحها بروابط مباشرة لمواقعها الأصلية.</p>
-          <div>`;
-      for (const sec of answer.external.sections) {
-        for (const item of sec.items) {
-          html += `
-            <div class="result-item" style="border-right:3px solid var(--gold-soft);">
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
-                <span class="external-tag">🌐 ${escapeHtml(item.sourceName || "مصدر خارجي")}</span>
-                <a href="${escapeHtml(item.route || "#")}" target="_blank" rel="noopener" style="font-size:.8rem;font-weight:600;">زيارة المصدر ↗</a>
-              </div>
-              <a href="${escapeHtml(item.route || "#")}" class="result-title" target="_blank" rel="noopener">${escapeHtml(item.title)}</a>
-              <p class="result-desc">${escapeHtml((item.summary || item.description || "").slice(0, 220))}</p>
-            </div>`;
-        }
-      }
-      html += `</div></div>`;
-    }
-
     // 5. ## المصادر والتوثيق (Sources Grid)
     if (answer.internal?.sources && answer.internal.sources.length > 0) {
       html += `
@@ -945,7 +911,7 @@
       const text = [
         `سؤال: ${currentAnswerData.query}`,
         `---`,
-        currentAnswerData.internal?.summary || currentAnswerData.external?.summary || "",
+        currentAnswerData.internal?.summary || "",
         `---`,
         `المصدر: اسأل الموقع — المكتبة الإسلامية`
       ].join("\n\n");
@@ -1072,10 +1038,7 @@
         <div class="diag-tabs">
           <button class="diag-tab-btn active" data-tab="overview">📊 نظرة عامة</button>
           <button class="diag-tab-btn" data-tab="internal">📚 المصادر الداخلية</button>
-          <button class="diag-tab-btn" data-tab="external">🌐 المصادر الخارجية</button>
-          <button class="diag-tab-btn" data-tab="crawler">🤖 حالة الزاحف</button>
-          <button class="diag-tab-btn" data-tab="config">⚙️ إعدادات المصادر</button>
-        </div>
+                  </div>
 
         <!-- Overview Tab -->
         <div class="diag-tab active" id="tab-overview">
@@ -1091,24 +1054,10 @@
           </div>
           
           <div class="diag-section">
-            <h4>الفهرس الخارجي</h4>
-            <div class="diag-stat-row"><span>الحالة:</span><strong>${stats.externalIndex?.status || 'غير متاح'}</strong></div>
-            <div class="diag-stat-row"><span>إجمالي Documents:</span><strong>${(stats.externalIndex?.totalDocs || 0).toLocaleString('ar-EG')}</strong></div>
-            <div class="diag-stat-row"><span>المصادر المفهرسة:</span><strong>${stats.externalIndex?.sources || 0}</strong></div>
-            <div class="diag-stat-row"><span>آخر فهرسة:</span><strong>${stats.externalIndex?.builtAt ? new Date(stats.externalIndex.builtAt).toLocaleDateString('ar-EG') : 'غير معروف'}</strong></div>
-            <div class="diag-stat-row"><span>آخر تحديث:</span><strong>${stats.externalIndex?.lastIndexed ? new Date(stats.externalIndex.lastIndexed).toLocaleDateString('ar-EG') : '—'}</strong></div>
-          </div>
-
-          <div class="diag-section">
-            <h4>صحة الزاحف</h4>
-            <div class="health-summary">
-              <span class="status ${healthStatus}">${healthStatus === 'healthy' ? '✅ سليم' : healthStatus === 'degraded' ? '⚠️ متدهور' : healthStatus === 'unhealthy' ? '❌ غير سليم' : '❓ غير معروف'}</span>
-              <p style="margin: 8px 0 0;">${escapeHtml(healthIssues)}</p>
-              <div class="diag-stat-row"><span>إجمالي المصادر:</span><strong>${health.summary?.total || 0}</strong></div>
-              <div class="diag-stat-row"><span>نشطة:</span><strong>${health.summary?.active || 0}</strong></div>
-              <div class="diag-stat-row"><span>محظورة/خطأ:</span><strong>${health.summary?.blocked || 0}</strong></div>
-              <div class="diag-stat-row"><span>إجمالي Documents:</span><strong>${(health.summary?.totalDocs || 0).toLocaleString('ar-EG')}</strong></div>
-            </div>
+            <h4>سياسة المصادر</h4>
+            <div class="diag-stat-row"><span>مصدر الإجابات:</span><strong>محتوى المكتبة الإسلامية فقط</strong></div>
+            <div class="diag-stat-row"><span>الفهرسة الخارجية:</span><strong>معطّلة</strong></div>
+            <div class="diag-stat-row"><span>المصادر الخارجية في الإجابات:</span><strong>غير مسموح</strong></div>
           </div>
         </div>
 
@@ -1263,20 +1212,6 @@
       filters.forEach(x => x.classList.remove("active"));
       f.classList.add("active");
       currentFilter = f.dataset.filter;
-      if (lastQuery) doSearch();
-    });
-  });
-
-  // Mode Buttons
-  modeBtns.forEach(mb => {
-    mb.addEventListener("click", () => {
-      modeBtns.forEach(x => {
-        x.classList.remove("active");
-        x.setAttribute("aria-checked", "false");
-      });
-      mb.classList.add("active");
-      mb.setAttribute("aria-checked", "true");
-      currentMode = mb.dataset.mode;
       if (lastQuery) doSearch();
     });
   });
