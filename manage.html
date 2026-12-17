@@ -239,10 +239,10 @@ button,.tab,.chip,.btn,.setbtn,.sortbtn{min-height:38px}
       <h2>عن تطبيق سكينة (الإسلامي لانشر)</h2>
       <p>تطبيق سكينة هو بوابة الوصول السريع للخدمات الإسلامية من هاتفك. يعمل كشاشة رئيسية للهاتف ويحتوي على المصحف، الأذكار، مواقيت الصلاة، القبلة، الإذاعات، والتقويم الهجري.</p>
       <div class="row">
-        <a class="btn gold" id="btnDownloadApp">تحميل تطبيق سكينة (APK)</a>
+        <a class="btn gold" id="btnDownloadApp" download="sakina-launcher.apk">تحميل سكينة والمكتبة الإسلامية (APK)</a>
         <button class="btn" id="btnOpenApp">افتح في التطبيق إذا كان مثبتًا</button>
       </div>
-      <p class="note">إذا لم يكن التطبيق مثبتًا، سيُفتح رابط التحميل. بعد التثبيت، اجعله الشاشة الرئيسية الافتراضية من إعدادات الهاتف.</p>
+      <p class="note">سيبدأ تنزيل ملفّي سكينة والمكتبة الإسلامية معًا. إذا منع المتصفح التنزيل المتعدد، نزّل <a href="./islamic-library-app.apk" download="islamic-library-app.apk">تطبيق المكتبة الإسلامية منفردًا</a>. بعد تنزيلهما، ثبّت كل تطبيق على حدة، واجعل سكينة الشاشة الرئيسية الافتراضية من إعدادات الهاتف.</p>
     </div>
 
     <div class="card">
@@ -456,7 +456,18 @@ button,.tab,.chip,.btn,.setbtn,.sortbtn{min-height:38px}
 
   /* --- رابط التطبيق --- */
   const apkUrl = './sakina-launcher.apk';
+  const libraryApkUrl = './islamic-library-app.apk';
+  const downloadCompanionApk = () => {
+    const link = document.createElement('a');
+    link.href = libraryApkUrl;
+    link.download = 'islamic-library-app.apk';
+    link.hidden = true;
+    document.body.append(link);
+    link.click();
+    link.remove();
+  };
   $('btnDownloadApp').href = apkUrl;
+  $('btnDownloadApp').addEventListener('click', downloadCompanionApk);
   $('btnOpenApp').addEventListener('click', () => {
     // محاولة فتح الرابط في التطبيق عبر intent، مع fallback للموقع
     location.href = 'intent://islamic-library-green.vercel.app/#Intent;scheme=https;package=com.sakina.launcher;S.browser_fallback_url=https://islamic-library-green.vercel.app/manage.html;end';

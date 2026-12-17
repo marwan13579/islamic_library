@@ -58,6 +58,14 @@ test("home quick actions have real destinations and no empty navigation", async 
   assert.match(encyclopedia, /href="\.\.\/\.\.\/30-quran-full\.html"/);
 });
 
+test("installing Sakina also starts the Islamic Library APK download", () => {
+  const html = fs.readFileSync(path.join(root, "manage.html"), "utf8");
+  assert.match(html, /id="btnDownloadApp"[^>]*download="sakina-launcher\.apk"/);
+  assert.match(html, /href="\.\/islamic-library-app\.apk" download="islamic-library-app\.apk"/);
+  assert.match(html, /const libraryApkUrl = '\.\/islamic-library-app\.apk';/);
+  assert.match(html, /\$\('btnDownloadApp'\)\.addEventListener\('click', downloadCompanionApk\)/);
+});
+
 test("zakat calculator panel honours the four real tabs", async () => {
   const tabs = await load("app/tabs.js");
   for (const kind of ["money", "gold", "stocks", "livestock"]) {
