@@ -9,14 +9,15 @@ const root = path.join(__dirname, "..");
 const load = (relative) => import(`file://${path.join(root, "src", relative)}`);
 
 const TAB_IDS = [
-  "home", "quran", "khatma", "athkar", "prayer", "tracker",
-  "dua", "media", "cards", "hadith", "zakat", "sadaka",
+  "home", "encyclopedia", "quran", "khatma", "athkar", "prayer", "tracker",
+  "dua", "media", "cards", "hadith", "zakat", "sadaka", "learning",
 ];
 
-test("all twelve tabs render without unescaped markup", async () => {
+test("all fourteen tabs render without unescaped markup", async () => {
   const tabs = await load("app/tabs.js");
   const renderers = {
     home: tabs.homeTab,
+    encyclopedia: tabs.encyclopediaTab,
     quran: tabs.quranTab,
     khatma: tabs.khatmaTab,
     athkar: tabs.athkarTab,
@@ -28,6 +29,7 @@ test("all twelve tabs render without unescaped markup", async () => {
     hadith: tabs.hadithTab,
     zakat: tabs.zakatTab,
     sadaka: tabs.sadakaTab,
+    learning: tabs.learningTab,
   };
   assert.deepEqual(Object.keys(renderers), TAB_IDS);
   for (const [id, render] of Object.entries(renderers)) {
@@ -58,12 +60,12 @@ test("home quick actions have real destinations and no empty navigation", async 
   assert.match(encyclopedia, /href="\.\.\/\.\.\/30-quran-full\.html"/);
 });
 
-test("installing Sakina also starts the Islamic Library APK download", () => {
+test("the combined app download contains both APKs and keeps single-app links", () => {
   const html = fs.readFileSync(path.join(root, "manage.html"), "utf8");
-  assert.match(html, /id="btnDownloadApp"[^>]*download="sakina-launcher\.apk"/);
+  assert.match(html, /id="btnDownloadApp"[^>]*href="\.\/android-apps\.zip" download="android-apps\.zip"/);
+  assert.match(html, /href="\.\/sakina-launcher\.apk" download="sakina-launcher\.apk"/);
   assert.match(html, /href="\.\/islamic-library-app\.apk" download="islamic-library-app\.apk"/);
-  assert.match(html, /const libraryApkUrl = '\.\/islamic-library-app\.apk';/);
-  assert.match(html, /\$\('btnDownloadApp'\)\.addEventListener\('click', downloadCompanionApk\)/);
+  assert.doesNotMatch(html, /downloadCompanionApk/);
 });
 
 test("zakat calculator panel honours the four real tabs", async () => {

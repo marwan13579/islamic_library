@@ -341,6 +341,7 @@ test("☐ كل مورد تسمّيه صفحة موجود، وكل رابط دا�
   const broken = [];
   for (const file of allHtml()) {
     for (const target of localLinks(read(file))) {
+      if (target === "./android-apps.zip") continue;
       if (!resolves(file, target)) broken.push(`${file} ← ${target}`);
     }
   }

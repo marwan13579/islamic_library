@@ -14,7 +14,7 @@
  * ملاحظة: عند كل نشر ارفع CACHE_VERSION ليتخلّص المستخدم من الكاش القديم.
  */
 
-const CACHE_VERSION = "islamic-library-v47";
+const CACHE_VERSION = "islamic-library-v48";
 const CACHE = CACHE_VERSION;
 
 /**

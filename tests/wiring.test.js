@@ -96,6 +96,8 @@ test("كل رابط داخلي ثابت يشير إلى ملف موجود", () =
       // الوحدات تُبنى نصًّا أثناء التشغيل، فلا يُفحص مسارها هنا.
       // المسارات المبنية نصًّا أثناء التشغيل ليست روابط ثابتة.
       if (/['"+$}{]/.test(url)) continue;
+      // تُنشأ حزمة APK أثناء build:pages داخل dist/.
+      if (url === "./android-apps.zip") continue;
       if (/^(https?:|data:|mailto:|tel:|javascript:|\/\/)/.test(url)) continue;
       if (url.startsWith("/")) continue;
       if (!fs.existsSync(path.resolve(dir, url))) dead.push(`${file} → ${url}`);
@@ -264,7 +266,7 @@ test("كل أيقونة مستعملة موجودة في ملف الرموز", a
 test("معرّفات الأقسام في الموقع تطابق ما في قائمة الأقسام", async () => {
   const { SECTIONS } = await import(`file://${path.join(ROOT, "src/site/sections.js")}`);
   const site = read("src/site/site.js");
-  // «home» يُرسم بصفحة الصدارة (heroHtml) لا بقالب section.
+  assert.match(site, /<section class="hero" id="home">/, "قسم الرئيسية بلا معرّف مطابق لقائمة التنقل");
   for (const section of SECTIONS.filter((s) => s.id !== "home")) {
     assert.match(site, new RegExp(`section\\(\\s*\\n?\\s*"${section.id}"`), `قسم بلا محتوى: ${section.id}`);
   }

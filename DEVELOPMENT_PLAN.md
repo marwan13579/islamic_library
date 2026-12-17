@@ -6,8 +6,8 @@
 - **Frontend**: HTML/CSS/JS خام مع ES Modules، Tailwind CSS، PWA
 - **Pages رئيسية**: 
   - `index.html` - الرفيق اليومي + فهرس الأدوات
-  - `src/site/noor.html` - موقع نور الهدى (16 قسم)
-  - `src/app/app.html` - تطبيق بوابة النور (12 تبويب)
+  - `src/site/noor.html` - موقع نور الهدى (18 قسم)
+  - `src/app/app.html` - تطبيق بوابة النور (14 تبويب)
   - 44+ صفحة أداة مستقلة
 - **Data Sources**: JSON files في `content/` و `src/data/`
 - **Search Engine**: Unified Search مع Registry + Corpora (Quran, Tafsir, Hisn, Siraj)

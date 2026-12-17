@@ -2,6 +2,7 @@
 
 const fs = require("node:fs");
 const path = require("node:path");
+const { createApkBundle } = require("./create-apk-bundle.cjs");
 
 const ROOT = path.resolve(__dirname, "..");
 const OUTPUT = path.join(ROOT, "dist");
@@ -21,6 +22,8 @@ for (const directory of ["icons", "src", "vendor", "islamic-videos", "locales", 
   if (!fs.existsSync(from)) continue;
   fs.cpSync(from, path.join(OUTPUT, directory), { recursive: true });
 }
+
+createApkBundle(OUTPUT);
 
 const sw = fs.readFileSync(path.join(OUTPUT, "sw.js"), "utf8");
 const shell = sw.match(/const SHELL = \[([\s\S]*?)\n\];/);

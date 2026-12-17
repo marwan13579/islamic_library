@@ -1,5 +1,5 @@
 /**
- * موقع «نور الهدى» — صفحة واحدة بأربعة عشر قسمًا مع scroll-spy وروابط عميقة.
+ * موقع «نور الهدى» — صفحة واحدة بثمانية عشر قسمًا مع scroll-spy وروابط عميقة.
  * @module site/site
  */
 
@@ -118,7 +118,7 @@ function statsHtml() {
 function heroHtml() {
   const verse = dailyOf(DAILY_VERSES);
   const hadith = dailyOf(DAILY_HADITHS);
-  return `<section class="hero">
+  return `<section class="hero" id="home">
     <h1>تعلَّمْ أحكامَ دينِك</h1>
     <p class="lead">موسوعة إسلامية مبنيّة على منهج سلف الأمة: من العقيدة إلى الفقه، مع اختبارات وشهادات تُخزَّن في جهازك فقط.</p>
     <div class="hero-ornament"></div>
