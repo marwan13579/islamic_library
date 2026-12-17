@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "vi",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Khả năng truy cập",
-    "subtitle": "Tùy chọn làm cho trang web dễ sử dụng hơn cho tất cả mọi người",
-    "language": {
-      "title": "teppi82",
-      "desc": "Chọn ngôn ngữ giao diện"
+    "accessibilityMode": {
+      "desc": "Bật mọi tính năng khả năng truy cập",
+      "disabled": "Tắt",
+      "enabled": "Bật",
+      "title": "Chế độ hỗ trợ người tàn tật"
+    },
+    "captions": {
+      "desc": "Name",
+      "enabled": "Bật",
+      "languages": "Ngôn ngữ cấu hình",
+      "title": "Tuỳ chọn",
+      "transcripts": "Các bản chép tay đầy đủ"
+    },
+    "colorBlind": {
+      "achromatopsia": "Name",
+      "desc": "Bộ màu bảo vệ mù màu",
+      "deuteranopia": "Phục - truyền Luật - lệ Ký (xanh lá cây)",
+      "protanopia": "[vi] Protanopia (Red)",
+      "title": "Hỗ trợ mù màu   nền",
+      "tritanopia": "Tritanopia ( Xanh da trời)"
+    },
+    "contrast": {
+      "desc": "Chế độ tương phản màu",
+      "modes": {
+        "high": "Cao",
+        "inverted": "Đảo",
+        "maximum": "Tối đa",
+        "normal": "Chuẩn"
+      },
+      "title": "Độ tương phản"
+    },
+    "dyslexia": {
+      "desc": "Phông chữ và công cụ cho chứng khó đọc",
+      "font": "Phông chữ Dyslexia",
+      "highlight": "Tô sáng dòng",
+      "ruler": "Thông thường",
+      "spacing": "Khoảng cách tăng dần",
+      "title": "Hỗ trợ chứng mất ngôn ngữ"
     },
     "fontSize": {
-      "title": "Cỡ phông chữ  ngầm",
       "desc": "Điều chỉnh cỡ phông chữ",
       "levels": {
-        "normal": "Chuẩn",
-        "large": "Lớn",
         "extraLarge": "Lớn thêm",
-        "huge": "Khổng lồ"
-      }
+        "huge": "Khổng lồ",
+        "large": "Lớn",
+        "normal": "Chuẩn"
+      },
+      "title": "Cỡ phông chữ  ngầm"
     },
-    "lineHeight": {
-      "title": "Tuỳ chọn",
-      "desc": "Khoảng trống giữa các đường",
-      "levels": {
-        "normal": "Chuẩn",
-        "relaxed": "Thư giãn",
-        "loose": "Rời"
-      }
+    "keyboardNavigation": {
+      "desc": "Làm cho mọi phần tử truy cập bàn phím",
+      "focusOrder": "Thứ tự tiêu điểm luân lý",
+      "focusVisible": "Tiêu điểm hiển thị",
+      "noKeyboardTraps": "Không bẫy bàn phím",
+      "tabIndex": "Chỉ mục Thẻ",
+      "title": "Name"
+    },
+    "keyboardShortcuts": {
+      "desc": "Xem và học đường tắt",
+      "shortcuts": {
+        "decreaseFont": "Ctrl +: giảm phông chữ",
+        "increaseFont": "Ctrl + +: Tăng phông chữ",
+        "openLanguage": "Alt + L: Mở ngôn ngữ",
+        "openSettings": "Alt + S: mở thiết lập",
+        "resetFont": "Ctrl + 0: đặt lại phông chữ",
+        "skipToContent": "Alt + 1: Nhảy tới nội dung",
+        "skipToNav": "Alt + 2: Nhảy tới định vị",
+        "skipToSearch": "Alt + 3: Bỏ qua để tìm kiếm",
+        "toggleContrast": "Alt + C: Bật/ tắt độ tương phản",
+        "toggleMenu": "Alt + M: Bật/ tắt trình đơn",
+        "toggleMotion": "Alt + R: Bật/ tắt chuyển động giảm",
+        "toggleSimple": "Alt + P: Bật/ tắt chế độ đơn giản",
+        "toggleTheme": "Alt + T: Bật/tắt sắc thái"
+      },
+      "showHelp": "Hiện trợ giúp",
+      "title": "Gõ tắt trên Bàn phím"
+    },
+    "language": {
+      "desc": "Chọn ngôn ngữ giao diện",
+      "title": "teppi82"
     },
     "letterSpacing": {
-      "title": "Khoảng cách Chữ cái",
       "desc": "Khoảng trống giữa các chữ cái",
       "levels": {
         "normal": "Chuẩn",
         "wide": "Mở rộng",
         "wider": "Mở rộng"
-      }
+      },
+      "title": "Khoảng cách Chữ cái"
     },
-    "contrast": {
-      "title": "Độ tương phản",
-      "desc": "Chế độ tương phản màu",
-      "modes": {
+    "lineHeight": {
+      "desc": "Khoảng trống giữa các đường",
+      "levels": {
+        "loose": "Rời",
         "normal": "Chuẩn",
-        "high": "Cao",
-        "maximum": "Tối đa",
-        "inverted": "Đảo"
-      }
-    },
-    "accessibilityMode": {
-      "title": "Chế độ hỗ trợ người tàn tật",
-      "desc": "Bật mọi tính năng khả năng truy cập",
-      "enabled": "Bật",
-      "disabled": "Tắt"
-    },
-    "reduceMotion": {
-      "title": "▪ Giảm chuyển động",
-      "desc": "Dừng hoạt hình không cần thiết",
-      "respectSystem": "Thiết lập hệ thống tôn trọng"
-    },
-    "readingMode": {
-      "title": "Chế độ đọc tập tin",
-      "desc": "Các phông chữ và màu sắc tô màu cho việc đọc lâu",
-      "sepia": "Sepia (Paper)",
-      "dark": "Tối",
-      "light": "Làm sáng"
-    },
-    "simpleMode": {
-      "title": "Chế độ đơn giản",
-      "desc": "Name"
-    },
-    "keyboardShortcuts": {
-      "title": "Gõ tắt trên Bàn phím",
-      "desc": "Xem và học đường tắt",
-      "showHelp": "Hiện trợ giúp",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Nhảy tới nội dung",
-        "skipToNav": "Alt + 2: Nhảy tới định vị",
-        "skipToSearch": "Alt + 3: Bỏ qua để tìm kiếm",
-        "toggleMenu": "Alt + M: Bật/ tắt trình đơn",
-        "toggleTheme": "Alt + T: Bật/tắt sắc thái",
-        "openSettings": "Alt + S: mở thiết lập",
-        "openLanguage": "Alt + L: Mở ngôn ngữ",
-        "increaseFont": "Ctrl + +: Tăng phông chữ",
-        "decreaseFont": "Ctrl +: giảm phông chữ",
-        "resetFont": "Ctrl + 0: đặt lại phông chữ",
-        "toggleContrast": "Alt + C: Bật/ tắt độ tương phản",
-        "toggleMotion": "Alt + R: Bật/ tắt chuyển động giảm",
-        "toggleSimple": "Alt + P: Bật/ tắt chế độ đơn giản"
-      }
-    },
-    "screenReader": {
-      "title": "Hỗ trợ đọc màn hình  vội",
-      "desc": "cải thiện sự tương thích với NVDA, JAWS, Voice over, talk back",
-      "announcements": "Thông báo Trạng thái",
-      "liveRegions": "Vùng sống",
-      "labels": "Nhãn",
-      "descriptions": "Mô tả"
-    },
-    "keyboardNavigation": {
-      "title": "Name",
-      "desc": "Làm cho mọi phần tử truy cập bàn phím",
-      "focusVisible": "Tiêu điểm hiển thị",
-      "focusOrder": "Thứ tự tiêu điểm luân lý",
-      "noKeyboardTraps": "Không bẫy bàn phím",
-      "tabIndex": "Chỉ mục Thẻ"
-    },
-    "captions": {
-      "title": "Tuỳ chọn",
-      "desc": "Name",
-      "enabled": "Bật",
-      "languages": "Ngôn ngữ cấu hình",
-      "transcripts": "Các bản chép tay đầy đủ"
-    },
-    "colorBlind": {
-      "title": "Hỗ trợ mù màu   nền",
-      "desc": "Bộ màu bảo vệ mù màu",
-      "protanopia": "Protanopia (Red)",
-      "deuteranopia": "Phục - truyền Luật - lệ Ký (xanh lá cây)",
-      "tritanopia": "Tritanopia ( Xanh da trời)",
-      "achromatopsia": "Name"
-    },
-    "dyslexia": {
-      "title": "Hỗ trợ chứng mất ngôn ngữ",
-      "desc": "Phông chữ và công cụ cho chứng khó đọc",
-      "font": "Phông chữ Dyslexia",
-      "ruler": "Thông thường",
-      "spacing": "Khoảng cách tăng dần",
-      "highlight": "Tô sáng dòng"
+        "relaxed": "Thư giãn"
+      },
+      "title": "Tuỳ chọn"
     },
     "persistence": {
-      "title": "Tuỳ thích",
-      "desc": "Lưu thiết lập truy cập cục bộ",
       "autoSave": "Tự động lưu",
-      "sync": "Đồng bộ hoá các thiết bị"
+      "desc": "Lưu thiết lập truy cập cục bộ",
+      "sync": "Đồng bộ hoá các thiết bị",
+      "title": "Tuỳ thích"
+    },
+    "readingMode": {
+      "dark": "Tối",
+      "desc": "Các phông chữ và màu sắc tô màu cho việc đọc lâu",
+      "light": "Làm sáng",
+      "sepia": "[vi] Sepia (Paper)",
+      "title": "Chế độ đọc tập tin"
+    },
+    "reduceMotion": {
+      "desc": "Dừng hoạt hình không cần thiết",
+      "respectSystem": "Thiết lập hệ thống tôn trọng",
+      "title": "▪ Giảm chuyển động"
     },
     "reset": {
-      "title": "Đặt lại",
-      "desc": "Đặt lại mọi thiết lập khả năng truy cập thành mặc định",
+      "button": "Đặt lại",
       "confirm": "Xác nhận đặt lại",
-      "button": "Đặt lại"
-    }
-  },
-  "_meta": {
-    "language": "vi",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Đặt lại mọi thiết lập khả năng truy cập thành mặc định",
+      "title": "Đặt lại"
+    },
+    "screenReader": {
+      "announcements": "Thông báo Trạng thái",
+      "desc": "cải thiện sự tương thích với NVDA, JAWS, Voice over, talk back",
+      "descriptions": "Mô tả",
+      "labels": "Nhãn",
+      "liveRegions": "Vùng sống",
+      "title": "Hỗ trợ đọc màn hình  vội"
+    },
+    "simpleMode": {
+      "desc": "Name",
+      "title": "Chế độ đơn giản"
+    },
+    "subtitle": "Tùy chọn làm cho trang web dễ sử dụng hơn cho tất cả mọi người",
+    "title": "Khả năng truy cập"
   }
 }

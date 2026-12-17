@@ -105,7 +105,7 @@
   </div>
 
   <div class="source-section">
-    <h2 data-i18n="tools.📖 القرآن الكريم">📖 القرآن الكريم</h2>
+    <h2 data-i18n="tools.quranfull">📖 القرآن الكريم</h2>
     <ul>
       <li>نص القرآن الكريم من <strong>مصحف المدينة النبوية</strong> بالرسم العثماني</li>
       <li>مصدر إضافي: <a href="https://quran.com" target="_blank" rel="noopener">Quran.com</a> و <a href="https://api.alquran.cloud" target="_blank" rel="noopener">AlQuran Cloud</a></li>
@@ -114,7 +114,7 @@
   </div>
 
   <div class="source-section">
-    <h2 data-i18n="tools.📕 الحديث الشريف">📕 الحديث الشريف</h2>
+    <h2 data-i18n="tools.hadithcol">📕 الحديث الشريف</h2>
     <ul>
       <li><strong>صحيح البخاري</strong> — تخريج: <a href="https://sunnah.com/bukhari" target="_blank" rel="noopener">sunnah.com</a></li>
       <li><strong>صحيح مسلم</strong> — تخريج: <a href="https://sunnah.com/muslim" target="_blank" rel="noopener">sunnah.com</a></li>
@@ -149,7 +149,7 @@
   </div>
 
   <div class="source-section">
-    <h2 data-i18n="tools.🕌 السيرة النبوية">🕌 السيرة النبوية</h2>
+    <h2 data-i18n="tools.seerah">🕌 السيرة النبوية</h2>
     <ul>
       <li>الرحيق المختوم — صفي الرحمن المباركفوري</li>
       <li>السيرة النبوية — ابن هشام</li>
@@ -228,8 +228,8 @@ if (typeof openSearchModal === "function") {
 }
 </script>
 <script type="module">
-  import { createSearchModal, openSearchModal } from "src/components/search-modal.js";
-  import { registerDataSources } from "src/lib/search-content.js";
+  import { createSearchModal, openSearchModal } from "./src/components/search-modal.js";
+  import { registerDataSources } from "./src/lib/search-content.js";
   registerDataSources();
   createSearchModal();
   window.openSearchModal = openSearchModal;

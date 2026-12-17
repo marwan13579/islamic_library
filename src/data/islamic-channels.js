@@ -478,23 +478,6 @@ export const CHANNELS = [
     needsReview: false,
     keywords: ["دولة التلاوة", "تلاوة", "سور", "برنامج"],
   },
-  {
-    id: "quran-tajweed-academy",
-    nameAr: "أكاديمية تجويد القرآن",
-    nameEn: "Quran Tajweed Academy",
-    youtubeUrl: "https://www.youtube.com/@quran-tajweed-academy",
-    language: ["en"],
-    ageGroups: ["teens1315", "teens1618", "youth", "everyone"],
-    categories: ["tajweed", "quran"],
-    type: "institution",
-    trustLevel: "educational",
-    featured: false,
-    descriptionAr: "دروس أحكام التجويد بالإنجليزية: مخارج الحروف وصفات الحروف وأحكام النون والسين.",
-    descriptionEn: "Tajweed rules in English: makharij and sifat al-huruf.",
-    verified: true,
-    needsReview: false,
-    keywords: ["تجويد", "tajweed", "أحكام", "makharij", "quran"],
-  },
 
   /* ─────────────── العلوم الشرعية والدعوة (عربية وإنجليزية) ─────────── */
   {

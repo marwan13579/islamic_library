@@ -1,0 +1,31 @@
+{
+  "contractName": "Islamic Library Deep Link Contract",
+  "schemaVersion": 1,
+  "websiteHost": "islamic-library-green.vercel.app",
+  "schemes": ["islamiclibrary", "https"],
+  "routes": {
+    "home": ["/", "islamiclibrary://home", "islamiclibrary://dashboard"],
+    "quran": ["/30-quran-full.html", "islamiclibrary://quran", "islamiclibrary://surah/{surah}"],
+    "adhkar": ["/25-azkar-shamila.html", "islamiclibrary://adhkar", "islamiclibrary://dhikr"],
+    "prayer": ["/29-prayer-times.html", "islamiclibrary://prayer"],
+    "qibla": ["/22-qibla.html", "islamiclibrary://qibla"],
+    "hadith": ["/27-hadith.html", "islamiclibrary://hadith"],
+    "library": ["/reader.html", "islamiclibrary://library", "islamiclibrary://book/{bookId}"],
+    "search": ["/ask.html", "islamiclibrary://ask", "islamiclibrary://search"],
+    "zakat": ["/10-zakat.html", "islamiclibrary://zakat"],
+    "hijri": ["/28-hijri.html", "islamiclibrary://hijri"],
+    "academy": ["islamiclibrary://academy"],
+    "kids": ["islamiclibrary://kids", "islamiclibrary://family"],
+    "audio": ["islamiclibrary://audio", "islamiclibrary://radio"],
+    "account": ["/manage.html", "islamiclibrary://account", "islamiclibrary://sync"],
+    "settings": ["islamiclibrary://settings"],
+    "admin": ["islamiclibrary://admin"]
+  },
+  "queryParameters": {
+    "surah": "s",
+    "ayah": "a",
+    "launcherScreen": "launcher_screen",
+    "openInLauncher": "open_in"
+  },
+  "fallback": "https://islamic-library-green.vercel.app"
+}

@@ -35,8 +35,8 @@ const LANG_MAP = {
   cs: ['cs', 'Čeština'],
   ro: ['ro', 'Română'],
   hu: ['hu', 'Magyar'],
-  zh-CN: ['zh-Hans', '简体中文'],
-  zh-TW: ['zh-Hant', '繁體中文'],
+  "zh-CN": ['zh-Hans', '简体中文'],
+  "zh-TW": ['zh-Hant', '繁體中文'],
 };
 
 const MODULES = fs.readdirSync(path.join(__dirname, '..', 'locales', 'en')).filter(f => f.endsWith('.json'));

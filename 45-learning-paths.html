@@ -150,7 +150,7 @@
 </footer>
 
 <script type="module">
-import { LEARNING_PATHS, getPathProgress, updatePathProgress, getPathOverallProgress, PATH_STORAGE_KEY } from "src/data/learning-paths.js";
+import { LEARNING_PATHS, getPathProgress, updatePathProgress, getPathOverallProgress, PATH_STORAGE_KEY } from "./src/data/learning-paths.js";
 
 const pathsGrid = document.getElementById("pathsGrid");
 const pathContent = document.getElementById("pathContent");
@@ -261,8 +261,8 @@ if (typeof openSearchModal === "function") {
 }
 </script>
 <script type="module">
-  import { createSearchModal, openSearchModal } from "src/components/search-modal.js";
-  import { registerDataSources } from "src/lib/search-content.js";
+  import { createSearchModal, openSearchModal } from "./src/components/search-modal.js";
+  import { registerDataSources } from "./src/lib/search-content.js";
   registerDataSources();
   createSearchModal();
   window.openSearchModal = openSearchModal;

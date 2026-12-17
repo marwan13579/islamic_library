@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "no",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Tilgjengelighet",
-    "subtitle": "Alternativer for å gjøre siden enklere å bruke for alle",
-    "language": {
-      "title": "🌐 Språk",
-      "desc": "Velg grensesnittspråk"
-    },
-    "fontSize": {
-      "title": "🔤 Skriftstørrelse",
-      "desc": "Juster skriftstørrelse",
-      "levels": {
-        "normal": "Normal",
-        "large": "Stor",
-        "extraLarge": "Ekstra stor",
-        "huge": "Stor"
-      }
-    },
-    "lineHeight": {
-      "title": "↕️ Linjehøyde",
-      "desc": "Avstand mellom linjer",
-      "levels": {
-        "normal": "Normal",
-        "relaxed": "Avslappet",
-        "loose": "Løs"
-      }
-    },
-    "letterSpacing": {
-      "title": "🔠 Brevavstand",
-      "desc": "Rom mellom bokstaver",
-      "levels": {
-        "normal": "Normal",
-        "wide": "Bredt",
-        "wider": "Wider"
-      }
-    },
-    "contrast": {
-      "title": "🎨 Kontrast",
-      "desc": "Fargekontrastmodus",
-      "modes": {
-        "normal": "Normal",
-        "high": "Høy",
-        "maximum": "Maksimalt",
-        "inverted": "Invertert"
-      }
-    },
     "accessibilityMode": {
-      "title": "♿ Tilgjengelighet",
       "desc": "Aktiver alle tilgjengelighetsfunksjoner",
+      "disabled": "Deaktivert",
       "enabled": "Aktivert",
-      "disabled": "Deaktivert"
-    },
-    "reduceMotion": {
-      "title": "🎞️ Reduser bevegelse",
-      "desc": "Stopp ikke-viktige animasjoner",
-      "respectSystem": "Respektsysteminnstilling"
-    },
-    "readingMode": {
-      "title": "👁️ Lesemodus",
-      "desc": "Optimerte skrifttyper og farger for utvidet lesing",
-      "sepia": "Sepia (Paper)",
-      "dark": "Mørke",
-      "light": "Lys"
-    },
-    "simpleMode": {
-      "title": "🧠 Enkel modus",
-      "desc": "Forenklet grensesnitt med mindre distraksjon"
-    },
-    "keyboardShortcuts": {
-      "title": "⌨️ Tastatursnarveier",
-      "desc": "Se og lær snarveier",
-      "showHelp": "Vis hjelp",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Hopp til innhold",
-        "skipToNav": "Alt + 2: Hopp til navigering",
-        "skipToSearch": "Alt + 3: Hopp til søk",
-        "toggleMenu": "Alt + M: Bytt meny",
-        "toggleTheme": "Alt + T: Bytt tema",
-        "openSettings": "Alt + S: Åpne innstillinger",
-        "openLanguage": "Alt + L: Åpne språk",
-        "increaseFont": "Ctrl + +: Øk skriften",
-        "decreaseFont": "Ctrl + -: Reduser skrift",
-        "resetFont": "Ctrl + 0: Tilbakestill skrift",
-        "toggleContrast": "Alt + C: Bytt kontrast",
-        "toggleMotion": "Alt + R: Bytt ned bevegelse",
-        "toggleSimple": "Alt + P: Bytt enkelt modus"
-      }
-    },
-    "screenReader": {
-      "title": "🔊 Skjermleserstøtte",
-      "desc": "Forbedre kompatibilitet med NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Statusmeldinger",
-      "liveRegions": "Levende regioner",
-      "labels": "Etiketter",
-      "descriptions": "Beskrivelser"
-    },
-    "keyboardNavigation": {
-      "title": "⌨️ Tastaturnavigasjon",
-      "desc": "Gjør alle elementer tastatur tilgjengelig",
-      "focusVisible": "Synlig fokus",
-      "focusOrder": "Logisk fokus Bestill",
-      "noKeyboardTraps": "Ingen tastaturfeller",
-      "tabIndex": "Faneindeks"
+      "title": "♿ Tilgjengelighet"
     },
     "captions": {
-      "title": "🎥 Bilde & transkripter",
       "desc": "Støttetekster for lyd/videoinnhold",
       "enabled": "Aktivert",
       "languages": "Norsk",
-      "transcripts": "Full Transcripts"
+      "title": "🎥 Bilde & transkripter",
+      "transcripts": "[no] Full Transcripts"
     },
     "colorBlind": {
-      "title": "🌈 Fargeblind støtte",
+      "achromatopsia": "Akromatopsi (B/W)",
       "desc": "Fargeblinde trygge fargeskjemaer",
-      "protanopia": "Protanopi (rød)",
       "deuteranopia": "Deuteranopi (grønn)",
-      "tritanopia": "Tritanopi (blå)",
-      "achromatopsia": "Akromatopsi (B/W)"
+      "protanopia": "Protanopi (rød)",
+      "title": "🌈 Fargeblind støtte",
+      "tritanopia": "Tritanopi (blå)"
+    },
+    "contrast": {
+      "desc": "Fargekontrastmodus",
+      "modes": {
+        "high": "Høy",
+        "inverted": "Invertert",
+        "maximum": "Maksimalt",
+        "normal": "[no] Normal"
+      },
+      "title": "🎨 Kontrast"
     },
     "dyslexia": {
-      "title": "📖 Dyslexia Support",
       "desc": "Skrifter og verktøy for dysleksi",
-      "font": "Dyslexia Font",
+      "font": "[no] Dyslexia Font",
+      "highlight": "Linjehøydepunkter",
       "ruler": "Leseleder",
       "spacing": "Forbedret mellomrom",
-      "highlight": "Linjehøydepunkter"
+      "title": "[no] 📖 Dyslexia Support"
+    },
+    "fontSize": {
+      "desc": "Juster skriftstørrelse",
+      "levels": {
+        "extraLarge": "Ekstra stor",
+        "huge": "Stor",
+        "large": "Stor",
+        "normal": "[no] Normal"
+      },
+      "title": "🔤 Skriftstørrelse"
+    },
+    "keyboardNavigation": {
+      "desc": "Gjør alle elementer tastatur tilgjengelig",
+      "focusOrder": "Logisk fokus Bestill",
+      "focusVisible": "Synlig fokus",
+      "noKeyboardTraps": "Ingen tastaturfeller",
+      "tabIndex": "Faneindeks",
+      "title": "⌨️ Tastaturnavigasjon"
+    },
+    "keyboardShortcuts": {
+      "desc": "Se og lær snarveier",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: Reduser skrift",
+        "increaseFont": "Ctrl + +: Øk skriften",
+        "openLanguage": "Alt + L: Åpne språk",
+        "openSettings": "Alt + S: Åpne innstillinger",
+        "resetFont": "Ctrl + 0: Tilbakestill skrift",
+        "skipToContent": "Alt + 1: Hopp til innhold",
+        "skipToNav": "Alt + 2: Hopp til navigering",
+        "skipToSearch": "Alt + 3: Hopp til søk",
+        "toggleContrast": "Alt + C: Bytt kontrast",
+        "toggleMenu": "Alt + M: Bytt meny",
+        "toggleMotion": "Alt + R: Bytt ned bevegelse",
+        "toggleSimple": "Alt + P: Bytt enkelt modus",
+        "toggleTheme": "Alt + T: Bytt tema"
+      },
+      "showHelp": "Vis hjelp",
+      "title": "⌨️ Tastatursnarveier"
+    },
+    "language": {
+      "desc": "Velg grensesnittspråk",
+      "title": "🌐 Språk"
+    },
+    "letterSpacing": {
+      "desc": "Rom mellom bokstaver",
+      "levels": {
+        "normal": "[no] Normal",
+        "wide": "Bredt",
+        "wider": "[no] Wider"
+      },
+      "title": "🔠 Brevavstand"
+    },
+    "lineHeight": {
+      "desc": "Avstand mellom linjer",
+      "levels": {
+        "loose": "Løs",
+        "normal": "[no] Normal",
+        "relaxed": "Avslappet"
+      },
+      "title": "↕️ Linjehøyde"
     },
     "persistence": {
-      "title": "💾 Lagre innstillinger",
-      "desc": "Lagre tilgjengelige innstillinger lokalt",
       "autoSave": "Lagre automatisk",
-      "sync": "Synkroniser på tvers av enheter"
+      "desc": "Lagre tilgjengelige innstillinger lokalt",
+      "sync": "Synkroniser på tvers av enheter",
+      "title": "💾 Lagre innstillinger"
+    },
+    "readingMode": {
+      "dark": "Mørke",
+      "desc": "Optimerte skrifttyper og farger for utvidet lesing",
+      "light": "Lys",
+      "sepia": "[no] Sepia (Paper)",
+      "title": "👁️ Lesemodus"
+    },
+    "reduceMotion": {
+      "desc": "Stopp ikke-viktige animasjoner",
+      "respectSystem": "Respektsysteminnstilling",
+      "title": "🎞️ Reduser bevegelse"
     },
     "reset": {
-      "title": "🔄 Tilbakestill",
-      "desc": "Tilbakestill alle tilgjengelige innstillinger til standard",
+      "button": "Nullstill",
       "confirm": "Bekreft tilbakestilling",
-      "button": "Nullstill"
-    }
-  },
-  "_meta": {
-    "language": "no",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Tilbakestill alle tilgjengelige innstillinger til standard",
+      "title": "🔄 Tilbakestill"
+    },
+    "screenReader": {
+      "announcements": "Statusmeldinger",
+      "desc": "Forbedre kompatibilitet med NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Beskrivelser",
+      "labels": "Etiketter",
+      "liveRegions": "Levende regioner",
+      "title": "🔊 Skjermleserstøtte"
+    },
+    "simpleMode": {
+      "desc": "Forenklet grensesnitt med mindre distraksjon",
+      "title": "🧠 Enkel modus"
+    },
+    "subtitle": "Alternativer for å gjøre siden enklere å bruke for alle",
+    "title": "Tilgjengelighet"
   }
 }

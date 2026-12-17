@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Verktyg & Kalkylatorer",
-    "subtitle": "Juridiska räknare, dagliga verktyg och pedagogiska resurser",
-    "categories": {
-      "calc": "Kalkylatorer",
-      "learn": "Lärande",
-      "dhikr": "Dhikr",
-      "quran": "Koranen",
-      "stories": "Berättelser",
-      "utils": "Verktyg"
-    },
-    "actions": {
-      "open": "Öppet Öppet Öppet",
-      "use": "Användning",
-      "calculate": "Beräkning",
-      "start": "Börja",
-      "continue": "Fortsätt",
-      "reset": "Återställ",
-      "save": "Spara",
-      "export": "Export",
-      "import": "Importera import",
-      "share": "Dela",
-      "download": "Ladda ner",
-      "print": "Print"
-    },
-    "favorites": "Favoriter",
-    "addToFavorites": "Lägg till favoriter",
-    "removeFromFavorites": "Ta bort från favoriter",
-    "notes": "Anteckningar",
-    "addNote": "Lägg till Note",
-    "recentlyUsed": "Nyligen används",
-    "defaultSort": "Default Sort",
-    "zakat": {
-      "name": "Zakat Kalkylator",
-      "desc": "Beräkna din Zakat och Nisab automatiskt",
-      "goldPrice": "Guldpris per gram (21K)",
-      "cash": "Cash",
-      "gold": "Gold & Silver",
-      "trade": "Trade Goods",
-      "debtsOwed": "Skulder Owed till dig",
-      "debtsOwe": "Skulder du är skyldig",
-      "nisab": "Nisab",
-      "zakatDue": "Zakat Due",
-      "calculate": "Beräkning",
-      "result": "Resultat",
-      "fitr": "Zakat al-Fitr",
-      "persons": "Antal personer",
-      "amountPerPerson": "Belopp per person",
-      "total": "Totalt totalt"
-    },
-    "mawarith": {
-      "name": "arvkalkylator",
-      "desc": "arvdelar i gemensamma fall",
-      "estate": "Estate Value",
-      "wives": "fruar",
-      "sons": "Söner",
-      "daughters": "Dotter",
-      "father": "Fader Fader Fader",
-      "mother": "Mamma",
-      "grandfather": "Farfar",
-      "grandmother": "Mormor",
-      "brothers": "Bröder",
-      "sisters": "Systrar",
-      "paternalUncles": "Paternal Uncles",
-      "maternalUncles": "Maternella farbröder",
-      "calculate": "Beräkning",
-      "shares": "Aktier",
-      "details": "Detaljer"
-    },
-    "qibla": {
-      "name": "Qibla Direction",
-      "desc": "Qibla Angle från din plats, Live Compass Correcting Magnetic North Deviation",
-      "angle": "Angle",
-      "direction": "Riktning",
-      "compass": "Kompass",
-      "liveCompass": "Live Compass",
-      "calibrate": "Kalibrera",
-      "accuracy": "noggrannhet"
-    },
-    "prayerTimes": {
-      "name": "Beyer Times",
-      "desc": "Fajr till Isha, nedräkning, flera beräkningsmetoder och Madhabs"
-    },
-    "hijri": {
-      "name": "Hijri Kalender",
-      "desc": "Hijri - Gregorian Conversion, Events och Rekommenderad Fasting"
-    },
-    "qada": {
-      "name": "Saknade Fasts Tracker",
-      "desc": "Spela Missed Days och Track Making Them Up"
-    },
-    "hajj": {
-      "name": "Hajj & Umrah Guide",
-      "desc": "Ritual Steps och praktiska tips"
-    },
-    "mustajab": {
-      "name": "Besvarade bönetider",
-      "desc": "Times When Dua är besvarad och Khatm Dua"
-    },
-    "asma": {
-      "name": "Namn på Allah",
-      "desc": "De 99 namnen med betydelse"
-    },
-    "munasabat": {
-      "name": "Occasion Dhikr",
-      "desc": "Resa, sjuka, nöd, hem, mat"
-    },
-    "ramadan": {
-      "name": "Ramadan Kalender",
-      "desc": "Daily Dua och uppgifter, sista tio nätter och Eid"
-    },
-    "anbiya": {
-      "name": "Profeters berättelser",
-      "desc": "25 profeter med sina berättelser och lektioner"
-    },
-    "seerah": {
-      "name": "Profetisk biografi",
-      "desc": "Tidslinje för profetens liv"
-    },
-    "ibadat": {
-      "name": "Akter av Worship Guide",
-      "desc": "Wudu, bön skyldigheter & Sunnahs, fasta och Zakat"
-    },
-    "salah": {
-      "name": "Lär dig bön",
-      "desc": "Steg-för-steg guide för barn och nya muslimer"
-    },
-    "kidsAdab": {
-      "name": "Barnens manners berättelser",
-      "desc": "Sju korta berättelser om vacker etik"
-    },
-    "voiceAzkar": {
-      "name": "Spela in din röst med Dhikr",
-      "desc": "Personlig inspelare för din röst som kommer ihåg Gud"
-    },
-    "tadabbur": {
-      "name": "Tadabbur Journal",
-      "desc": "Skriv dina reflektioner på Koranverser"
-    },
-    "wird": {
-      "name": "Daglig Koran Läsa Tracker",
-      "desc": "Spåra dina dagliga Koransidor"
-    },
-    "tasbeeh": {
-      "name": "Grupp Tasbih",
-      "desc": "Separat räkning för varje person som samlar"
-    },
-    "noorCompanion": {
-      "name": "Noor Companion",
-      "desc": "Gentle Faith påminner dig konfigurera"
-    },
-    "cardMaker": {
-      "name": "Dawah Card Maker",
-      "desc": "Vänd varje vers, hadith eller dhikr till ett delbart bildkort"
-    },
-    "groupKhatma": {
-      "name": "Grupp Khatma",
-      "desc": "Distribuera delar bland deltagare och spår slutförande"
-    },
-    "sitesDir": {
-      "name": "Islamiska platser Directory",
-      "desc": "18 Referensplatser med avsnittsförklaringar"
-    },
-    "reciters": {
-      "name": "Reciters, Recitation & Radio",
-      "desc": "158 recitatörer med sina Surahs, Live Radio, Full Surah Laddar ner Offline"
-    },
-    "islamicVideos": {
-      "name": "Islamiska videobiblioteket",
-      "desc": "Verifierade YouTube-kanaler som kategoriseras av ålder, språk, fält"
-    },
-    "quiz": {
-      "name": "Quizzes",
-      "desc": "5820 frågor i Tafsir, Fiqh, Aqidah, Hadith med omedelbar korrigering"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "Fem böner i din stad, varning och Adhan Sound vid bönetid"
-    },
-    "noor": {
-      "name": "Noor al-Huda - utbildningsplan",
-      "desc": "18 avsnitt: Curriculum & Salaf Figures, Lessons, Seerah, Prophets, Names, Dhikr, Quizzes & Certificates, Kids Corner"
-    },
-    "noorApp": {
-      "name": "Noor Portal - App",
-      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zakat, Cards - Fungerar Offline"
-    },
-    "quizBank": {
-      "name": "Quizzes och certifikat",
-      "desc": "Tre frågetyper, veckovis utmaning, slutförandecertifikat"
-    },
-    "noorapp": {
-      "name": "Noor Gateway - App",
-      "desc": "Mushaf, adhkar, bönetider, radio, zakat och kort - fungerar offline"
-    },
-    "quizbank": {
-      "name": "Quizzes och certifikat",
-      "desc": "Fråga bank i tre typer, en veckovis utmaning och slutförande certifikat som dras på duk"
-    },
-    "groupkhatma": {
-      "name": "Grupp Khatmah",
-      "desc": "Distribuera delar bland deltagarna och spåra framsteg och engagemang"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "Förvandla vers, hadith eller dhikr till ett nedladdningsbart, delbart bildkort"
-    },
-    "quranfull": {
-      "name": "Den heliga Koranen",
-      "desc": "Komplett Mushaf - sura, delar, sök, recitation, översättning och tafsir"
-    },
-    "dailysystem": {
-      "name": "Muslimska Life System",
-      "desc": "Din dag bunden till bön - bön, dhikr och Koran vid varje bönetid"
-    },
-    "adhkar": {
-      "name": "Omfattande Adhkar",
-      "desc": "12 sektioner: morgon, kväll, sömn, efter bön, wudu, istighfar och mer"
-    },
-    "dhikrkit": {
-      "name": "Noor från Dhikr",
-      "desc": "Adhkar, du'as och hadither på ett ställe, med en räknare tasbeeh och en delbar länk"
-    },
-    "mushaf": {
-      "name": "Min Mushaf",
-      "desc": "Spåra din fullständiga Quran memorization"
-    },
-    "hadithcol": {
-      "name": "Den ädla hadithen",
-      "desc": "Urval från de sex böckerna, dokumenterade med berättare och betyg"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'in al-Nawawi",
-      "desc": "42 hadither samlade med en kort förklaring"
-    },
-    "kidsadab": {
-      "name": "Adab Stories för barn",
-      "desc": "Sju noveller om god moral"
-    },
-    "gtasbeeh": {
-      "name": "Grupp Tasbeeh",
-      "desc": "En separat räknare för varje person i samlingen"
-    },
-    "noorcompanion": {
-      "name": "Noor Companion",
-      "desc": "En lugn tro påminner dig konfigurera: intervall, innehållstyp och lugnt läge"
-    },
-    "visiting": {
-      "name": "Besök & Condolence Etikett",
-      "desc": "Besök de sjuka, kondoleanser och gratulationer"
-    },
-    "voiceazkar": {
-      "name": "Spela in din Adhkar",
-      "desc": "En personlig röstspelare medan du minns Gud"
-    },
-    "prayertimes": {
-      "name": "Beyer Times",
-      "desc": "Fajr till Isha, nedräkning, flera beräkningsmetoder och skolor"
-    },
-    "sitesdir": {
-      "name": "Islamiska platser Directory",
-      "desc": "18 referensplatser med en förklaring av varje webbplats sektioner"
-    },
-    "libfatwa": {
-      "name": "Fatwas",
-      "desc": "Dokumenterade fatwas klassificerade i dyrkan, transaktioner, fiqh och etikett"
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyassar",
-      "desc": "Tafsir av varje vers i Koranen med dess betydelse - 114 surahs"
-    },
-    "libsiraj": {
-      "name": "Al-Siraj fi Bayan Ghareeb al-Quran",
-      "desc": "Innebörden av sällsynta Koraniska ord - 6111 termer i 114 surahs med verstext och ordsökning"
-    },
-    "libhisn": {
-      "name": "Hisn al-Muslim",
-      "desc": "Morgon, kväll, sömn och mat adhkar - 132 kapitel med ljud"
-    },
-    "libkhutbah": {
-      "name": "Khutbahs",
-      "desc": "Khutbahs och lektioner i aqeedah, rening och etik"
-    },
-    "libtarikh": {
-      "name": "Islamisk historia",
-      "desc": "Händelser från profetens Hijrah till slutet av den osmanska staten"
-    },
-    "islamicvideos": {
-      "name": "Islamiska videobiblioteket",
-      "desc": "Lär dig, titta och dra nytta - dokumenterade YouTube-kanaler som klassificeras efter ålder, språk och fält"
-    },
-    "libquiz": {
-      "name": "Quizzes",
-      "desc": "5820 frågor i tafsir, fiqh, aqeedah och hadith, med omedelbar korrigering"
-    },
-    "b0": {
-      "name": "نونية فارس عباد عباد عباد",
-      "desc": "Audio recitation – din egen fil på Drive"
-    },
-    "b1": {
-      "name": "البداية",
-      "desc": "Ibn Kathir – din egen fil på Drive"
-    },
-    "b2": {
-      "name": "القرآن - كلمة كلمة",
-      "desc": "Din egen fil på Drive"
-    },
-    "b3": {
-      "name": "من من 🙂",
-      "desc": "Din egen fil på Drive"
-    },
-    "b4": {
-      "name": "من من",
-      "desc": "Din egen fil på Drive"
-    },
-    "b5": {
-      "name": "Ã ̧ Ã ̧ Ã ̧ Ã ̧ ̧ Ã ̧ Ã ̧ ̧ Ã ̧ Ã ̧ Ã ̧ Ã ̧ Ã ̧ ̧ ̧ ¥ الرسول الرسول |",
-      "desc": "Din egen fil på Drive"
-    },
-    "b6": {
-      "name": "من من",
-      "desc": "Din egen fil på Drive"
-    },
-    "b7": {
-      "name": "من من",
-      "desc": "Din egen fil på Drive"
-    },
-    "b8": {
-      "name": "الرحيق",
-      "desc": "Safi al-Rahman al-Mubarakpuri – din egen fil på Drive"
-    },
-    "b9": {
-      "name": "كلمة",
-      "desc": "Din egen fil på Drive"
-    },
-    "b10": {
-      "name": "ما ما المسلم جهله",
-      "desc": "Din egen fil på Drive"
-    },
-    "b11": {
-      "name": "100 وجواب عقيدة التوحيد",
-      "desc": "Din egen fil på Drive"
-    },
-    "b12": {
-      "name": "التفسير",
-      "desc": "Din egen fil på Drive"
-    },
-    "b13": {
-      "name": "اليوم 2 - القيامة",
-      "desc": "Din egen fil på Drive"
-    },
-    "b14": {
-      "name": "أصول",
-      "desc": "Abd al-Karim Zaydan - din egen fil på Drive"
-    },
-    "b15": {
-      "name": "أول القرآن 🙂",
-      "desc": "Din guide till att förstå och reflektera över Koranen – din egen fil"
-    },
-    "b16": {
-      "name": "فقه إلى 🙂",
-      "desc": "Din egen fil på Drive"
-    },
-    "b17": {
-      "name": "مدينة",
-      "desc": "Din egen fil på Drive"
-    },
-    "b18": {
-      "name": "{ | | | | | | | | | | | { | | | | | | | | | | | | | | | | | | | | | | | | | | | .",
-      "desc": "Din egen fil på Drive"
-    },
-    "b19": {
-      "name": "♥ ♥ ❤️",
-      "desc": "Dr Mustafa Mahmoud - din egen fil på Drive"
-    },
-    "b20": {
-      "name": "الجامع للبخاري كاملًا",
-      "desc": "Din egen fil på Drive"
-    },
-    "b21": {
-      "name": "Ã ̧ Ã ̧ ̧ ̧ ¥ ̧ ̧ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ̧ ¥ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ¥ الإسلام | | الإسلام | | | | | | | | | | | | | | من | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |",
-      "desc": "De ändrade historien - din egen fil på Drive"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Beräkning",
+      "continue": "Fortsätt",
+      "download": "Ladda ner",
+      "export": "[sv] Export",
+      "import": "Importera import",
+      "open": "Öppet Öppet Öppet",
+      "print": "[sv] Print",
+      "reset": "Återställ",
+      "save": "Spara",
+      "share": "Dela",
+      "start": "Börja",
+      "use": "Användning"
+    },
+    "addNote": "Lägg till Note",
+    "addToFavorites": "Lägg till favoriter",
+    "adhkar": {
+      "desc": "12 sektioner: morgon, kväll, sömn, efter bön, wudu, istighfar och mer",
+      "name": "Omfattande Adhkar"
+    },
+    "anbiya": {
+      "desc": "25 profeter med sina berättelser och lektioner",
+      "name": "Profeters berättelser"
+    },
+    "arbaeen": {
+      "desc": "42 hadither samlade med en kort förklaring",
+      "name": "[sv] Al-Arba'in al-Nawawi"
+    },
+    "asma": {
+      "desc": "De 99 namnen med betydelse",
+      "name": "Namn på Allah"
+    },
+    "athan": {
+      "desc": "Fem böner i din stad, varning och Adhan Sound vid bönetid",
+      "name": "[sv] Adhan Times"
+    },
+    "b0": {
+      "desc": "Audio recitation – din egen fil på Drive",
+      "name": "نونية فارس عباد عباد عباد"
+    },
+    "b1": {
+      "desc": "Ibn Kathir – din egen fil på Drive",
+      "name": "البداية"
+    },
+    "b10": {
+      "desc": "Din egen fil på Drive",
+      "name": "ما ما المسلم جهله"
+    },
+    "b11": {
+      "desc": "Din egen fil på Drive",
+      "name": "100 وجواب عقيدة التوحيد"
+    },
+    "b12": {
+      "desc": "Din egen fil på Drive",
+      "name": "التفسير"
+    },
+    "b13": {
+      "desc": "Din egen fil på Drive",
+      "name": "اليوم 2 - القيامة"
+    },
+    "b14": {
+      "desc": "Abd al-Karim Zaydan - din egen fil på Drive",
+      "name": "أصول"
+    },
+    "b15": {
+      "desc": "Din guide till att förstå och reflektera över Koranen – din egen fil",
+      "name": "أول القرآن 🙂"
+    },
+    "b16": {
+      "desc": "Din egen fil på Drive",
+      "name": "فقه إلى 🙂"
+    },
+    "b17": {
+      "desc": "Din egen fil på Drive",
+      "name": "مدينة"
+    },
+    "b18": {
+      "desc": "Din egen fil på Drive",
+      "name": "{ | | | | | | | | | | | { | | | | | | | | | | | | | | | | | | | | | | | | | | | ."
+    },
+    "b19": {
+      "desc": "Dr Mustafa Mahmoud - din egen fil på Drive",
+      "name": "♥ ♥ ❤️"
+    },
+    "b2": {
+      "desc": "Din egen fil på Drive",
+      "name": "القرآن - كلمة كلمة"
+    },
+    "b20": {
+      "desc": "Din egen fil på Drive",
+      "name": "الجامع للبخاري كاملًا"
+    },
+    "b21": {
+      "desc": "De ändrade historien - din egen fil på Drive",
+      "name": "Ã ̧ Ã ̧ ̧ ̧ ¥ ̧ ̧ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ̧ ¥ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ̧ ¥ ¥ الإسلام | | الإسلام | | | | | | | | | | | | | | من | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |"
+    },
+    "b3": {
+      "desc": "Din egen fil på Drive",
+      "name": "من من 🙂"
+    },
+    "b4": {
+      "desc": "Din egen fil på Drive",
+      "name": "من من"
+    },
+    "b5": {
+      "desc": "Din egen fil på Drive",
+      "name": "Ã ̧ Ã ̧ Ã ̧ Ã ̧ ̧ Ã ̧ Ã ̧ ̧ Ã ̧ Ã ̧ Ã ̧ Ã ̧ Ã ̧ ̧ ̧ ¥ الرسول الرسول |"
+    },
+    "b6": {
+      "desc": "Din egen fil på Drive",
+      "name": "من من"
+    },
+    "b7": {
+      "desc": "Din egen fil på Drive",
+      "name": "من من"
+    },
+    "b8": {
+      "desc": "Safi al-Rahman al-Mubarakpuri – din egen fil på Drive",
+      "name": "الرحيق"
+    },
+    "b9": {
+      "desc": "Din egen fil på Drive",
+      "name": "[sv] كلمة"
+    },
+    "cardMaker": {
+      "desc": "Vänd varje vers, hadith eller dhikr till ett delbart bildkort",
+      "name": "[sv] Dawah Card Maker"
+    },
+    "cardmaker": {
+      "desc": "Förvandla vers, hadith eller dhikr till ett nedladdningsbart, delbart bildkort",
+      "name": "[sv] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "Kalkylatorer",
+      "dhikr": "[sv] Dhikr",
+      "learn": "Lärande",
+      "quran": "Koranen",
+      "stories": "Berättelser",
+      "utils": "Verktyg"
+    },
+    "dailysystem": {
+      "desc": "Din dag bunden till bön - bön, dhikr och Koran vid varje bönetid",
+      "name": "Muslimska Life System"
+    },
+    "defaultSort": "[sv] Default Sort",
+    "dhikrkit": {
+      "desc": "Adhkar, du'as och hadither på ett ställe, med en räknare tasbeeh och en delbar länk",
+      "name": "Noor från Dhikr"
+    },
+    "favorites": "Favoriter",
+    "groupKhatma": {
+      "desc": "Distribuera delar bland deltagare och spår slutförande",
+      "name": "Grupp Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Distribuera delar bland deltagarna och spåra framsteg och engagemang",
+      "name": "Grupp Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "En separat räknare för varje person i samlingen",
+      "name": "Grupp Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Urval från de sex böckerna, dokumenterade med berättare och betyg",
+      "name": "Den ädla hadithen"
+    },
+    "hajj": {
+      "desc": "Ritual Steps och praktiska tips",
+      "name": "[sv] Hajj & Umrah Guide"
+    },
+    "hijri": {
+      "desc": "Hijri - Gregorian Conversion, Events och Rekommenderad Fasting",
+      "name": "Hijri Kalender"
+    },
+    "ibadat": {
+      "desc": "Wudu, bön skyldigheter & Sunnahs, fasta och Zakat",
+      "name": "Akter av Worship Guide"
+    },
+    "islamicVideos": {
+      "desc": "Verifierade YouTube-kanaler som kategoriseras av ålder, språk, fält",
+      "name": "Islamiska videobiblioteket"
+    },
+    "islamicvideos": {
+      "desc": "Lär dig, titta och dra nytta - dokumenterade YouTube-kanaler som klassificeras efter ålder, språk och fält",
+      "name": "Islamiska videobiblioteket"
+    },
+    "kidsAdab": {
+      "desc": "Sju korta berättelser om vacker etik",
+      "name": "Barnens manners berättelser"
+    },
+    "kidsadab": {
+      "desc": "Sju noveller om god moral",
+      "name": "Adab Stories för barn"
+    },
+    "libfatwa": {
+      "desc": "Dokumenterade fatwas klassificerade i dyrkan, transaktioner, fiqh och etikett",
+      "name": "[sv] Fatwas"
+    },
+    "libhisn": {
+      "desc": "Morgon, kväll, sömn och mat adhkar - 132 kapitel med ljud",
+      "name": "[sv] Hisn al-Muslim"
+    },
+    "libkhutbah": {
+      "desc": "Khutbahs och lektioner i aqeedah, rening och etik",
+      "name": "[sv] Khutbahs"
+    },
+    "libquiz": {
+      "desc": "5820 frågor i tafsir, fiqh, aqeedah och hadith, med omedelbar korrigering",
+      "name": "[sv] Quizzes"
+    },
+    "libsiraj": {
+      "desc": "Innebörden av sällsynta Koraniska ord - 6111 termer i 114 surahs med verstext och ordsökning",
+      "name": "[sv] Al-Siraj fi Bayan Ghareeb al-Quran"
+    },
+    "libtafsir": {
+      "desc": "Tafsir av varje vers i Koranen med dess betydelse - 114 surahs",
+      "name": "[sv] Tafsir al-Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Händelser från profetens Hijrah till slutet av den osmanska staten",
+      "name": "Islamisk historia"
+    },
+    "mawarith": {
+      "brothers": "Bröder",
+      "calculate": "Beräkning",
+      "daughters": "Dotter",
+      "desc": "arvdelar i gemensamma fall",
+      "details": "Detaljer",
+      "estate": "[sv] Estate Value",
+      "father": "Fader Fader Fader",
+      "grandfather": "Farfar",
+      "grandmother": "Mormor",
+      "maternalUncles": "Maternella farbröder",
+      "mother": "Mamma",
+      "name": "arvkalkylator",
+      "paternalUncles": "[sv] Paternal Uncles",
+      "shares": "Aktier",
+      "sisters": "Systrar",
+      "sons": "Söner",
+      "wives": "fruar"
+    },
+    "munasabat": {
+      "desc": "Resa, sjuka, nöd, hem, mat",
+      "name": "[sv] Occasion Dhikr"
+    },
+    "mushaf": {
+      "desc": "Spåra din fullständiga Quran memorization",
+      "name": "Min Mushaf"
+    },
+    "mustajab": {
+      "desc": "Times When Dua är besvarad och Khatm Dua",
+      "name": "Besvarade bönetider"
+    },
+    "noor": {
+      "desc": "18 avsnitt: Curriculum & Salaf Figures, Lessons, Seerah, Prophets, Names, Dhikr, Quizzes & Certificates, Kids Corner",
+      "name": "Noor al-Huda - utbildningsplan"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zakat, Cards - Fungerar Offline",
+      "name": "Noor Portal - App"
+    },
+    "noorCompanion": {
+      "desc": "Gentle Faith påminner dig konfigurera",
+      "name": "[sv] Noor Companion"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, bönetider, radio, zakat och kort - fungerar offline",
+      "name": "Noor Gateway - App"
+    },
+    "noorcompanion": {
+      "desc": "En lugn tro påminner dig konfigurera: intervall, innehållstyp och lugnt läge",
+      "name": "[sv] Noor Companion"
+    },
+    "notes": "Anteckningar",
+    "prayerTimes": {
+      "desc": "Fajr till Isha, nedräkning, flera beräkningsmetoder och Madhabs",
+      "name": "Beyer Times"
+    },
+    "prayertimes": {
+      "desc": "Fajr till Isha, nedräkning, flera beräkningsmetoder och skolor",
+      "name": "Beyer Times"
+    },
+    "qada": {
+      "desc": "Spela Missed Days och Track Making Them Up",
+      "name": "Saknade Fasts Tracker"
+    },
+    "qibla": {
+      "accuracy": "noggrannhet",
+      "angle": "[sv] Angle",
+      "calibrate": "Kalibrera",
+      "compass": "Kompass",
+      "desc": "Qibla Angle från din plats, Live Compass Correcting Magnetic North Deviation",
+      "direction": "Riktning",
+      "liveCompass": "[sv] Live Compass",
+      "name": "[sv] Qibla Direction"
+    },
+    "quiz": {
+      "desc": "5820 frågor i Tafsir, Fiqh, Aqidah, Hadith med omedelbar korrigering",
+      "name": "[sv] Quizzes"
+    },
+    "quizBank": {
+      "desc": "Tre frågetyper, veckovis utmaning, slutförandecertifikat",
+      "name": "Quizzes och certifikat"
+    },
+    "quizbank": {
+      "desc": "Fråga bank i tre typer, en veckovis utmaning och slutförande certifikat som dras på duk",
+      "name": "Quizzes och certifikat"
+    },
+    "quranfull": {
+      "desc": "Komplett Mushaf - sura, delar, sök, recitation, översättning och tafsir",
+      "name": "Den heliga Koranen"
+    },
+    "ramadan": {
+      "desc": "Daily Dua och uppgifter, sista tio nätter och Eid",
+      "name": "Ramadan Kalender"
+    },
+    "recentlyUsed": "Nyligen används",
+    "reciters": {
+      "desc": "158 recitatörer med sina Surahs, Live Radio, Full Surah Laddar ner Offline",
+      "name": "[sv] Reciters, Recitation & Radio"
+    },
+    "removeFromFavorites": "Ta bort från favoriter",
+    "salah": {
+      "desc": "Steg-för-steg guide för barn och nya muslimer",
+      "name": "Lär dig bön"
+    },
+    "seerah": {
+      "desc": "Tidslinje för profetens liv",
+      "name": "Profetisk biografi"
+    },
+    "sitesDir": {
+      "desc": "18 Referensplatser med avsnittsförklaringar",
+      "name": "Islamiska platser Directory"
+    },
+    "sitesdir": {
+      "desc": "18 referensplatser med en förklaring av varje webbplats sektioner",
+      "name": "Islamiska platser Directory"
+    },
+    "subtitle": "Juridiska räknare, dagliga verktyg och pedagogiska resurser",
+    "tadabbur": {
+      "desc": "Skriv dina reflektioner på Koranverser",
+      "name": "[sv] Tadabbur Journal"
+    },
+    "tasbeeh": {
+      "desc": "Separat räkning för varje person som samlar",
+      "name": "Grupp Tasbih"
+    },
+    "title": "Verktyg & Kalkylatorer",
+    "visiting": {
+      "desc": "Besök de sjuka, kondoleanser och gratulationer",
+      "name": "Besök & Condolence Etikett"
+    },
+    "voiceAzkar": {
+      "desc": "Personlig inspelare för din röst som kommer ihåg Gud",
+      "name": "Spela in din röst med Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "En personlig röstspelare medan du minns Gud",
+      "name": "Spela in din Adhkar"
+    },
+    "wird": {
+      "desc": "Spåra dina dagliga Koransidor",
+      "name": "Daglig Koran Läsa Tracker"
+    },
+    "zakat": {
+      "amountPerPerson": "Belopp per person",
+      "calculate": "Beräkning",
+      "cash": "[sv] Cash",
+      "debtsOwe": "Skulder du är skyldig",
+      "debtsOwed": "Skulder Owed till dig",
+      "desc": "Beräkna din Zakat och Nisab automatiskt",
+      "fitr": "[sv] Zakat al-Fitr",
+      "gold": "[sv] Gold & Silver",
+      "goldPrice": "Guldpris per gram (21K)",
+      "name": "Zakat Kalkylator",
+      "nisab": "[sv] Nisab",
+      "persons": "Antal personer",
+      "result": "Resultat",
+      "total": "Totalt totalt",
+      "trade": "[sv] Trade Goods",
+      "zakatDue": "[sv] Zakat Due"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

@@ -134,13 +134,13 @@
 </footer>
 
 <script type="module">
-import { APP_DAILY_VERSES, APP_DAILY_HADITHS, APP_DAILY_WISDOM } from "src/data/app-daily.js";
-import { ATHKAR_DATA } from "src/data/app-athkar.js";
-import { PROPHETS } from "src/data/prophets.js";
-import { SCHOLARS } from "src/data/scholars.js";
-import { HADITHS } from "src/data/hadiths.js";
-import { ENCYCLOPEDIA_CATEGORIES } from "src/data/encyclopedia-categories.js";
-import { SEERAH } from "src/data/seerah.js";
+import { APP_DAILY_VERSES, APP_DAILY_HADITHS, APP_DAILY_WISDOM } from "./src/data/app-daily.js";
+import { ATHKAR_DATA } from "./src/data/app-athkar.js";
+import { PROPHETS } from "./src/data/prophets.js";
+import { SCHOLARS } from "./src/data/scholars.js";
+import { HADITHS } from "./src/data/hadiths.js";
+import { ENCYCLOPEDIA_CATEGORIES } from "./src/data/encyclopedia-categories.js";
+import { SEERAH } from "./src/data/seerah.js";
 
 const STORAGE_KEY = "discover-history";
 const MAX_HISTORY = 20;
@@ -321,8 +321,8 @@ if (typeof openSearchModal === "function") {
 }
 </script>
 <script type="module">
-  import { createSearchModal, openSearchModal } from "src/components/search-modal.js";
-  import { registerDataSources } from "src/lib/search-content.js";
+  import { createSearchModal, openSearchModal } from "./src/components/search-modal.js";
+  import { registerDataSources } from "./src/lib/search-content.js";
   registerDataSources();
   createSearchModal();
   window.openSearchModal = openSearchModal;

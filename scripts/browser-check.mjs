@@ -58,7 +58,7 @@ const PINNED = [
 ];
 
 /** مجلدات لا صفحات فيها. */
-const SKIP_DIR = /node_modules|^\.git|^tests$|^scripts$|^vendor$|^dist$|^\.kilo/;
+const SKIP_DIR = /node_modules|^\.git|^tests$|^scripts$|^vendor$|^dist$|^\.kilo|^\.vercel/;
 
 /**
  * يكتشف كل صفحات HTML في المشروع تلقائيًا.

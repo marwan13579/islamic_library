@@ -66,7 +66,7 @@ const search = async (query) => {
   await page.waitForFunction(() => {
     const panel = document.getElementById("searchModalResults");
     return panel && !panel.hidden && panel.querySelectorAll(".search-modal-item").length > 0;
-  }, null, { timeout: 15000 });
+  }, null, { timeout: 30000 });
   // النتائج وحدها: اللوحاتُ المخفيّة فيها عناصرُها من اقتراحاتٍ وتاريخ.
   return page.$$eval("#searchModalResults .search-modal-item", (items) =>
     items.slice(0, 4).map((el) => ({

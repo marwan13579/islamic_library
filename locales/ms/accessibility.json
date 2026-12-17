@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "ms",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Kebolehcapaikan",
-    "subtitle": "Pilihan untuk membuat situs lebih mudah digunakan untuk semua orang",
-    "language": {
-      "title": "🌐 Bahasa",
-      "desc": "Pilih bahasa antarmuka"
-    },
-    "fontSize": {
-      "title": "🔤 Ukuran Fon",
-      "desc": "Laras font size",
-      "levels": {
-        "normal": "♪ Normal ♪",
-        "large": "Besar",
-        "extraLarge": "Greater",
-        "huge": "Huge"
-      }
-    },
-    "lineHeight": {
-      "title": "↕️ Tinggi Garis",
-      "desc": "Ruang antara garis",
-      "levels": {
-        "normal": "♪ Normal ♪",
-        "relaxed": "Tenang",
-        "loose": "Amerika"
-      }
-    },
-    "letterSpacing": {
-      "title": "🔠 Ruangjarak Surat",
-      "desc": "Ruang antara huruf",
-      "levels": {
-        "normal": "♪ Normal ♪",
-        "wide": "Wide",
-        "wider": "Wider"
-      }
-    },
-    "contrast": {
-      "title": "🎨 Kontras",
-      "desc": "Mod kontras warna",
-      "modes": {
-        "normal": "♪ Normal ♪",
-        "high": "SMA",
-        "maximum": "Maksimum",
-        "inverted": "Songsangkan"
-      }
-    },
     "accessibilityMode": {
-      "title": "♿ Mode Aksesibilitas",
       "desc": "Hidupkan ciri-ciri kebolehcapaian",
+      "disabled": "Dimatikan",
       "enabled": "Diaktifkan",
-      "disabled": "Dimatikan"
-    },
-    "reduceMotion": {
-      "title": "🎞️ Kurangi Gerak",
-      "desc": "Hentikan animasi non-esensial",
-      "respectSystem": "Pengaturan Sistem Penghormatan Bernilai"
-    },
-    "readingMode": {
-      "title": "👁️ Mode Pembacaan",
-      "desc": "Font dan warna teroptimum untuk pembacaan lanjutan",
-      "sepia": "Spanyol (Paper)",
-      "dark": "Kegelapan",
-      "light": "Terang"
-    },
-    "simpleMode": {
-      "title": "🧠 Sederhana",
-      "desc": "Antarmuka yang disederhanakan dengan sedikit gangguan"
-    },
-    "keyboardShortcuts": {
-      "title": "⌨️ Jalan Pintas Papan Kekunci",
-      "desc": "Lihat dan pelajari jalan pintas",
-      "showHelp": "Bantuan",
-      "shortcuts": {
-        "skipToContent": "Alt - 1: Langkah ke isi",
-        "skipToNav": "Alt + 2: Langkah ke navigasi",
-        "skipToSearch": "Alt + 3: Langkah untuk mencari",
-        "toggleMenu": "Alt + M: Menu toggle",
-        "toggleTheme": "Alt + T: Jungkitkan tema",
-        "openSettings": "Alt Alt + S: Buka pengaturan",
-        "openLanguage": "Bahasa Buka",
-        "increaseFont": "Ctrl Ctrl + + +: Naikkan fon",
-        "decreaseFont": "Ctrl Ctrl + -: Kurangkan font",
-        "resetFont": "Ctrl Ctrl + 0: Reset font",
-        "toggleContrast": "Alt + C: Kontras Jungkit",
-        "toggleMotion": "Alt + R: Jungkitkan gerakan kurangi",
-        "toggleSimple": "Alt Alt + P: Togol mode sederhana"
-      }
-    },
-    "screenReader": {
-      "title": "🔊 Dukungan Pembaca Layar",
-      "desc": "Keserasian keserasian keserasian keserasian keserasian keserasian keserasian keserasian dengan NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Pengumuman Status",
-      "liveRegions": "Wilayah Hidup",
-      "labels": "Label",
-      "descriptions": "Keterangan"
-    },
-    "keyboardNavigation": {
-      "title": "Navigasi Papan Ketik",
-      "desc": "Buat semua elemen aksesan papan ketik",
-      "focusVisible": "Fokus Dapat Dilihat pada Lilin",
-      "focusOrder": "Susunan Fokus Logika Logis",
-      "noKeyboardTraps": "Tiada Trap Papan Tik Papan Kekunci",
-      "tabIndex": "Indeks Tab"
+      "title": "♿ Mode Aksesibilitas"
     },
     "captions": {
-      "title": "🎥 Kapsi & Transkripsi",
       "desc": "Sokong aplikasi aplikasi untuk konten audio/video",
       "enabled": "Diaktifkan",
       "languages": "Bahasa Kapsi Bahasa",
+      "title": "🎥 Kapsi & Transkripsi",
       "transcripts": "Transkripsi Penuh"
     },
     "colorBlind": {
-      "title": "🌈 Dukungan Buta Warna",
+      "achromatopsia": "[ms] Achromatopsia (B/W)",
       "desc": "Skema warna-warna buta warna yang aman",
-      "protanopia": "Protanopia (Merah)",
       "deuteranopia": "(Hijau)",
-      "tritanopia": "(Biru)",
-      "achromatopsia": "Achromatopsia (B/W)"
+      "protanopia": "Protanopia (Merah)",
+      "title": "🌈 Dukungan Buta Warna",
+      "tritanopia": "(Biru)"
+    },
+    "contrast": {
+      "desc": "Mod kontras warna",
+      "modes": {
+        "high": "SMA",
+        "inverted": "Songsangkan",
+        "maximum": "Maksimum",
+        "normal": "♪ Normal ♪"
+      },
+      "title": "🎨 Kontras"
     },
     "dyslexia": {
-      "title": "📖 Dukungan Dyslexia",
       "desc": "Fonta dan alat untuk disleksia",
       "font": "Fonta Dyslexia",
+      "highlight": "Sorotan Garis",
       "ruler": "Penguasa Pembacaan Haus",
       "spacing": "Penjarakan Ditingkatkan",
-      "highlight": "Sorotan Garis"
+      "title": "📖 Dukungan Dyslexia"
+    },
+    "fontSize": {
+      "desc": "Laras font size",
+      "levels": {
+        "extraLarge": "Greater",
+        "huge": "[ms] Huge",
+        "large": "Besar",
+        "normal": "♪ Normal ♪"
+      },
+      "title": "🔤 Ukuran Fon"
+    },
+    "keyboardNavigation": {
+      "desc": "Buat semua elemen aksesan papan ketik",
+      "focusOrder": "Susunan Fokus Logika Logis",
+      "focusVisible": "Fokus Dapat Dilihat pada Lilin",
+      "noKeyboardTraps": "Tiada Trap Papan Tik Papan Kekunci",
+      "tabIndex": "Indeks Tab",
+      "title": "Navigasi Papan Ketik"
+    },
+    "keyboardShortcuts": {
+      "desc": "Lihat dan pelajari jalan pintas",
+      "shortcuts": {
+        "decreaseFont": "Ctrl Ctrl + -: Kurangkan font",
+        "increaseFont": "Ctrl Ctrl + + +: Naikkan fon",
+        "openLanguage": "Bahasa Buka",
+        "openSettings": "Alt Alt + S: Buka pengaturan",
+        "resetFont": "Ctrl Ctrl + 0: Reset font",
+        "skipToContent": "Alt - 1: Langkah ke isi",
+        "skipToNav": "Alt + 2: Langkah ke navigasi",
+        "skipToSearch": "Alt + 3: Langkah untuk mencari",
+        "toggleContrast": "Alt + C: Kontras Jungkit",
+        "toggleMenu": "Alt + M: Menu toggle",
+        "toggleMotion": "Alt + R: Jungkitkan gerakan kurangi",
+        "toggleSimple": "Alt Alt + P: Togol mode sederhana",
+        "toggleTheme": "Alt + T: Jungkitkan tema"
+      },
+      "showHelp": "Bantuan",
+      "title": "⌨️ Jalan Pintas Papan Kekunci"
+    },
+    "language": {
+      "desc": "Pilih bahasa antarmuka",
+      "title": "🌐 Bahasa"
+    },
+    "letterSpacing": {
+      "desc": "Ruang antara huruf",
+      "levels": {
+        "normal": "♪ Normal ♪",
+        "wide": "[ms] Wide",
+        "wider": "[ms] Wider"
+      },
+      "title": "🔠 Ruangjarak Surat"
+    },
+    "lineHeight": {
+      "desc": "Ruang antara garis",
+      "levels": {
+        "loose": "Amerika",
+        "normal": "♪ Normal ♪",
+        "relaxed": "Tenang"
+      },
+      "title": "↕️ Tinggi Garis"
     },
     "persistence": {
-      "title": "💾 Simpan Keutamaan",
-      "desc": "Keboleh capaikan",
       "autoSave": "Auto Simpan",
-      "sync": "[ Gambar di hlm."
+      "desc": "Keboleh capaikan",
+      "sync": "[ Gambar di hlm.",
+      "title": "💾 Simpan Keutamaan"
+    },
+    "readingMode": {
+      "dark": "Kegelapan",
+      "desc": "Font dan warna teroptimum untuk pembacaan lanjutan",
+      "light": "Terang",
+      "sepia": "Spanyol (Paper)",
+      "title": "👁️ Mode Pembacaan"
+    },
+    "reduceMotion": {
+      "desc": "Hentikan animasi non-esensial",
+      "respectSystem": "Pengaturan Sistem Penghormatan Bernilai",
+      "title": "🎞️ Kurangi Gerak"
     },
     "reset": {
-      "title": "🔄 Atur Ulang",
-      "desc": "Keboleh capaikan",
+      "button": "KAN",
       "confirm": "Konfirmasi Ulangtetap",
-      "button": "KAN"
-    }
-  },
-  "_meta": {
-    "language": "ms",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Keboleh capaikan",
+      "title": "🔄 Atur Ulang"
+    },
+    "screenReader": {
+      "announcements": "Pengumuman Status",
+      "desc": "Keserasian keserasian keserasian keserasian keserasian keserasian keserasian keserasian dengan NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Keterangan",
+      "labels": "Label",
+      "liveRegions": "Wilayah Hidup",
+      "title": "🔊 Dukungan Pembaca Layar"
+    },
+    "simpleMode": {
+      "desc": "Antarmuka yang disederhanakan dengan sedikit gangguan",
+      "title": "🧠 Sederhana"
+    },
+    "subtitle": "Pilihan untuk membuat situs lebih mudah digunakan untuk semua orang",
+    "title": "Kebolehcapaikan"
   }
 }

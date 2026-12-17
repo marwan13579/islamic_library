@@ -134,11 +134,11 @@
 </footer>
 
 <script type="module">
-import { APP_DAILY_VERSES, APP_DAILY_HADITHS, APP_DAILY_WISDOM } from "src/data/app-daily.js";
-import { HIJRI_EVENTS } from "src/data/hijri-events.js";
-import { isHijriToday, hijriShort } from "src/lib/dates.js";
-import { read, write, KEYS } from "src/lib/storage.js";
-import { toArNum } from "src/lib/text.js";
+import { APP_DAILY_VERSES, APP_DAILY_HADITHS, APP_DAILY_WISDOM } from "./src/data/app-daily.js";
+import { HIJRI_EVENTS } from "./src/data/hijri-events.js";
+import { isHijriToday, hijriShort } from "./src/lib/dates.js";
+import { read, write, KEYS } from "./src/lib/storage.js";
+import { toArNum } from "./src/lib/text.js";
 
 const TASKS_KEY = "daily-guide-tasks";
 const PROGRESS_KEY = "daily-guide-progress";
@@ -338,8 +338,8 @@ document.getElementById("resetDay")?.addEventListener("click", () => {
 render();
 </script>
 <script type="module">
-  import { createSearchModal, openSearchModal } from "src/components/search-modal.js";
-  import { registerDataSources } from "src/lib/search-content.js";
+  import { createSearchModal, openSearchModal } from "./src/components/search-modal.js";
+  import { registerDataSources } from "./src/lib/search-content.js";
   registerDataSources();
   createSearchModal();
   window.openSearchModal = openSearchModal;

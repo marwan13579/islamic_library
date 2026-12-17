@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "hu",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Iszlám történetek",
-    "subtitle": "Próféták története, Prófétai életrajz, és a gyermekek modora",
-    "categories": {
-      "anbiya": "Próféták történetei",
-      "seerah": "Prófétaéletrajz",
-      "kids": "Gyermekmesék",
-      "sahaba": "Társak történetei",
-      "tabiin": "Tabi 'in Stories",
-      "scholars": "Tudománytörténetek"
-    },
     "anbiya": {
-      "title": "Próféták történetei",
+      "audio": "Figyelj.",
       "count": "25 Próféták",
+      "hadithRef": "Hadith-hivatkozás",
+      "illustration": "[hu] Illustrations",
+      "lesson": "Tanulás",
       "list": [
         "Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad"
       ],
-      "story": "Történet",
-      "lesson": "Tanulás",
-      "references": "Hivatkozás",
+      "noImages": "A Próféták nem kerülnek ki a tiszteletből.",
       "quranRef": "Koran-hivatkozás",
-      "hadithRef": "Hadith-hivatkozás",
       "read": "Olvassa el a történetet",
-      "audio": "Figyelj.",
-      "illustration": "Illustrations",
-      "noImages": "A Próféták nem kerülnek ki a tiszteletből."
+      "references": "Hivatkozás",
+      "story": "Történet",
+      "title": "Próféták történetei"
     },
-    "seerah": {
-      "title": "Prófétaéletrajz",
-      "timeline": "Időpont",
-      "periods": {
-        "beforeProphecy": "Prófécia előtt",
-        "meccan": "Meccan",
-        "medinan": "Medinán",
-        "afterDeath": "Halál után"
-      },
-      "events": "Események",
-      "year": "Év",
-      "age": "Kor",
-      "location": "Hely",
-      "significance": "Jelentőség",
-      "relatedEvents": "Kapcsolódó események",
-      "map": "Térkép",
-      "battles": "Csata",
-      "treaties": "Szerződések",
-      "miracle": "Csoda",
-      "family": "Család",
-      "companions": "Társak"
+    "categories": {
+      "anbiya": "Próféták történetei",
+      "kids": "Gyermekmesék",
+      "sahaba": "Társak történetei",
+      "scholars": "Tudománytörténetek",
+      "seerah": "Prófétaéletrajz",
+      "tabiin": "Tabi 'in Stories"
     },
     "kids": {
-      "title": "Gyermek-modoros történetek",
-      "age": "Megfelelő életkor",
-      "values": "Megszerzett értékek",
-      "questions": "Vita kérdések",
       "activities": "Tevékenységek",
-      "moral": "Erkölcsi",
-      "readToChild": "Olvass gyermekednek!",
+      "age": "Megfelelő életkor",
       "audio": "Hallgassuk meg együtt",
-      "print": "Nyomtatás"
+      "moral": "Erkölcsi",
+      "print": "Nyomtatás",
+      "questions": "Vita kérdések",
+      "readToChild": "Olvass gyermekednek!",
+      "title": "Gyermek-modoros történetek",
+      "values": "Megszerzett értékek"
     },
     "reading": {
-      "title": "Olvasás",
-      "progress": "Előrehaladás",
-      "chapter": "Fejezet",
-      "timeLeft": "Bal oldali idő",
       "bookmark": "Könyvjelző",
+      "chapter": "Fejezet",
       "continue": "Folytatás",
       "finish": "Befejezés",
+      "progress": "Előrehaladás",
       "rate": "Áránytörténet",
-      "share": "Megosztás"
-    }
-  },
-  "_meta": {
-    "language": "hu",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "share": "Megosztás",
+      "timeLeft": "Bal oldali idő",
+      "title": "Olvasás"
+    },
+    "seerah": {
+      "age": "Kor",
+      "battles": "Csata",
+      "companions": "Társak",
+      "events": "Események",
+      "family": "Család",
+      "location": "Hely",
+      "map": "Térkép",
+      "miracle": "Csoda",
+      "periods": {
+        "afterDeath": "Halál után",
+        "beforeProphecy": "Prófécia előtt",
+        "meccan": "[hu] Meccan",
+        "medinan": "Medinán"
+      },
+      "relatedEvents": "Kapcsolódó események",
+      "significance": "Jelentőség",
+      "timeline": "Időpont",
+      "title": "Prófétaéletrajz",
+      "treaties": "Szerződések",
+      "year": "Év"
+    },
+    "subtitle": "Próféták története, Prófétai életrajz, és a gyermekek modora",
+    "title": "Iszlám történetek"
   }
 }

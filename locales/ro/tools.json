@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Unelte și calcule",
-    "subtitle": "Calculatori juridici, unelte zilnice şi resurse educaţionale",
-    "categories": {
-      "calc": "Calculatoare",
-      "learn": "Învăţare",
-      "dhikr": "Dhikr",
-      "quran": "Coran",
-      "stories": "Poveşti",
-      "utils": "Utilități"
-    },
-    "actions": {
-      "open": "Deschide",
-      "use": "Utilizare",
-      "calculate": "Calculează",
-      "start": "Start",
-      "continue": "Continuă",
-      "reset": "Reinițializează",
-      "save": "Salvează",
-      "export": "Exportă",
-      "import": "Importă",
-      "share": "Partajare",
-      "download": "Descărcare",
-      "print": "Tipărește"
-    },
-    "favorites": "Favorite",
-    "addToFavorites": "Adaugă la favorite",
-    "removeFromFavorites": "Elimină din favorite",
-    "notes": "Note",
-    "addNote": "Adaugă notă",
-    "recentlyUsed": "Folosit recent",
-    "defaultSort": "Sortare implicită",
-    "zakat": {
-      "name": "Calculator Zakat",
-      "desc": "Calculează-ţi Zakat şi Nisab Automat",
-      "goldPrice": "Prețul aurului pe gram (21K)",
-      "cash": "Cash",
-      "gold": "Aur și argint",
-      "trade": "Bunuri comerciale",
-      "debtsOwed": "Datorii datorate ţie",
-      "debtsOwe": "Îţi este dator",
-      "nisab": "Nisab",
-      "zakatDue": "Zakat Due",
-      "calculate": "Calculează",
-      "result": "Rezultatul",
-      "fitr": "Zakat al- Fitr",
-      "persons": "Număr de persoane",
-      "amountPerPerson": "Suma per persoană",
-      "total": "Total"
-    },
-    "mawarith": {
-      "name": "Calculator moștenire",
-      "desc": "Acţiunile moștenitorilor în cazurile comune",
-      "estate": "Valoare imobiliară",
-      "wives": "Soţii",
-      "sons": "Fii",
-      "daughters": "Fiice",
-      "father": "Tată.",
-      "mother": "Mamă.",
-      "grandfather": "Bunicule.",
-      "grandmother": "Bunico.",
-      "brothers": "Fraţi.",
-      "sisters": "Surori",
-      "paternalUncles": "Unchii paterni",
-      "maternalUncles": "Unchii materni",
-      "calculate": "Calculează",
-      "shares": "Părți",
-      "details": "Detalii"
-    },
-    "qibla": {
-      "name": "Direcţia Qibla",
-      "desc": "Unghiul Qibla de la locație, Compass live corectarea Deviație Magnetică Nord",
-      "angle": "Unghi",
-      "direction": "Direcţie",
-      "compass": "Compas",
-      "liveCompass": "Compas viu",
-      "calibrate": "Calibrare",
-      "accuracy": "Precizie"
-    },
-    "prayerTimes": {
-      "name": "Timpurile rugăciunii",
-      "desc": "Fajr către Isha, Numărătoare inversă, Metode de calcul multiple şi Madhabs"
-    },
-    "hijri": {
-      "name": "Calendarul Hijri",
-      "desc": "Hijri ↔ Gregorian Conversie, Evenimente, și Postul Recomandat"
-    },
-    "qada": {
-      "name": "Tracker de Fasts ratat",
-      "desc": "Înregistrați zile pierdute și urmări care le face în sus"
-    },
-    "hajj": {
-      "name": "Ghid Hajj & Umrah",
-      "desc": "Trepte rituale şi sfaturi practice"
-    },
-    "mustajab": {
-      "name": "Timpurile de rugăciune la care s - a răspuns",
-      "desc": "Ori când Dua este răspuns, și Khatm Dua"
-    },
-    "asma": {
-      "name": "Numele lui Allah",
-      "desc": "Cele 99 de nume cu semnificaţii"
-    },
-    "munasabat": {
-      "name": "Ocazie Dhikr",
-      "desc": "Călătorie, boală, suferinţă, casă, mâncare"
-    },
-    "ramadan": {
-      "name": "Calendar RamadanName",
-      "desc": "Zilnic Dua și sarcini, Ultimele zece nopți și Eid"
-    },
-    "anbiya": {
-      "name": "Poveştile profeţilor",
-      "desc": "25 Profeţi cu poveştile şi lecţiile lor"
-    },
-    "seerah": {
-      "name": "Biografie profetică",
-      "desc": "Calendarul vieții Profetului "
-    },
-    "ibadat": {
-      "name": "Actele de închinare Ghid",
-      "desc": "Wudu, obligațiile de rugăciune & Sunnahs, post și Zakat"
-    },
-    "salah": {
-      "name": "Să învăţăm rugăciunea",
-      "desc": "Ghid pas cu pas pentru copii și noi musulmani"
-    },
-    "kidsAdab": {
-      "name": "Poveşti despre maniere pentru copii",
-      "desc": "Șapte povestiri scurte despre o etică frumoasă"
-    },
-    "voiceAzkar": {
-      "name": "Înregistrează-ţi vocea cu Dhikr",
-      "desc": "Recorder personal pentru vocea ta amintindu-şi de Allah"
-    },
-    "tadabbur": {
-      "name": "Jurnalul Tadabbur",
-      "desc": "Scrie - ţi reflecţiile asupra versetelor coranice"
-    },
-    "wird": {
-      "name": "Zilnic Quran Reading tracker",
-      "desc": "Urmăriţi-vă zilnic paginile de Coran"
-    },
-    "tasbeeh": {
-      "name": "Grupul Tasbih",
-      "desc": "Counter separat pentru fiecare persoană în adunare"
-    },
-    "noorCompanion": {
-      "name": "Noor Companion",
-      "desc": "Amintire de credință blândă pe care o configurați"
-    },
-    "cardMaker": {
-      "name": "Creator de cărţi Dawah",
-      "desc": "Transformă orice vers, Hadith, sau Dhikr într-un card de imagine partajabil"
-    },
-    "groupKhatma": {
-      "name": "Grupul Khatma",
-      "desc": "Distribuie piese printre participanți și finalizarea liniilor"
-    },
-    "sitesDir": {
-      "name": "Director Site-uri islamice",
-      "desc": "18 Site-uri de referință cu explicații ale secțiunii"
-    },
-    "reciters": {
-      "name": "Reciteri, recitații și radiouri",
-      "desc": "158 Reciteri cu Surahs lor, Live Radio, Full Surah descarcă offline"
-    },
-    "islamicVideos": {
-      "name": "Biblioteca video islamică",
-      "desc": "Canale verificate YouTube clasificate după vârstă, limbă, câmp"
-    },
-    "quiz": {
-      "name": "Testicule",
-      "desc": "5820 Întrebări în Tafsir, Fiqh, Aqidah, Hadith cu corecție instantanee"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "Cinci rugăciuni în oraşul vostru, alertă şi sunet de adhan în timpul rugăciunii"
-    },
-    "noor": {
-      "name": "Noor al-Huda ",
-      "desc": "18 Secţiuni: Curriculum & Salaf Figures, Lecţii, Seerah, Profeţi, Nume, Dhikr, Quizzes & Certificate, Copii Corner"
-    },
-    "noorApp": {
-      "name": "Portalul Noor ",
-      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zakat, Carduri "
-    },
-    "quizBank": {
-      "name": "Quizzes & Certificate",
-      "desc": "Trei tipuri de întrebări, provocări săptămânale, certificate de completare"
-    },
-    "noorapp": {
-      "name": "Noor Gateway ",
-      "desc": "Mushaf, adhkar, timpi de rugăciune, radio, zakat și cărți "
-    },
-    "quizbank": {
-      "name": "Quizzes & Certificate",
-      "desc": "Banca de intrebari in trei tipuri, o provocare saptamanala, si certificate de finalizare trase pe panza"
-    },
-    "groupkhatma": {
-      "name": "Grupul Khatmah",
-      "desc": "Distribuiți părți între participanți și urmăriți progresul și dedicarea"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "Transformă orice verset, hadith sau dhikr într-un card de imagine downloadable, partajabil"
-    },
-    "quranfull": {
-      "name": "Sfântul Coran",
-      "desc": "Mushaf complet Surahs, piese, căutare, recitare, traducere și tafsir"
-    },
-    "dailysystem": {
-      "name": "Sistemul de viaţă musulman",
-      "desc": "Ziua ta legata de rugaciune, rugaciune, dhikr si Coran la fiecare ora de rugaciune"
-    },
-    "adhkar": {
-      "name": "Adhkar cuprinzător",
-      "desc": "12 secţiuni: dimineaţa, seara, somn, după rugăciune, wudu, este de departe şi mai mult"
-    },
-    "dhikrkit": {
-      "name": "Noor of Dhikr",
-      "desc": "Adhkar, du'as și hadiths într-un singur loc, cu un contra tasbeeh și o legătură partajabilă"
-    },
-    "mushaf": {
-      "name": "Mushaf al meu",
-      "desc": "Urmăriţi memorarea completă a Coranului"
-    },
-    "hadithcol": {
-      "name": "Nobilul Hadith",
-      "desc": "Selecţii din cele şase cărţi, documentate cu narator şi grad"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'in al-Nawawi",
-      "desc": "42 hadith colectate cu o scurtă explicație"
-    },
-    "kidsadab": {
-      "name": "Poveşti Adab pentru copii",
-      "desc": "Şapte povestiri despre bunele morale"
-    },
-    "gtasbeeh": {
-      "name": "Grupul Tasbeeh",
-      "desc": "Un contor separat pentru fiecare persoană din adunare"
-    },
-    "noorcompanion": {
-      "name": "Noor Companion",
-      "desc": "O credință calmă vă amintește configurați: interval, tip de conținut și modul calm"
-    },
-    "visiting": {
-      "name": "Etichetă de vizită şi condoleanţe",
-      "desc": "Vizitarea bolnavilor, condoleanţe şi felicitări"
-    },
-    "voiceazkar": {
-      "name": "Înregistrează-ţi Adhkar",
-      "desc": "Un reportofon personal în timp ce vă amintiţi de Allah"
-    },
-    "prayertimes": {
-      "name": "Timpurile rugăciunii",
-      "desc": "Fajr către Isha, numărătoare inversă, metode de calcul multiple și școli"
-    },
-    "sitesdir": {
-      "name": "Director Site-uri islamice",
-      "desc": "18 site-uri de referință cu o explicație a secțiunilor fiecărui site"
-    },
-    "libfatwa": {
-      "name": "Fatwas.",
-      "desc": "Fat documentat a fost clasificat în cult, tranzacții, fiqh și eticheta"
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyassar",
-      "desc": "Tafsir din fiecare verset al Coranului cu înţelesul său 114 sura"
-    },
-    "libsiraj": {
-      "name": "Al-Siraj fi Bayan Ghareeb al-Quran",
-      "desc": "Semnificaţii de cuvinte rare Quranic "
-    },
-    "libhisn": {
-      "name": "Hist al- Musulman",
-      "desc": "Dimineaţa, seara, somn şi alimente adhkar "
-    },
-    "libkhutbah": {
-      "name": "Khutbah",
-      "desc": "Khutbah și lecții în aqeedah, purificare și etică"
-    },
-    "libtarikh": {
-      "name": "Istoria islamică",
-      "desc": "Evenimente de la Hijrah Profetului la sfârșitul statului otoman"
-    },
-    "islamicvideos": {
-      "name": "Biblioteca video islamică",
-      "desc": "Învățați, urmăriți și beneficiați de pe canalele YouTube documentate clasificate după vârstă, limbă și domeniu"
-    },
-    "libquiz": {
-      "name": "Testicule",
-      "desc": "5820 întrebări în tafsir, fiqh, aqeeda și hadith, cu corecție instantanee"
-    },
-    "b0": {
-      "name": "De ce?",
-      "desc": "Recitaţie audio "
-    },
-    "b1": {
-      "name": "* * * * * * * *",
-      "desc": "Ibn Kathir "
-    },
-    "b2": {
-      "name": "Nu-ţi face griji.",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b3": {
-      "name": "* * * * * * * *",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b4": {
-      "name": "رسائل من النبي",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b5": {
-      "name": "على خطى الرسول",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b6": {
-      "name": "رسائل من الصحابة",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b7": {
-      "name": "* * * * * * * * *",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b8": {
-      "name": "De ce?",
-      "desc": "Safi al-Rahman al-Mubarakpuri"
-    },
-    "b9": {
-      "name": "كلمة",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b10": {
-      "name": "Nu-ţi face griji.",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b11": {
-      "name": "O sută de ani.",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b12": {
-      "name": "* * * * * * * *",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b13": {
-      "name": "Nu-ţi face griji.",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b14": {
-      "name": "أصول الدعوة",
-      "desc": "Abd al-Karim Zaydan "
-    },
-    "b15": {
-      "name": "Nu.",
-      "desc": "Ghidul dvs. pentru înțelegerea și reflectarea asupra Quran "
-    },
-    "b16": {
-      "name": "Nu-ţi face griji.",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b17": {
-      "name": "Nu-ţi face griji.",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b18": {
-      "name": "Nu-ţi face griji.",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b19": {
-      "name": "في الحب والحياة",
-      "desc": "Dr. Mustafa Mahmoud"
-    },
-    "b20": {
-      "name": "== Legături externe ==",
-      "desc": "Dosarul tău pe Drive"
-    },
-    "b21": {
-      "name": "Nu-ţi face griji.",
-      "desc": "Au schimbat cursul de istorie."
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Calculează",
+      "continue": "Continuă",
+      "download": "Descărcare",
+      "export": "Exportă",
+      "import": "Importă",
+      "open": "Deschide",
+      "print": "Tipărește",
+      "reset": "Reinițializează",
+      "save": "Salvează",
+      "share": "Partajare",
+      "start": "[ro] Start",
+      "use": "Utilizare"
+    },
+    "addNote": "Adaugă notă",
+    "addToFavorites": "Adaugă la favorite",
+    "adhkar": {
+      "desc": "12 secţiuni: dimineaţa, seara, somn, după rugăciune, wudu, este de departe şi mai mult",
+      "name": "Adhkar cuprinzător"
+    },
+    "anbiya": {
+      "desc": "25 Profeţi cu poveştile şi lecţiile lor",
+      "name": "Poveştile profeţilor"
+    },
+    "arbaeen": {
+      "desc": "42 hadith colectate cu o scurtă explicație",
+      "name": "[ro] Al-Arba'in al-Nawawi"
+    },
+    "asma": {
+      "desc": "Cele 99 de nume cu semnificaţii",
+      "name": "Numele lui Allah"
+    },
+    "athan": {
+      "desc": "Cinci rugăciuni în oraşul vostru, alertă şi sunet de adhan în timpul rugăciunii",
+      "name": "[ro] Adhan Times"
+    },
+    "b0": {
+      "desc": "Recitaţie audio ",
+      "name": "De ce?"
+    },
+    "b1": {
+      "desc": "Ibn Kathir ",
+      "name": "* * * * * * * *"
+    },
+    "b10": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "Nu-ţi face griji."
+    },
+    "b11": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "O sută de ani."
+    },
+    "b12": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "* * * * * * * *"
+    },
+    "b13": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "Nu-ţi face griji."
+    },
+    "b14": {
+      "desc": "Abd al-Karim Zaydan ",
+      "name": "[ro] أصول الدعوة"
+    },
+    "b15": {
+      "desc": "Ghidul dvs. pentru înțelegerea și reflectarea asupra Quran ",
+      "name": "Nu."
+    },
+    "b16": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "Nu-ţi face griji."
+    },
+    "b17": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "Nu-ţi face griji."
+    },
+    "b18": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "Nu-ţi face griji."
+    },
+    "b19": {
+      "desc": "Dr. Mustafa Mahmoud",
+      "name": "[ro] في الحب والحياة"
+    },
+    "b2": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "Nu-ţi face griji."
+    },
+    "b20": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "== Legături externe =="
+    },
+    "b21": {
+      "desc": "Au schimbat cursul de istorie.",
+      "name": "Nu-ţi face griji."
+    },
+    "b3": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "* * * * * * * *"
+    },
+    "b4": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "[ro] رسائل من النبي"
+    },
+    "b5": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "[ro] على خطى الرسول"
+    },
+    "b6": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "[ro] رسائل من الصحابة"
+    },
+    "b7": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "* * * * * * * * *"
+    },
+    "b8": {
+      "desc": "Safi al-Rahman al-Mubarakpuri",
+      "name": "De ce?"
+    },
+    "b9": {
+      "desc": "Dosarul tău pe Drive",
+      "name": "[ro] كلمة"
+    },
+    "cardMaker": {
+      "desc": "Transformă orice vers, Hadith, sau Dhikr într-un card de imagine partajabil",
+      "name": "Creator de cărţi Dawah"
+    },
+    "cardmaker": {
+      "desc": "Transformă orice verset, hadith sau dhikr într-un card de imagine downloadable, partajabil",
+      "name": "[ro] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "Calculatoare",
+      "dhikr": "[ro] Dhikr",
+      "learn": "Învăţare",
+      "quran": "Coran",
+      "stories": "Poveşti",
+      "utils": "Utilități"
+    },
+    "dailysystem": {
+      "desc": "Ziua ta legata de rugaciune, rugaciune, dhikr si Coran la fiecare ora de rugaciune",
+      "name": "Sistemul de viaţă musulman"
+    },
+    "defaultSort": "Sortare implicită",
+    "dhikrkit": {
+      "desc": "Adhkar, du'as și hadiths într-un singur loc, cu un contra tasbeeh și o legătură partajabilă",
+      "name": "[ro] Noor of Dhikr"
+    },
+    "favorites": "Favorite",
+    "groupKhatma": {
+      "desc": "Distribuie piese printre participanți și finalizarea liniilor",
+      "name": "Grupul Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Distribuiți părți între participanți și urmăriți progresul și dedicarea",
+      "name": "Grupul Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "Un contor separat pentru fiecare persoană din adunare",
+      "name": "Grupul Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Selecţii din cele şase cărţi, documentate cu narator şi grad",
+      "name": "Nobilul Hadith"
+    },
+    "hajj": {
+      "desc": "Trepte rituale şi sfaturi practice",
+      "name": "Ghid Hajj & Umrah"
+    },
+    "hijri": {
+      "desc": "Hijri ↔ Gregorian Conversie, Evenimente, și Postul Recomandat",
+      "name": "Calendarul Hijri"
+    },
+    "ibadat": {
+      "desc": "Wudu, obligațiile de rugăciune & Sunnahs, post și Zakat",
+      "name": "Actele de închinare Ghid"
+    },
+    "islamicVideos": {
+      "desc": "Canale verificate YouTube clasificate după vârstă, limbă, câmp",
+      "name": "Biblioteca video islamică"
+    },
+    "islamicvideos": {
+      "desc": "Învățați, urmăriți și beneficiați de pe canalele YouTube documentate clasificate după vârstă, limbă și domeniu",
+      "name": "Biblioteca video islamică"
+    },
+    "kidsAdab": {
+      "desc": "Șapte povestiri scurte despre o etică frumoasă",
+      "name": "Poveşti despre maniere pentru copii"
+    },
+    "kidsadab": {
+      "desc": "Şapte povestiri despre bunele morale",
+      "name": "Poveşti Adab pentru copii"
+    },
+    "libfatwa": {
+      "desc": "Fat documentat a fost clasificat în cult, tranzacții, fiqh și eticheta",
+      "name": "Fatwas."
+    },
+    "libhisn": {
+      "desc": "Dimineaţa, seara, somn şi alimente adhkar ",
+      "name": "Hist al- Musulman"
+    },
+    "libkhutbah": {
+      "desc": "Khutbah și lecții în aqeedah, purificare și etică",
+      "name": "Khutbah"
+    },
+    "libquiz": {
+      "desc": "5820 întrebări în tafsir, fiqh, aqeeda și hadith, cu corecție instantanee",
+      "name": "Testicule"
+    },
+    "libsiraj": {
+      "desc": "Semnificaţii de cuvinte rare Quranic ",
+      "name": "[ro] Al-Siraj fi Bayan Ghareeb al-Quran"
+    },
+    "libtafsir": {
+      "desc": "Tafsir din fiecare verset al Coranului cu înţelesul său 114 sura",
+      "name": "[ro] Tafsir al-Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Evenimente de la Hijrah Profetului la sfârșitul statului otoman",
+      "name": "Istoria islamică"
+    },
+    "mawarith": {
+      "brothers": "Fraţi.",
+      "calculate": "Calculează",
+      "daughters": "Fiice",
+      "desc": "Acţiunile moștenitorilor în cazurile comune",
+      "details": "Detalii",
+      "estate": "Valoare imobiliară",
+      "father": "Tată.",
+      "grandfather": "Bunicule.",
+      "grandmother": "Bunico.",
+      "maternalUncles": "Unchii materni",
+      "mother": "Mamă.",
+      "name": "Calculator moștenire",
+      "paternalUncles": "Unchii paterni",
+      "shares": "Părți",
+      "sisters": "Surori",
+      "sons": "Fii",
+      "wives": "Soţii"
+    },
+    "munasabat": {
+      "desc": "Călătorie, boală, suferinţă, casă, mâncare",
+      "name": "Ocazie Dhikr"
+    },
+    "mushaf": {
+      "desc": "Urmăriţi memorarea completă a Coranului",
+      "name": "Mushaf al meu"
+    },
+    "mustajab": {
+      "desc": "Ori când Dua este răspuns, și Khatm Dua",
+      "name": "Timpurile de rugăciune la care s - a răspuns"
+    },
+    "noor": {
+      "desc": "18 Secţiuni: Curriculum & Salaf Figures, Lecţii, Seerah, Profeţi, Nume, Dhikr, Quizzes & Certificate, Copii Corner",
+      "name": "Noor al-Huda "
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zakat, Carduri ",
+      "name": "Portalul Noor "
+    },
+    "noorCompanion": {
+      "desc": "Amintire de credință blândă pe care o configurați",
+      "name": "[ro] Noor Companion"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, timpi de rugăciune, radio, zakat și cărți ",
+      "name": "Noor Gateway "
+    },
+    "noorcompanion": {
+      "desc": "O credință calmă vă amintește configurați: interval, tip de conținut și modul calm",
+      "name": "[ro] Noor Companion"
+    },
+    "notes": "Note",
+    "prayerTimes": {
+      "desc": "Fajr către Isha, Numărătoare inversă, Metode de calcul multiple şi Madhabs",
+      "name": "Timpurile rugăciunii"
+    },
+    "prayertimes": {
+      "desc": "Fajr către Isha, numărătoare inversă, metode de calcul multiple și școli",
+      "name": "Timpurile rugăciunii"
+    },
+    "qada": {
+      "desc": "Înregistrați zile pierdute și urmări care le face în sus",
+      "name": "Tracker de Fasts ratat"
+    },
+    "qibla": {
+      "accuracy": "Precizie",
+      "angle": "Unghi",
+      "calibrate": "Calibrare",
+      "compass": "Compas",
+      "desc": "Unghiul Qibla de la locație, Compass live corectarea Deviație Magnetică Nord",
+      "direction": "Direcţie",
+      "liveCompass": "Compas viu",
+      "name": "Direcţia Qibla"
+    },
+    "quiz": {
+      "desc": "5820 Întrebări în Tafsir, Fiqh, Aqidah, Hadith cu corecție instantanee",
+      "name": "Testicule"
+    },
+    "quizBank": {
+      "desc": "Trei tipuri de întrebări, provocări săptămânale, certificate de completare",
+      "name": "Quizzes & Certificate"
+    },
+    "quizbank": {
+      "desc": "Banca de intrebari in trei tipuri, o provocare saptamanala, si certificate de finalizare trase pe panza",
+      "name": "Quizzes & Certificate"
+    },
+    "quranfull": {
+      "desc": "Mushaf complet Surahs, piese, căutare, recitare, traducere și tafsir",
+      "name": "Sfântul Coran"
+    },
+    "ramadan": {
+      "desc": "Zilnic Dua și sarcini, Ultimele zece nopți și Eid",
+      "name": "Calendar RamadanName"
+    },
+    "recentlyUsed": "Folosit recent",
+    "reciters": {
+      "desc": "158 Reciteri cu Surahs lor, Live Radio, Full Surah descarcă offline",
+      "name": "Reciteri, recitații și radiouri"
+    },
+    "removeFromFavorites": "Elimină din favorite",
+    "salah": {
+      "desc": "Ghid pas cu pas pentru copii și noi musulmani",
+      "name": "Să învăţăm rugăciunea"
+    },
+    "seerah": {
+      "desc": "Calendarul vieții Profetului ",
+      "name": "Biografie profetică"
+    },
+    "sitesDir": {
+      "desc": "18 Site-uri de referință cu explicații ale secțiunii",
+      "name": "Director Site-uri islamice"
+    },
+    "sitesdir": {
+      "desc": "18 site-uri de referință cu o explicație a secțiunilor fiecărui site",
+      "name": "Director Site-uri islamice"
+    },
+    "subtitle": "Calculatori juridici, unelte zilnice şi resurse educaţionale",
+    "tadabbur": {
+      "desc": "Scrie - ţi reflecţiile asupra versetelor coranice",
+      "name": "Jurnalul Tadabbur"
+    },
+    "tasbeeh": {
+      "desc": "Counter separat pentru fiecare persoană în adunare",
+      "name": "Grupul Tasbih"
+    },
+    "title": "Unelte și calcule",
+    "visiting": {
+      "desc": "Vizitarea bolnavilor, condoleanţe şi felicitări",
+      "name": "Etichetă de vizită şi condoleanţe"
+    },
+    "voiceAzkar": {
+      "desc": "Recorder personal pentru vocea ta amintindu-şi de Allah",
+      "name": "Înregistrează-ţi vocea cu Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "Un reportofon personal în timp ce vă amintiţi de Allah",
+      "name": "Înregistrează-ţi Adhkar"
+    },
+    "wird": {
+      "desc": "Urmăriţi-vă zilnic paginile de Coran",
+      "name": "Zilnic Quran Reading tracker"
+    },
+    "zakat": {
+      "amountPerPerson": "Suma per persoană",
+      "calculate": "Calculează",
+      "cash": "[ro] Cash",
+      "debtsOwe": "Îţi este dator",
+      "debtsOwed": "Datorii datorate ţie",
+      "desc": "Calculează-ţi Zakat şi Nisab Automat",
+      "fitr": "Zakat al- Fitr",
+      "gold": "Aur și argint",
+      "goldPrice": "Prețul aurului pe gram (21K)",
+      "name": "Calculator Zakat",
+      "nisab": "[ro] Nisab",
+      "persons": "Număr de persoane",
+      "result": "Rezultatul",
+      "total": "[ro] Total",
+      "trade": "Bunuri comerciale",
+      "zakatDue": "[ro] Zakat Due"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

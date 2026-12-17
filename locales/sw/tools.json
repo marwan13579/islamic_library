@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Vyombo na Calculators",
-    "subtitle": "Calculators ya kisheria, Vyombo vya Kila siku, na Rasilimali za Elimu",
-    "categories": {
-      "calc": "Calculator ya",
-      "learn": "Kujifunza kujifunza kujifunza",
-      "dhikr": "Dhikr ya",
-      "quran": "Qur’an Tukufu",
-      "stories": "Hadithi za hadithi",
-      "utils": "Huduma za"
-    },
-    "actions": {
-      "open": "Ufunguzi wa Open Open Open",
-      "use": "Matumizi ya matumizi",
-      "calculate": "Hesabu ya Hesabu",
-      "start": "Mwanzo wa kuanza",
-      "continue": "Endelea Endelea Endelea Endelea Endelea",
-      "reset": "Kuundwa upya",
-      "save": "Kuokoa kuokoa kuokoa",
-      "export": "Mauzo ya nje",
-      "import": "Uwekezaji wa",
-      "share": "Kushiriki",
-      "download": "Download mchezo Download",
-      "print": "Uchapishaji wa"
-    },
-    "favorites": "Kocha Bora",
-    "addToFavorites": "Ongeza kwa favorites",
-    "removeFromFavorites": "Kuondoa kutoka kwa favorites",
-    "notes": "Mapendekezo ya",
-    "addNote": "Ongeza ujumbe",
-    "recentlyUsed": "Hivi karibuni kutumika",
-    "defaultSort": "Aina ya uharibifu",
-    "zakat": {
-      "name": "Calculator ya Zaka",
-      "desc": "Kuhesabu Zakat yako na Nisab moja kwa moja",
-      "goldPrice": "Bei ya dhahabu kwa Gramu (21K)",
-      "cash": "Fedha taslimu",
-      "gold": "Dhahabu na Fedha",
-      "trade": "Bidhaa za Biashara",
-      "debtsOwed": "Malipo kwa ajili yako",
-      "debtsOwe": "Malipo yako",
-      "nisab": "Nisabu",
-      "zakatDue": "Zaka ya Kutokana",
-      "calculate": "Hesabu ya Hesabu",
-      "result": "Matokeo ya matokeo",
-      "fitr": "Zakat al-Fitr",
-      "persons": "Idadi ya watu",
-      "amountPerPerson": "Idadi ya watu",
-      "total": "Jumla ya jumla"
-    },
-    "mawarith": {
-      "name": "Haki ya Calculator",
-      "desc": "Heir anashiriki katika kesi za kawaida",
-      "estate": "Thamani ya mali isiyohamishika",
-      "wives": "Wanawake",
-      "sons": "Watoto wa kiume",
-      "daughters": "Wasichana",
-      "father": "Baba mzazi",
-      "mother": "Mama Mama Mama Mama Mama",
-      "grandfather": "Baba mzazi",
-      "grandmother": "Bibi mkubwa",
-      "brothers": "Ndugu zangu",
-      "sisters": "Akina dada",
-      "paternalUncles": "Wazazi wa marehemu",
-      "maternalUncles": "Wazazi wa marehemu",
-      "calculate": "Hesabu ya Hesabu",
-      "shares": "Kushiriki",
-      "details": "Maelezo zaidi"
-    },
-    "qibla": {
-      "name": "Mwongozo wa Qibla",
-      "desc": "Libla angle kutoka eneo lako, Kuishi Compass Kurekebisha Magnetic North Deviation",
-      "angle": "Angel ya Malaika",
-      "direction": "Mwelekeo wa mwelekeo",
-      "compass": "Kukubaliana",
-      "liveCompass": "Kuishi pamoja",
-      "calibrate": "Calibrate ya",
-      "accuracy": "Usahihi wa"
-    },
-    "prayerTimes": {
-      "name": "Sala ya Nyakati",
-      "desc": "Fajr kwa Isha, Countdown, Mbinu nyingi za kuhesabu na Madhabs"
-    },
-    "hijri": {
-      "name": "Kalenda ya Kiislamu",
-      "desc": "Hiari ya Mapinduzi ya Gregori, Matukio, na Kufunga Iliyopendekezwa"
-    },
-    "qada": {
-      "name": "Kupotea kwa haraka Tracker",
-      "desc": "Rekodi waliopotea siku na kufuatilia kufanya nao juu"
-    },
-    "hajj": {
-      "name": "Mwongozo wa Hajj & Umrah",
-      "desc": "Hatua za haraka na vidokezo vya vitendo"
-    },
-    "mustajab": {
-      "name": "Wakati wa Maombi",
-      "desc": "Wakati wa kujibu maswali hayo, Bi."
-    },
-    "asma": {
-      "name": "Majina ya Mwenyezi Mungu",
-      "desc": "Majina 99 ya majina"
-    },
-    "munasabat": {
-      "name": "Mkutano wa Dhikr",
-      "desc": "Kusafiri, Ugonjwa, Distress, Nyumbani, Chakula"
-    },
-    "ramadan": {
-      "name": "Kalenda ya Ramadhan",
-      "desc": "Dua ya kila siku na majukumu, usiku wa mwisho na Eid"
-    },
-    "anbiya": {
-      "name": "Hadithi za Mitume",
-      "desc": "25 Manabii na hadithi zao"
-    },
-    "seerah": {
-      "name": "Wasifu wa Unabii",
-      "desc": "Maisha ya Nabii Muhammad"
-    },
-    "ibadat": {
-      "name": "Kuongoza Ibada ya Swala",
-      "desc": "Hudu, Wajibu wa Sala na Sunnah, Kufunga, na Zakat"
-    },
-    "salah": {
-      "name": "Kujifunza sala",
-      "desc": "Mwongozo wa hatua kwa hatua kwa watoto na Waislamu wapya"
-    },
-    "kidsAdab": {
-      "name": "Hadithi za watoto",
-      "desc": "Hadithi saba fupi kuhusu maadili mazuri"
-    },
-    "voiceAzkar": {
-      "name": "Sikiliza sauti yako kwa Dhikr",
-      "desc": "Wakumbushe watu sauti yako kwa kumkumbuka Mungu."
-    },
-    "tadabbur": {
-      "name": "Jarida la Tadabbur",
-      "desc": "Andika Maoni Yako Kuhusu Quran"
-    },
-    "wird": {
-      "name": "Daily Quran Kusoma Tracker",
-      "desc": "Fuatilia makala zako za kila siku"
-    },
-    "tasbeeh": {
-      "name": "Kikundi cha Tasbih",
-      "desc": "Kuingiliana kwa kila mtu katika mikutano"
-    },
-    "noorCompanion": {
-      "name": "Noor ya Companion",
-      "desc": "Imani ya Kweli Inakumbusha Kuwa Wewe U Mwaminifu"
-    },
-    "cardMaker": {
-      "name": "Dawa ya Card Maker",
-      "desc": "Kugeuza aya yoyote, Hadith, au Dhikr katika kadi ya picha ya pamoja"
-    },
-    "groupKhatma": {
-      "name": "Kikundi cha Khatma",
-      "desc": "Kugawanya sehemu kati ya washiriki na kufuatilia Completion"
-    },
-    "sitesDir": {
-      "name": "Orodha ya tovuti za Kiislamu",
-      "desc": "Maeneo 18 ya kumbukumbu na maelezo ya sehemu"
-    },
-    "reciters": {
-      "name": "Wapokeaji, Recitation & Radio",
-      "desc": "158 Wapokeaji na Sura zao, Redio ya Live, Full Surah downloads Offline"
-    },
-    "islamicVideos": {
-      "name": "Maktaba ya Video ya Kiislamu",
-      "desc": "Vituo vya YouTube vilivyothibitishwa na Umri, Lugha, Field"
-    },
-    "quiz": {
-      "name": "wa wa wa wa",
-      "desc": "5820 Maswali katika Tafsir, Fiqh, Aqidah, Hadithi na Marekebisho ya Papo hapo"
-    },
-    "athan": {
-      "name": "Adhana Times",
-      "desc": "5 Sala katika mji wako, tahadhari na sauti ya Adhana wakati wa sala"
-    },
-    "noor": {
-      "name": "Noor al-Huda – Mtaala wa Elimu",
-      "desc": "18 Sehemu: Mitaala & Salaf Takwimu, Masomo, Seerah, Manabii, Majina, Dhikr, Quizzes & Vyeti, Watoto Corner"
-    },
-    "noorApp": {
-      "name": "Tovuti ya Noor - App",
-      "desc": "Mushaf, Dhikr, Sala Times, Radio, Zakat, Kadi — Kazi Offline"
-    },
-    "quizBank": {
-      "name": "Mafunzo & Certificates",
-      "desc": "Aina tatu za Maswali, Changamoto ya Kila wiki, Vyeti vyas"
-    },
-    "noorapp": {
-      "name": "Njia ya Noor – App",
-      "desc": "Mushaf, adhkar, nyakati za maombi, redio, zakat na kadi - kazi nje ya mtandao"
-    },
-    "quizbank": {
-      "name": "Mafunzo & Certificates",
-      "desc": "Benki ya swali katika aina tatu, changamoto ya kila wiki, na vyeti vya kukamilika vilivyotolewa kwenye turubai"
-    },
-    "groupkhatma": {
-      "name": "Kikundi cha Khatmah",
-      "desc": "Kushiriki sehemu kati ya washiriki na kufuatilia maendeleo na kujitolea"
-    },
-    "cardmaker": {
-      "name": "Kadi ya biashara",
-      "desc": "Badilisha aya yoyote, hadithi au dhikr katika kadi ya picha ya kupakuliwa, inayoweza kugawanywa"
-    },
-    "quranfull": {
-      "name": "Qur’ani Tukufu",
-      "desc": "Mushaf - Surah, sehemu, utafutaji, kusoma, tafsiri na tafsir"
-    },
-    "dailysystem": {
-      "name": "Mfumo wa Maisha ya Kiislamu",
-      "desc": "“Na simamisheni Sala, na toeni Zaka, na toeni Zaka, na toeni Zaka."
-    },
-    "adhkar": {
-      "name": "Maelezo ya jumla",
-      "desc": "Sehemu za 12: asubuhi, jioni, usingizi, baada ya sala, wudu, istighfar na zaidi"
-    },
-    "dhikrkit": {
-      "name": "Noor ya Dhikr",
-      "desc": "Al Azhar yasisitiza kuwa kuvaa Hijabu ni lazima kwa mujibu maamurisho ya Qur'ani Tukufu"
-    },
-    "mushaf": {
-      "name": "Mushaf wangu",
-      "desc": "Soma Qur’ani Tukufu kwa ukamilifu"
-    },
-    "hadithcol": {
-      "name": "Hadithi nzuri ya Hadith",
-      "desc": "Uchaguzi kutoka kwa Vitabu Sita, vilivyoandikwa na msimuliaji na darasa"
-    },
-    "arbaeen": {
-      "name": "Al-Arba’in al-Nawawi",
-      "desc": "42 Hadithi zilizokusanywa kwa maelezo mafupi"
-    },
-    "kidsadab": {
-      "name": "Hadithi za Adab kwa watoto",
-      "desc": "Hadithi saba fupi kuhusu maadili mema"
-    },
-    "gtasbeeh": {
-      "name": "Kikundi cha Tasbeeh",
-      "desc": "tofauti kwa kila mtu katika mkutano"
-    },
-    "noorcompanion": {
-      "name": "Noor ya Companion",
-      "desc": "Kumbuka imani ya utulivu unayosanidi: muda, aina ya maudhui na hali ya utulivu"
-    },
-    "visiting": {
-      "name": "Kutembelea na Condolence Etiquette",
-      "desc": "Kuwatembelea wagonjwa, salamu na pongezi"
-    },
-    "voiceazkar": {
-      "name": "Kuthibitisha Adhkar yako",
-      "desc": "Sauti ya Mungu inarekodi wakati unamkumbuka Mungu"
-    },
-    "prayertimes": {
-      "name": "Sala ya Nyakati",
-      "desc": "Fajr kwa Isha, hesabu, mbinu nyingi za hesabu na shule"
-    },
-    "sitesdir": {
-      "name": "Orodha ya tovuti za Kiislamu",
-      "desc": "Maeneo ya kumbukumbu ya 18 na maelezo ya sehemu za kila tovuti"
-    },
-    "libfatwa": {
-      "name": "Fatwa ya",
-      "desc": "Fatwa zilizoainishwa katika ibada, shughuli, fiqh na etiquette"
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyasar",
-      "desc": "Kila aya ya Qur’an ina maana yake."
-    },
-    "libsiraj": {
-      "name": "Al-Imam Al-Imam Al-Imam Al-Imam Al-Imam Al-Imam Al-Imam Al-Mahdiynah",
-      "desc": "Maana ya maneno nadra ya Qur’an – maneno 6111 katika sura 114 na maandishi ya aya na utafutaji wa neno"
-    },
-    "libhisn": {
-      "name": "Al-Muslimuun",
-      "desc": "Asubuhi, jioni, kulala na adhkar ya chakula - sura za 132 na sauti"
-    },
-    "libkhutbah": {
-      "name": "Khutbah za",
-      "desc": "Khutbah na masomo katika aqeedah, utakaso na maadili"
-    },
-    "libtarikh": {
-      "name": "Historia ya Kiislamu",
-      "desc": "Matukio kutoka Hijrah ya Mtume hadi mwisho wa Dola ya Ottoman"
-    },
-    "islamicvideos": {
-      "name": "Maktaba ya Video ya Kiislamu",
-      "desc": "Jifunze, angalia na kufaidika - vituo vya YouTube vilivyoorodheshwa na umri, lugha na uwanja"
-    },
-    "libquiz": {
-      "name": "wa wa wa wa",
-      "desc": "5820 maswali katika tafsir, fiqh, aqeedah na hadithi, na marekebisho ya papo hapo"
-    },
-    "b0": {
-      "name": "Kwa mfano;",
-      "desc": "Sauti ya sauti - faili yako mwenyewe kwenye gari"
-    },
-    "b1": {
-      "name": "Kwa mfano,",
-      "desc": "Ibn Kathir - faili yako mwenyewe kwenye gari"
-    },
-    "b2": {
-      "name": "Picha zote na Wizara ya Mambo ya Ndani ya Nchi.",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b3": {
-      "name": "Kwa mfano;",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b4": {
-      "name": "Kwa mfano;",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b5": {
-      "name": "Kwa mfano;",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b6": {
-      "name": "Kwa mfano;",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b7": {
-      "name": "Kwa mfano;",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b8": {
-      "name": "Kwa mfano,",
-      "desc": "Safi al-Rahman al-Mubarakpuri - faili yako mwenyewe kwenye Hifadhi"
-    },
-    "b9": {
-      "name": "Kwa hivyo",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b10": {
-      "name": "Kwa mfano;",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b11": {
-      "name": "100 kwa wakati mmoja.",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b12": {
-      "name": "Kwa mfano,",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b13": {
-      "name": "Picha zote na Wizara ya Mambo ya Ndani ya Nchi. ....................................................................",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b14": {
-      "name": "Kwa mfano,",
-      "desc": "Abd al-Karim Zaydan - faili yako mwenyewe kwenye gari"
-    },
-    "b15": {
-      "name": "Kwa mfano;",
-      "desc": "Kuongoza mji wako na kuingia mji wako."
-    },
-    "b16": {
-      "name": "Kwa mfano,",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b17": {
-      "name": "Kwa mfano,",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b18": {
-      "name": "Kwa mfano,",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b19": {
-      "name": "Kwa mfano;",
-      "desc": "Dr. Mustafa Mahmoud – faili yako mwenyewe kwenye gari"
-    },
-    "b20": {
-      "name": "Kwa mfano;",
-      "desc": "Faili yako mwenyewe kwenye gari"
-    },
-    "b21": {
-      "name": "Kwa mfano;",
-      "desc": "Badilisha mwenendo wa historia - faili yako mwenyewe kwenye Hifadhi"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Hesabu ya Hesabu",
+      "continue": "Endelea Endelea Endelea Endelea Endelea",
+      "download": "Download mchezo Download",
+      "export": "Mauzo ya nje",
+      "import": "Uwekezaji wa",
+      "open": "Ufunguzi wa Open Open Open",
+      "print": "Uchapishaji wa",
+      "reset": "Kuundwa upya",
+      "save": "Kuokoa kuokoa kuokoa",
+      "share": "Kushiriki",
+      "start": "Mwanzo wa kuanza",
+      "use": "Matumizi ya matumizi"
+    },
+    "addNote": "Ongeza ujumbe",
+    "addToFavorites": "Ongeza kwa favorites",
+    "adhkar": {
+      "desc": "Sehemu za 12: asubuhi, jioni, usingizi, baada ya sala, wudu, istighfar na zaidi",
+      "name": "Maelezo ya jumla"
+    },
+    "anbiya": {
+      "desc": "25 Manabii na hadithi zao",
+      "name": "Hadithi za Mitume"
+    },
+    "arbaeen": {
+      "desc": "42 Hadithi zilizokusanywa kwa maelezo mafupi",
+      "name": "Al-Arba’in al-Nawawi"
+    },
+    "asma": {
+      "desc": "Majina 99 ya majina",
+      "name": "Majina ya Mwenyezi Mungu"
+    },
+    "athan": {
+      "desc": "5 Sala katika mji wako, tahadhari na sauti ya Adhana wakati wa sala",
+      "name": "Adhana Times"
+    },
+    "b0": {
+      "desc": "Sauti ya sauti - faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b1": {
+      "desc": "Ibn Kathir - faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano,"
+    },
+    "b10": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b11": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "100 kwa wakati mmoja."
+    },
+    "b12": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano,"
+    },
+    "b13": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Picha zote na Wizara ya Mambo ya Ndani ya Nchi. ...................................................................."
+    },
+    "b14": {
+      "desc": "Abd al-Karim Zaydan - faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano,"
+    },
+    "b15": {
+      "desc": "Kuongoza mji wako na kuingia mji wako.",
+      "name": "Kwa mfano;"
+    },
+    "b16": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano,"
+    },
+    "b17": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano,"
+    },
+    "b18": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano,"
+    },
+    "b19": {
+      "desc": "Dr. Mustafa Mahmoud – faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b2": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Picha zote na Wizara ya Mambo ya Ndani ya Nchi."
+    },
+    "b20": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b21": {
+      "desc": "Badilisha mwenendo wa historia - faili yako mwenyewe kwenye Hifadhi",
+      "name": "Kwa mfano;"
+    },
+    "b3": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b4": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b5": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b6": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b7": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa mfano;"
+    },
+    "b8": {
+      "desc": "Safi al-Rahman al-Mubarakpuri - faili yako mwenyewe kwenye Hifadhi",
+      "name": "Kwa mfano,"
+    },
+    "b9": {
+      "desc": "Faili yako mwenyewe kwenye gari",
+      "name": "Kwa hivyo"
+    },
+    "cardMaker": {
+      "desc": "Kugeuza aya yoyote, Hadith, au Dhikr katika kadi ya picha ya pamoja",
+      "name": "Dawa ya Card Maker"
+    },
+    "cardmaker": {
+      "desc": "Badilisha aya yoyote, hadithi au dhikr katika kadi ya picha ya kupakuliwa, inayoweza kugawanywa",
+      "name": "Kadi ya biashara"
+    },
+    "categories": {
+      "calc": "Calculator ya",
+      "dhikr": "Dhikr ya",
+      "learn": "Kujifunza kujifunza kujifunza",
+      "quran": "Qur’an Tukufu",
+      "stories": "Hadithi za hadithi",
+      "utils": "Huduma za"
+    },
+    "dailysystem": {
+      "desc": "“Na simamisheni Sala, na toeni Zaka, na toeni Zaka, na toeni Zaka.",
+      "name": "Mfumo wa Maisha ya Kiislamu"
+    },
+    "defaultSort": "Aina ya uharibifu",
+    "dhikrkit": {
+      "desc": "Al Azhar yasisitiza kuwa kuvaa Hijabu ni lazima kwa mujibu maamurisho ya Qur'ani Tukufu",
+      "name": "Noor ya Dhikr"
+    },
+    "favorites": "Kocha Bora",
+    "groupKhatma": {
+      "desc": "Kugawanya sehemu kati ya washiriki na kufuatilia Completion",
+      "name": "Kikundi cha Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Kushiriki sehemu kati ya washiriki na kufuatilia maendeleo na kujitolea",
+      "name": "Kikundi cha Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "tofauti kwa kila mtu katika mkutano",
+      "name": "Kikundi cha Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Uchaguzi kutoka kwa Vitabu Sita, vilivyoandikwa na msimuliaji na darasa",
+      "name": "Hadithi nzuri ya Hadith"
+    },
+    "hajj": {
+      "desc": "Hatua za haraka na vidokezo vya vitendo",
+      "name": "Mwongozo wa Hajj & Umrah"
+    },
+    "hijri": {
+      "desc": "Hiari ya Mapinduzi ya Gregori, Matukio, na Kufunga Iliyopendekezwa",
+      "name": "Kalenda ya Kiislamu"
+    },
+    "ibadat": {
+      "desc": "Hudu, Wajibu wa Sala na Sunnah, Kufunga, na Zakat",
+      "name": "Kuongoza Ibada ya Swala"
+    },
+    "islamicVideos": {
+      "desc": "Vituo vya YouTube vilivyothibitishwa na Umri, Lugha, Field",
+      "name": "Maktaba ya Video ya Kiislamu"
+    },
+    "islamicvideos": {
+      "desc": "Jifunze, angalia na kufaidika - vituo vya YouTube vilivyoorodheshwa na umri, lugha na uwanja",
+      "name": "Maktaba ya Video ya Kiislamu"
+    },
+    "kidsAdab": {
+      "desc": "Hadithi saba fupi kuhusu maadili mazuri",
+      "name": "Hadithi za watoto"
+    },
+    "kidsadab": {
+      "desc": "Hadithi saba fupi kuhusu maadili mema",
+      "name": "Hadithi za Adab kwa watoto"
+    },
+    "libfatwa": {
+      "desc": "Fatwa zilizoainishwa katika ibada, shughuli, fiqh na etiquette",
+      "name": "Fatwa ya"
+    },
+    "libhisn": {
+      "desc": "Asubuhi, jioni, kulala na adhkar ya chakula - sura za 132 na sauti",
+      "name": "Al-Muslimuun"
+    },
+    "libkhutbah": {
+      "desc": "Khutbah na masomo katika aqeedah, utakaso na maadili",
+      "name": "Khutbah za"
+    },
+    "libquiz": {
+      "desc": "5820 maswali katika tafsir, fiqh, aqeedah na hadithi, na marekebisho ya papo hapo",
+      "name": "wa wa wa wa"
+    },
+    "libsiraj": {
+      "desc": "Maana ya maneno nadra ya Qur’an – maneno 6111 katika sura 114 na maandishi ya aya na utafutaji wa neno",
+      "name": "Al-Imam Al-Imam Al-Imam Al-Imam Al-Imam Al-Imam Al-Imam Al-Mahdiynah"
+    },
+    "libtafsir": {
+      "desc": "Kila aya ya Qur’an ina maana yake.",
+      "name": "Tafsir al-Muyasar"
+    },
+    "libtarikh": {
+      "desc": "Matukio kutoka Hijrah ya Mtume hadi mwisho wa Dola ya Ottoman",
+      "name": "Historia ya Kiislamu"
+    },
+    "mawarith": {
+      "brothers": "Ndugu zangu",
+      "calculate": "Hesabu ya Hesabu",
+      "daughters": "Wasichana",
+      "desc": "Heir anashiriki katika kesi za kawaida",
+      "details": "Maelezo zaidi",
+      "estate": "Thamani ya mali isiyohamishika",
+      "father": "Baba mzazi",
+      "grandfather": "Baba mzazi",
+      "grandmother": "Bibi mkubwa",
+      "maternalUncles": "Wazazi wa marehemu",
+      "mother": "Mama Mama Mama Mama Mama",
+      "name": "Haki ya Calculator",
+      "paternalUncles": "Wazazi wa marehemu",
+      "shares": "Kushiriki",
+      "sisters": "Akina dada",
+      "sons": "Watoto wa kiume",
+      "wives": "Wanawake"
+    },
+    "munasabat": {
+      "desc": "Kusafiri, Ugonjwa, Distress, Nyumbani, Chakula",
+      "name": "Mkutano wa Dhikr"
+    },
+    "mushaf": {
+      "desc": "Soma Qur’ani Tukufu kwa ukamilifu",
+      "name": "Mushaf wangu"
+    },
+    "mustajab": {
+      "desc": "Wakati wa kujibu maswali hayo, Bi.",
+      "name": "Wakati wa Maombi"
+    },
+    "noor": {
+      "desc": "18 Sehemu: Mitaala & Salaf Takwimu, Masomo, Seerah, Manabii, Majina, Dhikr, Quizzes & Vyeti, Watoto Corner",
+      "name": "Noor al-Huda – Mtaala wa Elimu"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Sala Times, Radio, Zakat, Kadi — Kazi Offline",
+      "name": "Tovuti ya Noor - App"
+    },
+    "noorCompanion": {
+      "desc": "Imani ya Kweli Inakumbusha Kuwa Wewe U Mwaminifu",
+      "name": "Noor ya Companion"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, nyakati za maombi, redio, zakat na kadi - kazi nje ya mtandao",
+      "name": "Njia ya Noor – App"
+    },
+    "noorcompanion": {
+      "desc": "Kumbuka imani ya utulivu unayosanidi: muda, aina ya maudhui na hali ya utulivu",
+      "name": "Noor ya Companion"
+    },
+    "notes": "Mapendekezo ya",
+    "prayerTimes": {
+      "desc": "Fajr kwa Isha, Countdown, Mbinu nyingi za kuhesabu na Madhabs",
+      "name": "Sala ya Nyakati"
+    },
+    "prayertimes": {
+      "desc": "Fajr kwa Isha, hesabu, mbinu nyingi za hesabu na shule",
+      "name": "Sala ya Nyakati"
+    },
+    "qada": {
+      "desc": "Rekodi waliopotea siku na kufuatilia kufanya nao juu",
+      "name": "Kupotea kwa haraka Tracker"
+    },
+    "qibla": {
+      "accuracy": "Usahihi wa",
+      "angle": "Angel ya Malaika",
+      "calibrate": "Calibrate ya",
+      "compass": "Kukubaliana",
+      "desc": "Libla angle kutoka eneo lako, Kuishi Compass Kurekebisha Magnetic North Deviation",
+      "direction": "Mwelekeo wa mwelekeo",
+      "liveCompass": "Kuishi pamoja",
+      "name": "Mwongozo wa Qibla"
+    },
+    "quiz": {
+      "desc": "5820 Maswali katika Tafsir, Fiqh, Aqidah, Hadithi na Marekebisho ya Papo hapo",
+      "name": "wa wa wa wa"
+    },
+    "quizBank": {
+      "desc": "Aina tatu za Maswali, Changamoto ya Kila wiki, Vyeti vyas",
+      "name": "Mafunzo & Certificates"
+    },
+    "quizbank": {
+      "desc": "Benki ya swali katika aina tatu, changamoto ya kila wiki, na vyeti vya kukamilika vilivyotolewa kwenye turubai",
+      "name": "Mafunzo & Certificates"
+    },
+    "quranfull": {
+      "desc": "Mushaf - Surah, sehemu, utafutaji, kusoma, tafsiri na tafsir",
+      "name": "Qur’ani Tukufu"
+    },
+    "ramadan": {
+      "desc": "Dua ya kila siku na majukumu, usiku wa mwisho na Eid",
+      "name": "Kalenda ya Ramadhan"
+    },
+    "recentlyUsed": "Hivi karibuni kutumika",
+    "reciters": {
+      "desc": "158 Wapokeaji na Sura zao, Redio ya Live, Full Surah downloads Offline",
+      "name": "Wapokeaji, Recitation & Radio"
+    },
+    "removeFromFavorites": "Kuondoa kutoka kwa favorites",
+    "salah": {
+      "desc": "Mwongozo wa hatua kwa hatua kwa watoto na Waislamu wapya",
+      "name": "Kujifunza sala"
+    },
+    "seerah": {
+      "desc": "Maisha ya Nabii Muhammad",
+      "name": "Wasifu wa Unabii"
+    },
+    "sitesDir": {
+      "desc": "Maeneo 18 ya kumbukumbu na maelezo ya sehemu",
+      "name": "Orodha ya tovuti za Kiislamu"
+    },
+    "sitesdir": {
+      "desc": "Maeneo ya kumbukumbu ya 18 na maelezo ya sehemu za kila tovuti",
+      "name": "Orodha ya tovuti za Kiislamu"
+    },
+    "subtitle": "Calculators ya kisheria, Vyombo vya Kila siku, na Rasilimali za Elimu",
+    "tadabbur": {
+      "desc": "Andika Maoni Yako Kuhusu Quran",
+      "name": "Jarida la Tadabbur"
+    },
+    "tasbeeh": {
+      "desc": "Kuingiliana kwa kila mtu katika mikutano",
+      "name": "Kikundi cha Tasbih"
+    },
+    "title": "Vyombo na Calculators",
+    "visiting": {
+      "desc": "Kuwatembelea wagonjwa, salamu na pongezi",
+      "name": "Kutembelea na Condolence Etiquette"
+    },
+    "voiceAzkar": {
+      "desc": "Wakumbushe watu sauti yako kwa kumkumbuka Mungu.",
+      "name": "Sikiliza sauti yako kwa Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "Sauti ya Mungu inarekodi wakati unamkumbuka Mungu",
+      "name": "Kuthibitisha Adhkar yako"
+    },
+    "wird": {
+      "desc": "Fuatilia makala zako za kila siku",
+      "name": "Daily Quran Kusoma Tracker"
+    },
+    "zakat": {
+      "amountPerPerson": "Idadi ya watu",
+      "calculate": "Hesabu ya Hesabu",
+      "cash": "Fedha taslimu",
+      "debtsOwe": "Malipo yako",
+      "debtsOwed": "Malipo kwa ajili yako",
+      "desc": "Kuhesabu Zakat yako na Nisab moja kwa moja",
+      "fitr": "[sw] Zakat al-Fitr",
+      "gold": "Dhahabu na Fedha",
+      "goldPrice": "Bei ya dhahabu kwa Gramu (21K)",
+      "name": "Calculator ya Zaka",
+      "nisab": "Nisabu",
+      "persons": "Idadi ya watu",
+      "result": "Matokeo ya matokeo",
+      "total": "Jumla ya jumla",
+      "trade": "Bidhaa za Biashara",
+      "zakatDue": "Zaka ya Kutokana"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

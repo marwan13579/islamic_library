@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "es",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Accessibility",
-    "subtitle": "Options to make the site easier to use for everyone",
-    "language": {
-      "title": "🌐 Language",
-      "desc": "Choose interface language"
-    },
-    "fontSize": {
-      "title": "🔤 Font Size",
-      "desc": "Adjust font size",
-      "levels": {
-        "normal": "Normal",
-        "large": "Large",
-        "extraLarge": "Extra Large",
-        "huge": "Huge"
-      }
-    },
-    "lineHeight": {
-      "title": "↕️ Line Height",
-      "desc": "Space between lines",
-      "levels": {
-        "normal": "Normal",
-        "relaxed": "Relaxed",
-        "loose": "Loose"
-      }
-    },
-    "letterSpacing": {
-      "title": "🔠 Letter Spacing",
-      "desc": "Space between letters",
-      "levels": {
-        "normal": "Normal",
-        "wide": "Wide",
-        "wider": "Wider"
-      }
-    },
-    "contrast": {
-      "title": "🎨 Contrast",
-      "desc": "Color contrast modes",
-      "modes": {
-        "normal": "Normal",
-        "high": "High",
-        "maximum": "Maximum",
-        "inverted": "Inverted"
-      }
-    },
     "accessibilityMode": {
-      "title": "♿ Accessibility Mode",
-      "desc": "Enable all accessibility features",
-      "enabled": "Enabled",
-      "disabled": "Disabled"
-    },
-    "reduceMotion": {
-      "title": "🎞️ Reduce Motion",
-      "desc": "Stop non-essential animations",
-      "respectSystem": "Respect System Setting"
-    },
-    "readingMode": {
-      "title": "👁️ Reading Mode",
-      "desc": "Optimized fonts and colors for extended reading",
-      "sepia": "Sepia (Paper)",
-      "dark": "Dark",
-      "light": "Light"
-    },
-    "simpleMode": {
-      "title": "🧠 Simple Mode",
-      "desc": "Simplified interface with less distraction"
-    },
-    "keyboardShortcuts": {
-      "title": "⌨️ Keyboard Shortcuts",
-      "desc": "View and learn shortcuts",
-      "showHelp": "Show Help",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Skip to content",
-        "skipToNav": "Alt + 2: Skip to navigation",
-        "skipToSearch": "Alt + 3: Skip to search",
-        "toggleMenu": "Alt + M: Toggle menu",
-        "toggleTheme": "Alt + T: Toggle theme",
-        "openSettings": "Alt + S: Open settings",
-        "openLanguage": "Alt + L: Open languages",
-        "increaseFont": "Ctrl + +: Increase font",
-        "decreaseFont": "Ctrl + -: Decrease font",
-        "resetFont": "Ctrl + 0: Reset font",
-        "toggleContrast": "Alt + C: Toggle contrast",
-        "toggleMotion": "Alt + R: Toggle reduce motion",
-        "toggleSimple": "Alt + P: Toggle simple mode"
-      }
-    },
-    "screenReader": {
-      "title": "🔊 Screen Reader Support",
-      "desc": "Improve compatibility with NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Status Announcements",
-      "liveRegions": "Live Regions",
-      "labels": "Labels",
-      "descriptions": "Descriptions"
-    },
-    "keyboardNavigation": {
-      "title": "⌨️ Keyboard Navigation",
-      "desc": "Make all elements keyboard accessible",
-      "focusVisible": "Visible Focus",
-      "focusOrder": "Logical Focus Order",
-      "noKeyboardTraps": "No Keyboard Traps",
-      "tabIndex": "Tab Index"
+      "desc": "[es] Enable all accessibility features",
+      "disabled": "[es] Disabled",
+      "enabled": "[es] Enabled",
+      "title": "[es] ♿ Accessibility Mode"
     },
     "captions": {
-      "title": "🎥 Captions & Transcripts",
-      "desc": "Support captions for audio/video content",
-      "enabled": "Enabled",
-      "languages": "Caption Languages",
-      "transcripts": "Full Transcripts"
+      "desc": "[es] Support captions for audio/video content",
+      "enabled": "[es] Enabled",
+      "languages": "[es] Caption Languages",
+      "title": "[es] 🎥 Captions & Transcripts",
+      "transcripts": "[es] Full Transcripts"
     },
     "colorBlind": {
-      "title": "🌈 Color Blind Support",
-      "desc": "Color-blind safe color schemes",
-      "protanopia": "Protanopia (Red)",
-      "deuteranopia": "Deuteranopia (Green)",
-      "tritanopia": "Tritanopia (Blue)",
-      "achromatopsia": "Achromatopsia (B/W)"
+      "achromatopsia": "[es] Achromatopsia (B/W)",
+      "desc": "[es] Color-blind safe color schemes",
+      "deuteranopia": "[es] Deuteranopia (Green)",
+      "protanopia": "[es] Protanopia (Red)",
+      "title": "[es] 🌈 Color Blind Support",
+      "tritanopia": "[es] Tritanopia (Blue)"
+    },
+    "contrast": {
+      "desc": "[es] Color contrast modes",
+      "modes": {
+        "high": "[es] High",
+        "inverted": "[es] Inverted",
+        "maximum": "[es] Maximum",
+        "normal": "[es] Normal"
+      },
+      "title": "[es] 🎨 Contrast"
     },
     "dyslexia": {
-      "title": "📖 Dyslexia Support",
-      "desc": "Fonts and tools for dyslexia",
-      "font": "Dyslexia Font",
-      "ruler": "Reading Ruler",
-      "spacing": "Enhanced Spacing",
-      "highlight": "Line Highlight"
+      "desc": "[es] Fonts and tools for dyslexia",
+      "font": "[es] Dyslexia Font",
+      "highlight": "[es] Line Highlight",
+      "ruler": "[es] Reading Ruler",
+      "spacing": "[es] Enhanced Spacing",
+      "title": "[es] 📖 Dyslexia Support"
+    },
+    "fontSize": {
+      "desc": "[es] Adjust font size",
+      "levels": {
+        "extraLarge": "[es] Extra Large",
+        "huge": "[es] Huge",
+        "large": "[es] Large",
+        "normal": "[es] Normal"
+      },
+      "title": "[es] 🔤 Font Size"
+    },
+    "keyboardNavigation": {
+      "desc": "[es] Make all elements keyboard accessible",
+      "focusOrder": "[es] Logical Focus Order",
+      "focusVisible": "[es] Visible Focus",
+      "noKeyboardTraps": "[es] No Keyboard Traps",
+      "tabIndex": "[es] Tab Index",
+      "title": "[es] ⌨️ Keyboard Navigation"
+    },
+    "keyboardShortcuts": {
+      "desc": "[es] View and learn shortcuts",
+      "shortcuts": {
+        "decreaseFont": "[es] Ctrl + -: Decrease font",
+        "increaseFont": "[es] Ctrl + +: Increase font",
+        "openLanguage": "[es] Alt + L: Open languages",
+        "openSettings": "[es] Alt + S: Open settings",
+        "resetFont": "[es] Ctrl + 0: Reset font",
+        "skipToContent": "[es] Alt + 1: Skip to content",
+        "skipToNav": "[es] Alt + 2: Skip to navigation",
+        "skipToSearch": "[es] Alt + 3: Skip to search",
+        "toggleContrast": "[es] Alt + C: Toggle contrast",
+        "toggleMenu": "[es] Alt + M: Toggle menu",
+        "toggleMotion": "[es] Alt + R: Toggle reduce motion",
+        "toggleSimple": "[es] Alt + P: Toggle simple mode",
+        "toggleTheme": "[es] Alt + T: Toggle theme"
+      },
+      "showHelp": "[es] Show Help",
+      "title": "[es] ⌨️ Keyboard Shortcuts"
+    },
+    "language": {
+      "desc": "[es] Choose interface language",
+      "title": "[es] 🌐 Language"
+    },
+    "letterSpacing": {
+      "desc": "[es] Space between letters",
+      "levels": {
+        "normal": "[es] Normal",
+        "wide": "[es] Wide",
+        "wider": "[es] Wider"
+      },
+      "title": "[es] 🔠 Letter Spacing"
+    },
+    "lineHeight": {
+      "desc": "[es] Space between lines",
+      "levels": {
+        "loose": "[es] Loose",
+        "normal": "[es] Normal",
+        "relaxed": "[es] Relaxed"
+      },
+      "title": "[es] ↕️ Line Height"
     },
     "persistence": {
-      "title": "💾 Save Preferences",
-      "desc": "Save accessibility settings locally",
-      "autoSave": "Auto Save",
-      "sync": "Sync Across Devices"
+      "autoSave": "[es] Auto Save",
+      "desc": "[es] Save accessibility settings locally",
+      "sync": "[es] Sync Across Devices",
+      "title": "[es] 💾 Save Preferences"
+    },
+    "readingMode": {
+      "dark": "[es] Dark",
+      "desc": "[es] Optimized fonts and colors for extended reading",
+      "light": "[es] Light",
+      "sepia": "[es] Sepia (Paper)",
+      "title": "[es] 👁️ Reading Mode"
+    },
+    "reduceMotion": {
+      "desc": "[es] Stop non-essential animations",
+      "respectSystem": "[es] Respect System Setting",
+      "title": "[es] 🎞️ Reduce Motion"
     },
     "reset": {
-      "title": "🔄 Reset",
-      "desc": "Reset all accessibility settings to defaults",
-      "confirm": "Confirm Reset",
-      "button": "Reset"
-    }
-  },
-  "_meta": {
-    "language": "es",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "button": "[es] Reset",
+      "confirm": "[es] Confirm Reset",
+      "desc": "[es] Reset all accessibility settings to defaults",
+      "title": "[es] 🔄 Reset"
+    },
+    "screenReader": {
+      "announcements": "[es] Status Announcements",
+      "desc": "[es] Improve compatibility with NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "[es] Descriptions",
+      "labels": "[es] Labels",
+      "liveRegions": "[es] Live Regions",
+      "title": "[es] 🔊 Screen Reader Support"
+    },
+    "simpleMode": {
+      "desc": "[es] Simplified interface with less distraction",
+      "title": "[es] 🧠 Simple Mode"
+    },
+    "subtitle": "[es] Options to make the site easier to use for everyone",
+    "title": "[es] Accessibility"
   }
 }

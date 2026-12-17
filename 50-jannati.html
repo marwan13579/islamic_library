@@ -1220,8 +1220,14 @@ document.addEventListener('visibilitychange',function(){if(document.hidden){save
 
 renderAll();
 wakeOn();
-pushAthan();
 })();
+</script>
+<script type="module">
+  import { pushPrayerSchedule } from "./src/lib/auto-notify.js";
+  import { createSearchModal } from "./src/components/search-modal.js";
+  window.pushAthan = pushPrayerSchedule;
+  pushAthan();
+  createSearchModal();
 </script>
 <p style="font-size:.8rem;margin-top:4px;text-align:center"><a href="index.html" style="color:var(--muted)">المكتبة الإسلامية</a></p>
 

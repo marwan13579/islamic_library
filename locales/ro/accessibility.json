@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "ro",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Accesibilitate",
-    "subtitle": "Opțiuni pentru a face site-ul mai ușor de utilizat pentru toată lumea",
-    "language": {
-      "title": "Limbajul",
-      "desc": "Alegeți limbajul interfeței"
-    },
-    "fontSize": {
-      "title": "Font Dimensiune",
-      "desc": "Ajustează dimensiunea fontului",
-      "levels": {
-        "normal": "Normal",
-        "large": "Mare",
-        "extraLarge": "Foarte mare",
-        "huge": "Uriaşă"
-      }
-    },
-    "lineHeight": {
-      "title": "Înălţimea liniei",
-      "desc": "Spațiu între linii",
-      "levels": {
-        "normal": "Normal",
-        "relaxed": "Relaxat",
-        "loose": "Loose"
-      }
-    },
-    "letterSpacing": {
-      "title": "🔠 Letter Spacing",
-      "desc": "Spațiu între litere",
-      "levels": {
-        "normal": "Normal",
-        "wide": "Late",
-        "wider": "Mai larg"
-      }
-    },
-    "contrast": {
-      "title": "🎨 Contrast",
-      "desc": "Moduri de contrast color",
-      "modes": {
-        "normal": "Normal",
-        "high": "Ridicat",
-        "maximum": "Maxim",
-        "inverted": "Inversat"
-      }
-    },
     "accessibilityMode": {
-      "title": "Modul de accesibilitate",
       "desc": "Activează toate caracteristicile de accesibilitate",
+      "disabled": "Dezactivat",
       "enabled": "Activat",
-      "disabled": "Dezactivat"
-    },
-    "reduceMotion": {
-      "title": "Reduceți mișcarea",
-      "desc": "Oprirea animațiilor neesențiale",
-      "respectSystem": "Setare sistem respect"
-    },
-    "readingMode": {
-      "title": "Mod de citire",
-      "desc": "Fonturi și culori optimizate pentru citire extinsă",
-      "sepia": "Sepia (paper)",
-      "dark": "Întuneric",
-      "light": "Lumină"
-    },
-    "simpleMode": {
-      "title": "Mod simplu",
-      "desc": "Interfață simplificată cu mai puțină distragere a atenției"
-    },
-    "keyboardShortcuts": {
-      "title": "⌨️ Keyboard Shortcuts",
-      "desc": "Vizualizați și învățați scurtături",
-      "showHelp": "Arată ajutor",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Sari la conținut",
-        "skipToNav": "Alt + 2: Treci la navigare",
-        "skipToSearch": "Alt + 3: Sari la căutare",
-        "toggleMenu": "Alt + M: Comută meniul",
-        "toggleTheme": "Alt + T: Comută tema",
-        "openSettings": "Alt + S: Setări deschise",
-        "openLanguage": "Alt + L: Limbi deschise",
-        "increaseFont": "Ctrl + +: Crește fontul",
-        "decreaseFont": "Ctrl + -: Reduce fontul",
-        "resetFont": "Ctrl + 0: Resetează fontul",
-        "toggleContrast": "Alt + C: Comută contrastul",
-        "toggleMotion": "Alt + R: Comută mișcarea",
-        "toggleSimple": "Alt + P: Comută modul simplu"
-      }
-    },
-    "screenReader": {
-      "title": "Screen reader Support",
-      "desc": "Îmbunătățește compatibilitatea cu NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Anunțuri de stare",
-      "liveRegions": "Regiuni vii",
-      "labels": "Etichete",
-      "descriptions": "Descriere"
-    },
-    "keyboardNavigation": {
-      "title": "Navigare tastatură",
-      "desc": "Face toate elementele accesibile tastatură",
-      "focusVisible": "Focalizare vizibilă",
-      "focusOrder": "Ordinea de focalizare logică",
-      "noKeyboardTraps": "Fără capcane de tastatură",
-      "tabIndex": "Index file"
+      "title": "Modul de accesibilitate"
     },
     "captions": {
-      "title": "Traducerea şi adaptarea:",
       "desc": "Legende de suport pentru conținut audio/video",
       "enabled": "Activat",
       "languages": "Limbi de subtitrare",
+      "title": "Traducerea şi adaptarea:",
       "transcripts": "Transcripte complete"
     },
     "colorBlind": {
-      "title": "🌈 Color Blind Support",
+      "achromatopsia": "Acromatopsia (B/W)",
       "desc": "Scheme color-orb de culoare sigură",
-      "protanopia": "Protanopie (Red)",
       "deuteranopia": "Deuteranopia (verde)",
-      "tritanopia": "Tritanopie (albastru)",
-      "achromatopsia": "Acromatopsia (B/W)"
+      "protanopia": "Protanopie (Red)",
+      "title": "[ro] 🌈 Color Blind Support",
+      "tritanopia": "Tritanopie (albastru)"
+    },
+    "contrast": {
+      "desc": "Moduri de contrast color",
+      "modes": {
+        "high": "Ridicat",
+        "inverted": "Inversat",
+        "maximum": "Maxim",
+        "normal": "[ro] Normal"
+      },
+      "title": "[ro] 🎨 Contrast"
     },
     "dyslexia": {
-      "title": "📖 Dyslexia Support",
       "desc": "Fonturi și instrumente pentru dislexie",
       "font": "Font dislexie",
+      "highlight": "[ro] Line Highlight",
       "ruler": "Conducător de citire",
       "spacing": "Spații îmbunătățite",
-      "highlight": "Line Highlight"
+      "title": "[ro] 📖 Dyslexia Support"
+    },
+    "fontSize": {
+      "desc": "Ajustează dimensiunea fontului",
+      "levels": {
+        "extraLarge": "Foarte mare",
+        "huge": "Uriaşă",
+        "large": "Mare",
+        "normal": "[ro] Normal"
+      },
+      "title": "Font Dimensiune"
+    },
+    "keyboardNavigation": {
+      "desc": "Face toate elementele accesibile tastatură",
+      "focusOrder": "Ordinea de focalizare logică",
+      "focusVisible": "Focalizare vizibilă",
+      "noKeyboardTraps": "Fără capcane de tastatură",
+      "tabIndex": "Index file",
+      "title": "Navigare tastatură"
+    },
+    "keyboardShortcuts": {
+      "desc": "Vizualizați și învățați scurtături",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: Reduce fontul",
+        "increaseFont": "Ctrl + +: Crește fontul",
+        "openLanguage": "Alt + L: Limbi deschise",
+        "openSettings": "Alt + S: Setări deschise",
+        "resetFont": "Ctrl + 0: Resetează fontul",
+        "skipToContent": "Alt + 1: Sari la conținut",
+        "skipToNav": "Alt + 2: Treci la navigare",
+        "skipToSearch": "Alt + 3: Sari la căutare",
+        "toggleContrast": "Alt + C: Comută contrastul",
+        "toggleMenu": "Alt + M: Comută meniul",
+        "toggleMotion": "Alt + R: Comută mișcarea",
+        "toggleSimple": "Alt + P: Comută modul simplu",
+        "toggleTheme": "Alt + T: Comută tema"
+      },
+      "showHelp": "Arată ajutor",
+      "title": "[ro] ⌨️ Keyboard Shortcuts"
+    },
+    "language": {
+      "desc": "Alegeți limbajul interfeței",
+      "title": "Limbajul"
+    },
+    "letterSpacing": {
+      "desc": "Spațiu între litere",
+      "levels": {
+        "normal": "[ro] Normal",
+        "wide": "Late",
+        "wider": "Mai larg"
+      },
+      "title": "[ro] 🔠 Letter Spacing"
+    },
+    "lineHeight": {
+      "desc": "Spațiu între linii",
+      "levels": {
+        "loose": "[ro] Loose",
+        "normal": "[ro] Normal",
+        "relaxed": "Relaxat"
+      },
+      "title": "Înălţimea liniei"
     },
     "persistence": {
-      "title": "💾 Save Preferences",
-      "desc": "Salvează setările de accesibilitate la nivel local",
       "autoSave": "Salvează automat",
-      "sync": "Sincronizează peste dispozitive"
+      "desc": "Salvează setările de accesibilitate la nivel local",
+      "sync": "Sincronizează peste dispozitive",
+      "title": "[ro] 💾 Save Preferences"
+    },
+    "readingMode": {
+      "dark": "Întuneric",
+      "desc": "Fonturi și culori optimizate pentru citire extinsă",
+      "light": "Lumină",
+      "sepia": "Sepia (paper)",
+      "title": "Mod de citire"
+    },
+    "reduceMotion": {
+      "desc": "Oprirea animațiilor neesențiale",
+      "respectSystem": "Setare sistem respect",
+      "title": "Reduceți mișcarea"
     },
     "reset": {
-      "title": "Resetează",
-      "desc": "Resetează toate setările de accesibilitate la implicite",
+      "button": "Reinițializează",
       "confirm": "Confirmă resetarea",
-      "button": "Reinițializează"
-    }
-  },
-  "_meta": {
-    "language": "ro",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Resetează toate setările de accesibilitate la implicite",
+      "title": "Resetează"
+    },
+    "screenReader": {
+      "announcements": "Anunțuri de stare",
+      "desc": "Îmbunătățește compatibilitatea cu NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Descriere",
+      "labels": "Etichete",
+      "liveRegions": "Regiuni vii",
+      "title": "Screen reader Support"
+    },
+    "simpleMode": {
+      "desc": "Interfață simplificată cu mai puțină distragere a atenției",
+      "title": "Mod simplu"
+    },
+    "subtitle": "Opțiuni pentru a face site-ul mai ușor de utilizat pentru toată lumea",
+    "title": "Accesibilitate"
   }
 }

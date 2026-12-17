@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "pl",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Historie islamskie",
-    "subtitle": "Historie proroków, biografia prorocka i maniery dziecięce",
-    "categories": {
-      "anbiya": "Historie proroków",
-      "seerah": "Biografia prorocza",
-      "kids": "Opowieści dla dzieci",
-      "sahaba": "Opowieści towarzyszy",
-      "tabiin": "Tabi 'in Stories",
-      "scholars": "Historie studentów"
-    },
     "anbiya": {
-      "title": "Historie proroków",
+      "audio": "Posłuchaj.",
       "count": "25 Prorocy",
+      "hadithRef": "Numer referencyjny Hadith",
+      "illustration": "Ilustracje",
+      "lesson": "Lekcja",
       "list": [
         "Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad"
       ],
-      "story": "Historia",
-      "lesson": "Lekcja",
-      "references": "Odniesienia",
+      "noImages": "Brak depikcji proroków z szacunku",
       "quranRef": "Odniesienie do Koranu",
-      "hadithRef": "Numer referencyjny Hadith",
       "read": "Przeczytaj historię",
-      "audio": "Posłuchaj.",
-      "illustration": "Ilustracje",
-      "noImages": "Brak depikcji proroków z szacunku"
+      "references": "Odniesienia",
+      "story": "Historia",
+      "title": "Historie proroków"
     },
-    "seerah": {
-      "title": "Biografia prorocza",
-      "timeline": "Terminy",
-      "periods": {
-        "beforeProphecy": "Przed proroctwem",
-        "meccan": "Meccan",
-        "medinan": "Medinan",
-        "afterDeath": "Po śmierci"
-      },
-      "events": "Wydarzenia",
-      "year": "Rok",
-      "age": "Wiek",
-      "location": "Lokalizacja",
-      "significance": "Znaczenie",
-      "relatedEvents": "Zdarzenia powiązane",
-      "map": "Mapa",
-      "battles": "Bitwy",
-      "treaties": "Traktaty",
-      "miracle": "Cuda",
-      "family": "Rodzina",
-      "companions": "Towarzysze"
+    "categories": {
+      "anbiya": "Historie proroków",
+      "kids": "Opowieści dla dzieci",
+      "sahaba": "Opowieści towarzyszy",
+      "scholars": "Historie studentów",
+      "seerah": "Biografia prorocza",
+      "tabiin": "Tabi 'in Stories"
     },
     "kids": {
-      "title": "Historie dla dzieci",
-      "age": "Odpowiedni wiek",
-      "values": "Wartości uzyskane",
-      "questions": "Pytania dyskusyjne",
       "activities": "Działania",
-      "moral": "Moralne",
-      "readToChild": "Czytaj do swojego dziecka",
+      "age": "Odpowiedni wiek",
       "audio": "Słuchajcie razem.",
-      "print": "Drukuj"
+      "moral": "Moralne",
+      "print": "Drukuj",
+      "questions": "Pytania dyskusyjne",
+      "readToChild": "Czytaj do swojego dziecka",
+      "title": "Historie dla dzieci",
+      "values": "Wartości uzyskane"
     },
     "reading": {
-      "title": "Czytanie",
-      "progress": "Postępy",
-      "chapter": "Rozdział",
-      "timeLeft": "Czas w lewo",
       "bookmark": "Zakładka",
+      "chapter": "Rozdział",
       "continue": "Kontynuuj",
       "finish": "Zakończ",
+      "progress": "Postępy",
       "rate": "Oceń historię",
-      "share": "Udział"
-    }
-  },
-  "_meta": {
-    "language": "pl",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "share": "Udział",
+      "timeLeft": "Czas w lewo",
+      "title": "Czytanie"
+    },
+    "seerah": {
+      "age": "Wiek",
+      "battles": "Bitwy",
+      "companions": "Towarzysze",
+      "events": "Wydarzenia",
+      "family": "Rodzina",
+      "location": "Lokalizacja",
+      "map": "Mapa",
+      "miracle": "Cuda",
+      "periods": {
+        "afterDeath": "Po śmierci",
+        "beforeProphecy": "Przed proroctwem",
+        "meccan": "[pl] Meccan",
+        "medinan": "[pl] Medinan"
+      },
+      "relatedEvents": "Zdarzenia powiązane",
+      "significance": "Znaczenie",
+      "timeline": "Terminy",
+      "title": "Biografia prorocza",
+      "treaties": "Traktaty",
+      "year": "Rok"
+    },
+    "subtitle": "Historie proroków, biografia prorocka i maniery dziecięce",
+    "title": "Historie islamskie"
   }
 }

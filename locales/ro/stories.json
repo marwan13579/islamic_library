@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "ro",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Poveşti islamice",
-    "subtitle": "Poveştile profeţilor, biografia profetică şi manierele copiilor",
-    "categories": {
-      "anbiya": "Poveştile profeţilor",
-      "seerah": "Biografie profetică",
-      "kids": "Poveşti pentru copii",
-      "sahaba": "Relatări despre companioni",
-      "tabiin": "Tabi'in Stories",
-      "scholars": "Povestiri ale elevilor"
-    },
     "anbiya": {
-      "title": "Poveştile profeţilor",
+      "audio": "Ascultă.",
       "count": "25 Profeţi",
+      "hadithRef": "Referință hadith",
+      "illustration": "Ilustrări",
+      "lesson": "Lecţie",
       "list": [
         "Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad..."
       ],
-      "story": "Poveste",
-      "lesson": "Lecţie",
-      "references": "Referințe",
+      "noImages": "Nici o descriere a profeţilor din respect",
       "quranRef": "Referință Coran",
-      "hadithRef": "Referință hadith",
       "read": "Citiţi povestea",
-      "audio": "Ascultă.",
-      "illustration": "Ilustrări",
-      "noImages": "Nici o descriere a profeţilor din respect"
+      "references": "Referințe",
+      "story": "Poveste",
+      "title": "Poveştile profeţilor"
     },
-    "seerah": {
-      "title": "Biografie profetică",
-      "timeline": "Calendar",
-      "periods": {
-        "beforeProphecy": "Înainte de profeţie",
-        "meccan": "Meccan",
-        "medinan": "Medinan",
-        "afterDeath": "După moarte"
-      },
-      "events": "Evenimente",
-      "year": "Anul",
-      "age": "Vârsta",
-      "location": "Locație",
-      "significance": "Semnificație",
-      "relatedEvents": "Evenimente asociate",
-      "map": "Hartă",
-      "battles": "Lupte",
-      "treaties": "Tratate",
-      "miracle": "Miracole",
-      "family": "Familie",
-      "companions": "Însoțitori"
+    "categories": {
+      "anbiya": "Poveştile profeţilor",
+      "kids": "Poveşti pentru copii",
+      "sahaba": "Relatări despre companioni",
+      "scholars": "Povestiri ale elevilor",
+      "seerah": "Biografie profetică",
+      "tabiin": "[ro] Tabi'in Stories"
     },
     "kids": {
-      "title": "Poveşti despre maniere pentru copii",
-      "age": "Vârsta adecvată",
-      "values": "Valori învăţate",
-      "questions": "Întrebări de discuție",
       "activities": "Activități",
-      "moral": "Morală",
-      "readToChild": "Citeşte - i copilului tău",
+      "age": "Vârsta adecvată",
       "audio": "Ascultaţi împreună.",
-      "print": "Tipărește"
+      "moral": "Morală",
+      "print": "Tipărește",
+      "questions": "Întrebări de discuție",
+      "readToChild": "Citeşte - i copilului tău",
+      "title": "Poveşti despre maniere pentru copii",
+      "values": "Valori învăţate"
     },
     "reading": {
-      "title": "Citire",
-      "progress": "Progrese",
-      "chapter": "Capitolul",
-      "timeLeft": "Timp rămas",
       "bookmark": "Semn de carte",
+      "chapter": "Capitolul",
       "continue": "Continuă",
       "finish": "Termină",
+      "progress": "Progrese",
       "rate": "Povestea ratei",
-      "share": "Partajare"
-    }
-  },
-  "_meta": {
-    "language": "ro",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "share": "Partajare",
+      "timeLeft": "Timp rămas",
+      "title": "Citire"
+    },
+    "seerah": {
+      "age": "Vârsta",
+      "battles": "Lupte",
+      "companions": "Însoțitori",
+      "events": "Evenimente",
+      "family": "Familie",
+      "location": "Locație",
+      "map": "Hartă",
+      "miracle": "Miracole",
+      "periods": {
+        "afterDeath": "După moarte",
+        "beforeProphecy": "Înainte de profeţie",
+        "meccan": "[ro] Meccan",
+        "medinan": "[ro] Medinan"
+      },
+      "relatedEvents": "Evenimente asociate",
+      "significance": "Semnificație",
+      "timeline": "Calendar",
+      "title": "Biografie profetică",
+      "treaties": "Tratate",
+      "year": "Anul"
+    },
+    "subtitle": "Poveştile profeţilor, biografia profetică şi manierele copiilor",
+    "title": "Poveşti islamice"
   }
 }

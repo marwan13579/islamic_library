@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "pt",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "acessibilidade",
-    "subtitle": "Opções para tornar o site mais fácil de usar para todos",
-    "language": {
-      "title": "Linguagem",
-      "desc": "Escolher idioma de interface"
-    },
-    "fontSize": {
-      "title": "Tamanho da Fonte",
-      "desc": "Ajustar o tamanho da fonte",
-      "levels": {
-        "normal": "Normal",
-        "large": "Grande",
-        "extraLarge": "Extra Grande",
-        "huge": "Enorme"
-      }
-    },
-    "lineHeight": {
-      "title": "Altura da Linha",
-      "desc": "Espaço entre linhas",
-      "levels": {
-        "normal": "Normal",
-        "relaxed": "Relaxado",
-        "loose": "Soltar"
-      }
-    },
-    "letterSpacing": {
-      "title": "□ Espaçamento de Cartas",
-      "desc": "Espaço entre letras",
-      "levels": {
-        "normal": "Normal",
-        "wide": "Ampla",
-        "wider": "Maior"
-      }
-    },
-    "contrast": {
-      "title": "Contraste",
-      "desc": "Modos de contraste de cores",
-      "modes": {
-        "normal": "Normal",
-        "high": "Alta",
-        "maximum": "Máximo",
-        "inverted": "Invertida"
-      }
-    },
     "accessibilityMode": {
-      "title": "Modo de Acessibilidade",
       "desc": "Activar todos os recursos de acessibilidade",
+      "disabled": "Desactivado",
       "enabled": "Activado",
-      "disabled": "Desactivado"
-    },
-    "reduceMotion": {
-      "title": "Reduzir o movimento",
-      "desc": "Parar animações não essenciais",
-      "respectSystem": "Configuração do Sistema de Respeito"
-    },
-    "readingMode": {
-      "title": "Modo de leitura",
-      "desc": "Fontes e cores otimizadas para leitura estendida",
-      "sepia": "Sepia (Papel)",
-      "dark": "Escuro",
-      "light": "Luz"
-    },
-    "simpleMode": {
-      "title": "Modo Simples",
-      "desc": "Interface simplificada com menos distracção"
-    },
-    "keyboardShortcuts": {
-      "title": "Atalhos do Teclado",
-      "desc": "Ver e aprender atalhos",
-      "showHelp": "Mostrar a Ajuda",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Ir para o conteúdo",
-        "skipToNav": "Alt + 2: Ir para a navegação",
-        "skipToSearch": "Alt + 3: Ir para a pesquisa",
-        "toggleMenu": "Alt + M: Comutar o menu",
-        "toggleTheme": "Alt + T: Alternar o tema",
-        "openSettings": "Alt + S: Configurações de abertura",
-        "openLanguage": "Alt + L: Idiomas abertos",
-        "increaseFont": "Ctrl + +: Aumentar a fonte",
-        "decreaseFont": "Ctrl + -: Diminuir a fonte",
-        "resetFont": "Ctrl + 0: Reiniciar fonte",
-        "toggleContrast": "Alt + C: Alternar o contraste",
-        "toggleMotion": "Alt + R: Alternar para reduzir o movimento",
-        "toggleSimple": "Alt + P: Alternar o modo simples"
-      }
-    },
-    "screenReader": {
-      "title": "Suporte ao leitor de tela",
-      "desc": "Melhorar a compatibilidade com NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Anúncios de Estado",
-      "liveRegions": "Regiões Vivas",
-      "labels": "Rótulos",
-      "descriptions": "Descrições"
-    },
-    "keyboardNavigation": {
-      "title": "Navegação do Teclado",
-      "desc": "Tornar todos os elementos acessíveis ao teclado",
-      "focusVisible": "Foco Visível",
-      "focusOrder": "Ordem Lógica de Foco",
-      "noKeyboardTraps": "Sem armadilhas de teclado",
-      "tabIndex": "Índice da Página"
+      "title": "Modo de Acessibilidade"
     },
     "captions": {
-      "title": "Legendas e Transcrições",
       "desc": "Legendas de suporte para conteúdo de áudio/vídeo",
       "enabled": "Activado",
       "languages": "Linguagens de legendas",
+      "title": "Legendas e Transcrições",
       "transcripts": "Transcrições Completas"
     },
     "colorBlind": {
-      "title": "Suporte de Cor Cego",
+      "achromatopsia": "Acromatopsia (B/W)",
       "desc": "Esquemas de cor-cego seguro",
-      "protanopia": "Protanopia (Vermelho)",
       "deuteranopia": "Deuteranopia (Verde)",
-      "tritanopia": "Tritanopia (azul)",
-      "achromatopsia": "Acromatopsia (B/W)"
+      "protanopia": "Protanopia (Vermelho)",
+      "title": "Suporte de Cor Cego",
+      "tritanopia": "Tritanopia (azul)"
+    },
+    "contrast": {
+      "desc": "Modos de contraste de cores",
+      "modes": {
+        "high": "Alta",
+        "inverted": "Invertida",
+        "maximum": "Máximo",
+        "normal": "[pt] Normal"
+      },
+      "title": "Contraste"
     },
     "dyslexia": {
-      "title": "Suporte à Dislexia",
       "desc": "Fontes e ferramentas para dislexia",
       "font": "Fonte da Dislexia",
+      "highlight": "Realce da Linha",
       "ruler": "Regra de Leitura",
       "spacing": "Espaço Melhorado",
-      "highlight": "Realce da Linha"
+      "title": "Suporte à Dislexia"
+    },
+    "fontSize": {
+      "desc": "Ajustar o tamanho da fonte",
+      "levels": {
+        "extraLarge": "Extra Grande",
+        "huge": "Enorme",
+        "large": "Grande",
+        "normal": "[pt] Normal"
+      },
+      "title": "Tamanho da Fonte"
+    },
+    "keyboardNavigation": {
+      "desc": "Tornar todos os elementos acessíveis ao teclado",
+      "focusOrder": "Ordem Lógica de Foco",
+      "focusVisible": "Foco Visível",
+      "noKeyboardTraps": "Sem armadilhas de teclado",
+      "tabIndex": "Índice da Página",
+      "title": "Navegação do Teclado"
+    },
+    "keyboardShortcuts": {
+      "desc": "Ver e aprender atalhos",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: Diminuir a fonte",
+        "increaseFont": "Ctrl + +: Aumentar a fonte",
+        "openLanguage": "Alt + L: Idiomas abertos",
+        "openSettings": "Alt + S: Configurações de abertura",
+        "resetFont": "Ctrl + 0: Reiniciar fonte",
+        "skipToContent": "Alt + 1: Ir para o conteúdo",
+        "skipToNav": "Alt + 2: Ir para a navegação",
+        "skipToSearch": "Alt + 3: Ir para a pesquisa",
+        "toggleContrast": "Alt + C: Alternar o contraste",
+        "toggleMenu": "Alt + M: Comutar o menu",
+        "toggleMotion": "Alt + R: Alternar para reduzir o movimento",
+        "toggleSimple": "Alt + P: Alternar o modo simples",
+        "toggleTheme": "Alt + T: Alternar o tema"
+      },
+      "showHelp": "Mostrar a Ajuda",
+      "title": "Atalhos do Teclado"
+    },
+    "language": {
+      "desc": "Escolher idioma de interface",
+      "title": "Linguagem"
+    },
+    "letterSpacing": {
+      "desc": "Espaço entre letras",
+      "levels": {
+        "normal": "[pt] Normal",
+        "wide": "Ampla",
+        "wider": "Maior"
+      },
+      "title": "□ Espaçamento de Cartas"
+    },
+    "lineHeight": {
+      "desc": "Espaço entre linhas",
+      "levels": {
+        "loose": "Soltar",
+        "normal": "[pt] Normal",
+        "relaxed": "Relaxado"
+      },
+      "title": "Altura da Linha"
     },
     "persistence": {
-      "title": "Gravar as Preferências",
-      "desc": "Salvar configurações de acessibilidade localmente",
       "autoSave": "Gravar automaticamente",
-      "sync": "Sincronizar entre Dispositivos"
+      "desc": "Salvar configurações de acessibilidade localmente",
+      "sync": "Sincronizar entre Dispositivos",
+      "title": "Gravar as Preferências"
+    },
+    "readingMode": {
+      "dark": "Escuro",
+      "desc": "Fontes e cores otimizadas para leitura estendida",
+      "light": "Luz",
+      "sepia": "Sepia (Papel)",
+      "title": "Modo de leitura"
+    },
+    "reduceMotion": {
+      "desc": "Parar animações não essenciais",
+      "respectSystem": "Configuração do Sistema de Respeito",
+      "title": "Reduzir o movimento"
     },
     "reset": {
-      "title": "Reiniciar",
-      "desc": "Reiniciar todas as configurações de acessibilidade como padrão",
+      "button": "Reiniciar",
       "confirm": "Confirmar Reiniciar",
-      "button": "Reiniciar"
-    }
-  },
-  "_meta": {
-    "language": "pt",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Reiniciar todas as configurações de acessibilidade como padrão",
+      "title": "Reiniciar"
+    },
+    "screenReader": {
+      "announcements": "Anúncios de Estado",
+      "desc": "Melhorar a compatibilidade com NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Descrições",
+      "labels": "Rótulos",
+      "liveRegions": "Regiões Vivas",
+      "title": "Suporte ao leitor de tela"
+    },
+    "simpleMode": {
+      "desc": "Interface simplificada com menos distracção",
+      "title": "Modo Simples"
+    },
+    "subtitle": "Opções para tornar o site mais fácil de usar para todos",
+    "title": "acessibilidade"
   }
 }

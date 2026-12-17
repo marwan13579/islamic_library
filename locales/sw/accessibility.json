@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "sw",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Upatikanaji wa Upatikanaji",
-    "subtitle": "Chaguzi za kufanya tovuti iwe rahisi kutumia kwa kila mtu",
-    "language": {
-      "title": "Lugha ya",
-      "desc": "Chagua lugha ya interface"
+    "accessibilityMode": {
+      "desc": "kuwezesha upatikanaji wa huduma zote",
+      "disabled": "Watu wenye ulemavu",
+      "enabled": "Imewezeshwa",
+      "title": "Mfumo wa Upatikanaji"
+    },
+    "captions": {
+      "desc": "Msaada wa maelezo kwa maudhui ya sauti / video",
+      "enabled": "Imewezeshwa",
+      "languages": "Lugha za Kuandika",
+      "title": "Uwezo & Transcripts",
+      "transcripts": "Maelezo kamili"
+    },
+    "colorBlind": {
+      "achromatopsia": "Achromatopsia (B / W)",
+      "desc": "Mipango ya rangi salama ya vipofu",
+      "deuteranopia": "Deuteranopia (kijani)",
+      "protanopia": "[sw] Protanopia (Red)",
+      "title": "Msaada wa rangi Blind",
+      "tritanopia": "[sw] Tritanopia (Blue)"
+    },
+    "contrast": {
+      "desc": "Tofauti ya modes",
+      "modes": {
+        "high": "Juu ya High High High",
+        "inverted": "Kuwa Inverted",
+        "maximum": "Upeo wa juu",
+        "normal": "Kawaida ya kawaida"
+      },
+      "title": "Kwa upande mwingine"
+    },
+    "dyslexia": {
+      "desc": "Fonti na zana za dyslexia",
+      "font": "Ufafanuzi wa Dyslexia",
+      "highlight": "Mstari wa Highlight",
+      "ruler": "Kusoma mtawala",
+      "spacing": "Kuongezeka kwa Spacing",
+      "title": "Msaada wa Dyslexia"
     },
     "fontSize": {
-      "title": "Ukubwa wa font",
       "desc": "Ukubwa wa font",
       "levels": {
-        "normal": "Kawaida ya kawaida",
-        "large": "Kubwa Kubwa",
         "extraLarge": "Kubwa zaidi",
-        "huge": "Kubwa"
-      }
+        "huge": "Kubwa",
+        "large": "Kubwa Kubwa",
+        "normal": "Kawaida ya kawaida"
+      },
+      "title": "Ukubwa wa font"
     },
-    "lineHeight": {
-      "title": "Urefu wa Line",
-      "desc": "Nafasi kati ya mistari",
-      "levels": {
-        "normal": "Kawaida ya kawaida",
-        "relaxed": "Kupumzika",
-        "loose": "Loose"
-      }
+    "keyboardNavigation": {
+      "desc": "Kufanya mambo yote ya keyboard kupatikana",
+      "focusOrder": "Kanuni ya msingi",
+      "focusVisible": "Uwezo wa Focus",
+      "noKeyboardTraps": "Hakuna Ununuzi wa Keyboard",
+      "tabIndex": "Kiwango cha Index",
+      "title": "Mwongozo wa Keyboard Navigation"
+    },
+    "keyboardShortcuts": {
+      "desc": "Kuangalia na kujifunza njia za mkato",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + - Punguza font",
+        "increaseFont": "Ctrl + +: Kuongeza font",
+        "openLanguage": "Alt + L: Lugha za wazi",
+        "openSettings": "Alt + S: Mipangilio ya Open",
+        "resetFont": "Ctrl + 0: Badilisha font",
+        "skipToContent": "Alt + 1: Rukia maudhui",
+        "skipToNav": "Alt + 2: Kuruka kwa urambazaji",
+        "skipToSearch": "Alt + 3: Rukia kwa kutafuta",
+        "toggleContrast": "Mbadala majina: Alt + C: Toggle",
+        "toggleMenu": "Mbadala majina: Toggle menu",
+        "toggleMotion": "Alt + R: Toggle kupunguza mwendo",
+        "toggleSimple": "Alt + P: Njia rahisi",
+        "toggleTheme": "Mbadala majina: Alt + T: Toggle theme"
+      },
+      "showHelp": "Kuonyesha msaada",
+      "title": "Mwongozo wa Keyboard Shortcuts"
+    },
+    "language": {
+      "desc": "Chagua lugha ya interface",
+      "title": "Lugha ya"
     },
     "letterSpacing": {
-      "title": "Barua ya Spacing",
       "desc": "Nafasi kati ya barua",
       "levels": {
         "normal": "Kawaida ya kawaida",
         "wide": "Kwa ujumla",
         "wider": "wa wa wa wa"
-      }
+      },
+      "title": "Barua ya Spacing"
     },
-    "contrast": {
-      "title": "Kwa upande mwingine",
-      "desc": "Tofauti ya modes",
-      "modes": {
+    "lineHeight": {
+      "desc": "Nafasi kati ya mistari",
+      "levels": {
+        "loose": "[sw] Loose",
         "normal": "Kawaida ya kawaida",
-        "high": "Juu ya High High High",
-        "maximum": "Upeo wa juu",
-        "inverted": "Kuwa Inverted"
-      }
-    },
-    "accessibilityMode": {
-      "title": "Mfumo wa Upatikanaji",
-      "desc": "kuwezesha upatikanaji wa huduma zote",
-      "enabled": "Imewezeshwa",
-      "disabled": "Watu wenye ulemavu"
-    },
-    "reduceMotion": {
-      "title": "Kupunguza mwendo",
-      "desc": "Kuacha michezo isiyo ya lazima",
-      "respectSystem": "Usimamizi wa mfumo"
-    },
-    "readingMode": {
-      "title": "Njia ya Kusoma",
-      "desc": "fonts bora na rangi kwa kusoma kwa muda mrefu",
-      "sepia": "Sepia (Paper)",
-      "dark": "Dark Dark Dark Dark Dark",
-      "light": "Mwanga wa Nuru"
-    },
-    "simpleMode": {
-      "title": "Njia rahisi ya",
-      "desc": "Rahisi interface rahisi ya interface na interface ndogo"
-    },
-    "keyboardShortcuts": {
-      "title": "Mwongozo wa Keyboard Shortcuts",
-      "desc": "Kuangalia na kujifunza njia za mkato",
-      "showHelp": "Kuonyesha msaada",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Rukia maudhui",
-        "skipToNav": "Alt + 2: Kuruka kwa urambazaji",
-        "skipToSearch": "Alt + 3: Rukia kwa kutafuta",
-        "toggleMenu": "Mbadala majina: Toggle menu",
-        "toggleTheme": "Mbadala majina: Alt + T: Toggle theme",
-        "openSettings": "Alt + S: Mipangilio ya Open",
-        "openLanguage": "Alt + L: Lugha za wazi",
-        "increaseFont": "Ctrl + +: Kuongeza font",
-        "decreaseFont": "Ctrl + - Punguza font",
-        "resetFont": "Ctrl + 0: Badilisha font",
-        "toggleContrast": "Mbadala majina: Alt + C: Toggle",
-        "toggleMotion": "Alt + R: Toggle kupunguza mwendo",
-        "toggleSimple": "Alt + P: Njia rahisi"
-      }
-    },
-    "screenReader": {
-      "title": "Msaada wa Screen Reader",
-      "desc": "Kuboresha utangamano na NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Matangazo ya hali",
-      "liveRegions": "Maeneo ya kuishi",
-      "labels": "Maneno ya",
-      "descriptions": "Maelezo ya"
-    },
-    "keyboardNavigation": {
-      "title": "Mwongozo wa Keyboard Navigation",
-      "desc": "Kufanya mambo yote ya keyboard kupatikana",
-      "focusVisible": "Uwezo wa Focus",
-      "focusOrder": "Kanuni ya msingi",
-      "noKeyboardTraps": "Hakuna Ununuzi wa Keyboard",
-      "tabIndex": "Kiwango cha Index"
-    },
-    "captions": {
-      "title": "Uwezo & Transcripts",
-      "desc": "Msaada wa maelezo kwa maudhui ya sauti / video",
-      "enabled": "Imewezeshwa",
-      "languages": "Lugha za Kuandika",
-      "transcripts": "Maelezo kamili"
-    },
-    "colorBlind": {
-      "title": "Msaada wa rangi Blind",
-      "desc": "Mipango ya rangi salama ya vipofu",
-      "protanopia": "Protanopia (Red)",
-      "deuteranopia": "Deuteranopia (kijani)",
-      "tritanopia": "Tritanopia (Blue)",
-      "achromatopsia": "Achromatopsia (B / W)"
-    },
-    "dyslexia": {
-      "title": "Msaada wa Dyslexia",
-      "desc": "Fonti na zana za dyslexia",
-      "font": "Ufafanuzi wa Dyslexia",
-      "ruler": "Kusoma mtawala",
-      "spacing": "Kuongezeka kwa Spacing",
-      "highlight": "Mstari wa Highlight"
+        "relaxed": "Kupumzika"
+      },
+      "title": "Urefu wa Line"
     },
     "persistence": {
-      "title": "Hifadhi mapendekezo",
-      "desc": "Hifadhi mazingira ya upatikanaji wa ndani",
       "autoSave": "Hifadhi ya gari",
-      "sync": "Vifaa vya Sync Across"
+      "desc": "Hifadhi mazingira ya upatikanaji wa ndani",
+      "sync": "Vifaa vya Sync Across",
+      "title": "Hifadhi mapendekezo"
+    },
+    "readingMode": {
+      "dark": "Dark Dark Dark Dark Dark",
+      "desc": "fonts bora na rangi kwa kusoma kwa muda mrefu",
+      "light": "Mwanga wa Nuru",
+      "sepia": "[sw] Sepia (Paper)",
+      "title": "Njia ya Kusoma"
+    },
+    "reduceMotion": {
+      "desc": "Kuacha michezo isiyo ya lazima",
+      "respectSystem": "Usimamizi wa mfumo",
+      "title": "Kupunguza mwendo"
     },
     "reset": {
-      "title": "🔄 Reset",
-      "desc": "Weka mipangilio yote ya ufikiaji kwa default",
+      "button": "Kuundwa upya",
       "confirm": "Uthibitisho wa upya",
-      "button": "Kuundwa upya"
-    }
-  },
-  "_meta": {
-    "language": "sw",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Weka mipangilio yote ya ufikiaji kwa default",
+      "title": "[sw] 🔄 Reset"
+    },
+    "screenReader": {
+      "announcements": "Matangazo ya hali",
+      "desc": "Kuboresha utangamano na NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Maelezo ya",
+      "labels": "Maneno ya",
+      "liveRegions": "Maeneo ya kuishi",
+      "title": "Msaada wa Screen Reader"
+    },
+    "simpleMode": {
+      "desc": "Rahisi interface rahisi ya interface na interface ndogo",
+      "title": "Njia rahisi ya"
+    },
+    "subtitle": "Chaguzi za kufanya tovuti iwe rahisi kutumia kwa kila mtu",
+    "title": "Upatikanaji wa Upatikanaji"
   }
 }

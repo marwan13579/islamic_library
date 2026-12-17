@@ -19,6 +19,14 @@
   if (!host || !DC) return;
 
   var THEME_KEY = "lib-theme-pref";
+
+  try {
+    var savedTheme = localStorage.getItem(THEME_KEY);
+    if (savedTheme === "dark" || savedTheme === "light") {
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    }
+  } catch (error) { /* التخزين معطّل */ }
+
   var TICKED_KEY = "dc-tapped";
   var CELEBRATED_KEY = "dc-celebrated";
   var FIRED_KEY = "dc-fired";

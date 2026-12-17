@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Araçlar & Hesaplar",
-    "subtitle": "Yasal Hesaplar, Günlük Araçlar ve Eğitim Kaynakları",
-    "categories": {
-      "calc": "Hesaplayıcılar",
-      "learn": "Öğrenme Öğrenme Öğrenme Öğrenme",
-      "dhikr": "Daffr",
-      "quran": "Kur'an-ı Kerim",
-      "stories": "Hikaye Hikayeleri",
-      "utils": "Utilities"
-    },
-    "actions": {
-      "open": "Açık Açık Açık Açık",
-      "use": "Use Use Use Use Use Use",
-      "calculate": "Hesaplama",
-      "start": "Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start",
-      "continue": "Devam etmeye devam et",
-      "reset": "reset",
-      "save": "Kaydet Kaydet Kaydet",
-      "export": "İhracat İhracatı",
-      "import": "İthalat",
-      "share": "Share Share Share",
-      "download": "Download Download Download Download Download Download",
-      "print": "Baskı"
-    },
-    "favorites": "Favoriler Favoriler",
-    "addToFavorites": "Favorilere Ekle",
-    "removeFromFavorites": "Favorilerden Kaldırın",
-    "notes": "Notlar Notlar Notlar Notlar Not Notlar Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Notlar",
-    "addNote": "Add Not Add Note Add Add Add Not Add Not Add Not Add Note Add Add Add Not Add Not Add Note Add Add Add Not Add Note Add Add Note Add Add Add Add Note Add Add Add Note Add Add Add Add Add Not Add Note Add Add Add Add Not Add Note Add Add Add Note Add Add Add Add Add Note Note Add Add Add Add Add Note Not Add Not Add Add Add Add Note Note Note Not Add Add Add Add Add Not Add Not Add Not Add Not Add Not Add Add Add Add Add Note Note Add Add Add Add Add Not Add Add Add Add Add Not Add Not Add Not Add Not Add Not Add Note Note Note Note",
-    "recentlyUsed": "Son zamanlarda Kullanıldı",
-    "defaultSort": "Varsayılan liste",
-    "zakat": {
-      "name": "Zakat Hesap",
-      "desc": "Zakat ve Nisab'ı otomatik olarak hesaplayın",
-      "goldPrice": "Gram Için Altın Fiyatı (21K)",
-      "cash": "Nakit Nakit Nakit",
-      "gold": "Gold & Silver",
-      "trade": "Trade Goods",
-      "debtsOwed": "Borçlar sana",
-      "debtsOwe": "Borçlar Sizi Ey",
-      "nisab": "Nisab",
-      "zakatDue": "Zakat Çünkü",
-      "calculate": "Hesaplama",
-      "result": "Sonuç Sonuç",
-      "fitr": "Zakat al-Fitr",
-      "persons": "Kişi sayısı",
-      "amountPerPerson": "Kişi başına gelir",
-      "total": "Toplam Toplam Toplam Toplam Toplam Toplam Toplam"
-    },
-    "mawarith": {
-      "name": "Inheritance",
-      "desc": "Heir Ortak Vakalarda Hissediyor",
-      "estate": "Emlak Değeri",
-      "wives": "Wives",
-      "sons": "Sons",
-      "daughters": "Kızım",
-      "father": "Baba Baba",
-      "mother": "Anne Anne",
-      "grandfather": "Büyükbaba Büyükbaba",
-      "grandmother": "Büyükannem",
-      "brothers": "Kardeş Kardeşler",
-      "sisters": "Kızkardeşler",
-      "paternalUncles": "Paternal Uncles",
-      "maternalUncles": "Maternal Uncles",
-      "calculate": "Hesaplama",
-      "shares": "Shares",
-      "details": "Detaylar"
-    },
-    "qibla": {
-      "name": "Qibla Yön",
-      "desc": "Yerinizden Qibla Angle, Manyetik Kuzey Devitasyonunu Doğruladı",
-      "angle": "Yüz Yüz",
-      "direction": "Yönellem",
-      "compass": "Compass",
-      "liveCompass": "Canlı Compass",
-      "calibrate": "Calibrate",
-      "accuracy": "doğruluk"
-    },
-    "prayerTimes": {
-      "name": "Dua Times",
-      "desc": "Isha, Kontdown, Çoklu Hesaplama Yöntemleri ve Madhabs"
-    },
-    "hijri": {
-      "name": "Hijri Takvim",
-      "desc": "Hijri  Gregor Gregorian Dönüşüm, Olaylar ve Daha Hızlı Teklifler"
-    },
-    "qada": {
-      "name": "Missed Fasts Tracker",
-      "desc": "Missed Days'i kayıt edin ve Them Up"
-    },
-    "hajj": {
-      "name": "Hajj & Umrah Rehberi",
-      "desc": "Ritual Steps ve Pratik İpuçları"
-    },
-    "mustajab": {
-      "name": "Dualar Times",
-      "desc": "Dua yanıtlandığında ve Khatm Dua"
-    },
-    "asma": {
-      "name": "Allah'ın isimleri",
-      "desc": "99 Anlamlarla İsimler"
-    },
-    "munasabat": {
-      "name": "Occasion Daffr",
-      "desc": "Seyahat, Hastalık, Distress, Home, Food"
-    },
-    "ramadan": {
-      "name": "Ramazan Takvimi",
-      "desc": "Günlük Dua ve Görevler, Son On Gece ve Eid"
-    },
-    "anbiya": {
-      "name": "Peygamberlerin Hikayeleri",
-      "desc": "25 Peygamberleri Hikayeleri ve Dersleriyle"
-    },
-    "seerah": {
-      "name": "Peygamber",
-      "desc": "Peygamberin Hayatının Zamanı"
-    },
-    "ibadat": {
-      "name": "Kur'an Rehberleri",
-      "desc": "Wudu, Dualar ve Sunnahs, Hızlıca ve Zakat"
-    },
-    "salah": {
-      "name": "Duayı öğrenin",
-      "desc": "Çocuklar ve Yeni Müslümanlar için Adım-Adım Rehberi"
-    },
-    "kidsAdab": {
-      "name": "Çocuk Manners Hikayeleri",
-      "desc": "Güzel Etik Hakkında Yedi Kısa Öykü"
-    },
-    "voiceAzkar": {
-      "name": "Your Voice with D Painr",
-      "desc": "Sesiniz için Kişisel Rekor Allah'ı Hatırlatıyor"
-    },
-    "tadabbur": {
-      "name": "Tadabbur Journal",
-      "desc": "Kur'an'ın Kur'anları Üzerine Düşüncelerinizi yazın"
-    },
-    "wird": {
-      "name": "Günlük Kur Okuma Kılavuzu",
-      "desc": "Günlük Kur Sayfalarını Takip Et"
-    },
-    "tasbeeh": {
-      "name": "Grup Tasbih",
-      "desc": "Gathering Every Person için Ayrı Counter for each Person in Gathering"
-    },
-    "noorCompanion": {
-      "name": "Hayır,",
-      "desc": "İLGİLİ BÜYÜ ÜNİVERSİTESİ"
-    },
-    "cardMaker": {
-      "name": "Dawah Card Maker",
-      "desc": "Herhangi bir Kur'an'ı veya Dografyayı Paylaşılabilir Bir Görüntü Kartına Dönüştür"
-    },
-    "groupKhatma": {
-      "name": "Grup Khatma",
-      "desc": "Katılımcılar ve Track Complete arasındaki Dağ parçaları"
-    },
-    "sitesDir": {
-      "name": "İslam Siteleri Rehber",
-      "desc": "Bölüm Explanations ile 18 Referans Siteleri"
-    },
-    "reciters": {
-      "name": "Reciters, Recitation & Radio",
-      "desc": "158 Rerahs, Live Radio, Full Surah Downloads Offline"
-    },
-    "islamicVideos": {
-      "name": "İslam Video Kütüphanesi",
-      "desc": "Gerçekleştirilmiş YouTube Channels Categorized by Age, Language, Field"
-    },
-    "quiz": {
-      "name": "Quizzes",
-      "desc": "5820 Tafsir, Fiqh, Aqidah, Anında Düzeltme ile Sorular"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "Şehrinizde beş dua, Uyarı ve Adhan Ses Dua Zaman"
-    },
-    "noor": {
-      "name": "Noor al-Huda - Eğitim Müfredat",
-      "desc": "18 Bölümler: Müfredat ve Salaf Şekilleri, Dersler, Seerah, Peygamberler, İsimler, Dografr, Quizzes & Sertifikalar, Çocuklar Corner"
-    },
-    "noorApp": {
-      "name": "Noor Portal - App",
-      "desc": "Mushaf, Daughtr, Dua Times, Radio, Zakat, Kartlar - Offline"
-    },
-    "quizBank": {
-      "name": "Quizzes & Sertifikalar",
-      "desc": "Üç Soru Türü, Haftalık Mücadele Sertifikaları, Tamamlama Sertifikaları"
-    },
-    "noorapp": {
-      "name": "Noor Gateway - App",
-      "desc": "Mushaf, adhkar, dua süreleri, radyo, zakat ve kartlar - çevrimdışı çalışır"
-    },
-    "quizbank": {
-      "name": "Quizzes & Sertifikalar",
-      "desc": "Soru bankası üç tür, haftalık bir meydan okuma ve tuval üzerine çizilen sertifikalar"
-    },
-    "groupkhatma": {
-      "name": "Grup Khatmah",
-      "desc": "Katılımcılar arasındaki dağılma parçaları ve ilerleme ve özveriyi takip edin"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "Herhangi bir ayet, indirilebilir veya paylaşılabilir bir görüntü kartına sahipti"
-    },
-    "quranfull": {
-      "name": "Kutsal Kur'an",
-      "desc": "Tamam Mushaf – surahs, parçalar, arama, alıntı, çeviri ve tafsir"
-    },
-    "dailysystem": {
-      "name": "Müslüman Yaşam Sistemi",
-      "desc": "Gününüz duaya bağlıdır - dua, dy ve Kur'an her dua zamanında"
-    },
-    "adhkar": {
-      "name": "Kapsamlı Adhkar",
-      "desc": "12 bölüm: sabah, akşam, uyku, duadan sonra, wudu, istighfar ve daha fazlası"
-    },
-    "dhikrkit": {
-      "name": "Noor of D Painr",
-      "desc": "Adhkar, du'as ve tek bir yerde, karşı bir tatbeeh ve paylaşılabilir bir bağlantı"
-    },
-    "mushaf": {
-      "name": "Benim Mushaf",
-      "desc": "Bütün Kur'an'ı Takip Et"
-    },
-    "hadithcol": {
-      "name": "The Noble Let's",
-      "desc": "Altı Kitaptan Seçmeler, narrator ve sınıfta belgelenen"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'nın al-Nawawi",
-      "desc": "42 kısa bir açıklama ile toplandı"
-    },
-    "kidsadab": {
-      "name": "Çocuklar için Adab Hikayeleri",
-      "desc": "İyi ahlakiler hakkında yedi kısa hikaye"
-    },
-    "gtasbeeh": {
-      "name": "Grup Tasbeeh",
-      "desc": "Toplantıda her kişi için ayrı bir karşı"
-    },
-    "noorcompanion": {
-      "name": "Hayır,",
-      "desc": "Yapıladığınız sakin bir inanç hatırlatması: aralığı, içerik türü ve sakin mod"
-    },
-    "visiting": {
-      "name": "Ziyaret Et & Condolence Etiquette",
-      "desc": "Hastayı ziyaret etmek, tebrikler ve tebrikler"
-    },
-    "voiceazkar": {
-      "name": "Your Adhkar",
-      "desc": "Allah'ı hatırladığınızda kişisel bir ses kaydı"
-    },
-    "prayertimes": {
-      "name": "Dua Times",
-      "desc": "Isha, countdown, çoklu hesaplama yöntemleri ve okullar"
-    },
-    "sitesdir": {
-      "name": "İslam Siteleri Rehber",
-      "desc": "Her sitenin bölümlerinin açıklaması ile 18 referans siteleri"
-    },
-    "libfatwa": {
-      "name": "Şükrü",
-      "desc": "Belgelenmiş yağ ibadet, işlemler, fiqh ve etquette olarak sınıflandırılmıştır."
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyassar",
-      "desc": "Kur'an'ın her yerine Kur'an'a andolsun."
-    },
-    "libsiraj": {
-      "name": "Al-Siraj nişanlısı",
-      "desc": "Nadir Kuric kelimelerin anlamları - 114 surahs'ta ayet ve kelime arama"
-    },
-    "libhisn": {
-      "name": "Onunla Müslüman",
-      "desc": "Sabah, akşam, uyku ve yemek adhkar - ses ile 132 bölüm"
-    },
-    "libkhutbah": {
-      "name": "Khutbahs",
-      "desc": "Khutbahs ve aqeedah, saflaştırma ve etik dersler"
-    },
-    "libtarikh": {
-      "name": "İslam Tarihi",
-      "desc": "Peygamberin Hijrah’dan Osmanlı devletinin sonuna kadar olaylar"
-    },
-    "islamicvideos": {
-      "name": "İslam Video Kütüphanesi",
-      "desc": "Öğrenin, izlemek ve faydalanın - YouTube kanalları yaş, dil ve alan tarafından sınıflandırıldı"
-    },
-    "libquiz": {
-      "name": "Quizzes",
-      "desc": "5820 tafsir, fiqh, aqeedah ve hadith, anında düzeltme"
-    },
-    "b0": {
-      "name": "عباد",
-      "desc": "Audio recitation - kendi dosyanız Drive"
-    },
-    "b1": {
-      "name": "البداية والنهاية",
-      "desc": "İbn Kathir - kendi dosyanız Drive"
-    },
-    "b2": {
-      "name": "صورة - في صورة",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b3": {
-      "name": "رسائل من القرآن",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b4": {
-      "name": "رسائل من النبي",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b5": {
-      "name": "على خطى الرسول",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b6": {
-      "name": "رسائل من الصحابة",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b7": {
-      "name": "رسائل من التابعين",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b8": {
-      "name": "الرحيق المختوم",
-      "desc": "Safi al-Rahman al-Mubarakpuri - Drive üzerinde kendi dosyanız"
-    },
-    "b9": {
-      "name": "كلمة",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b10": {
-      "name": "جهله",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b11": {
-      "name": "100 سؤال التوحيد التوحيد",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b12": {
-      "name": "التفسير الميسر",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b13": {
-      "name": "2 - الكبرى الكبرى",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b14": {
-      "name": "أصول الدعوة",
-      "desc": "Abd al-Karim Zaydan - Drive'daki kendi dosyanız"
-    },
-    "b15": {
-      "name": "أول مرة أتدبر القرآن",
-      "desc": "Kur'an'ı anlamak ve yansıtmak için rehberiniz - kendi dosyanız"
-    },
-    "b16": {
-      "name": "فقه الدعوة إلى الله",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b17": {
-      "name": "مدينة الأقوياء",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b18": {
-      "name": "الوليد",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b19": {
-      "name": "في الحب والحياة",
-      "desc": "Dr. Mustafa Mahmoud - Drive'da kendi dosyanız"
-    },
-    "b20": {
-      "name": "الجامع الصحيح للبخاري كاملًا",
-      "desc": "Drive üzerinde kendi dosyanız"
-    },
-    "b21": {
-      "name": "الإسلام",
-      "desc": "Tarih dersini değiştirdiler - Drive'daki kendi dosyanız"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Hesaplama",
+      "continue": "Devam etmeye devam et",
+      "download": "Download Download Download Download Download Download",
+      "export": "İhracat İhracatı",
+      "import": "İthalat",
+      "open": "Açık Açık Açık Açık",
+      "print": "Baskı",
+      "reset": "reset",
+      "save": "Kaydet Kaydet Kaydet",
+      "share": "Share Share Share",
+      "start": "Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start Start",
+      "use": "Use Use Use Use Use Use"
+    },
+    "addNote": "Add Not Add Note Add Add Add Not Add Not Add Not Add Note Add Add Add Not Add Not Add Note Add Add Add Not Add Note Add Add Note Add Add Add Add Note Add Add Add Note Add Add Add Add Add Not Add Note Add Add Add Add Not Add Note Add Add Add Note Add Add Add Add Add Note Note Add Add Add Add Add Note Not Add Not Add Add Add Add Note Note Note Not Add Add Add Add Add Not Add Not Add Not Add Not Add Not Add Add Add Add Add Note Note Add Add Add Add Add Not Add Add Add Add Add Not Add Not Add Not Add Not Add Not Add Note Note Note Note",
+    "addToFavorites": "Favorilere Ekle",
+    "adhkar": {
+      "desc": "12 bölüm: sabah, akşam, uyku, duadan sonra, wudu, istighfar ve daha fazlası",
+      "name": "Kapsamlı Adhkar"
+    },
+    "anbiya": {
+      "desc": "25 Peygamberleri Hikayeleri ve Dersleriyle",
+      "name": "Peygamberlerin Hikayeleri"
+    },
+    "arbaeen": {
+      "desc": "42 kısa bir açıklama ile toplandı",
+      "name": "Al-Arba'nın al-Nawawi"
+    },
+    "asma": {
+      "desc": "99 Anlamlarla İsimler",
+      "name": "Allah'ın isimleri"
+    },
+    "athan": {
+      "desc": "Şehrinizde beş dua, Uyarı ve Adhan Ses Dua Zaman",
+      "name": "[tr] Adhan Times"
+    },
+    "b0": {
+      "desc": "Audio recitation - kendi dosyanız Drive",
+      "name": "عباد"
+    },
+    "b1": {
+      "desc": "İbn Kathir - kendi dosyanız Drive",
+      "name": "[tr] البداية والنهاية"
+    },
+    "b10": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "جهله"
+    },
+    "b11": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "100 سؤال التوحيد التوحيد"
+    },
+    "b12": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] التفسير الميسر"
+    },
+    "b13": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "2 - الكبرى الكبرى"
+    },
+    "b14": {
+      "desc": "Abd al-Karim Zaydan - Drive'daki kendi dosyanız",
+      "name": "[tr] أصول الدعوة"
+    },
+    "b15": {
+      "desc": "Kur'an'ı anlamak ve yansıtmak için rehberiniz - kendi dosyanız",
+      "name": "[tr] أول مرة أتدبر القرآن"
+    },
+    "b16": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] فقه الدعوة إلى الله"
+    },
+    "b17": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] مدينة الأقوياء"
+    },
+    "b18": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "الوليد"
+    },
+    "b19": {
+      "desc": "Dr. Mustafa Mahmoud - Drive'da kendi dosyanız",
+      "name": "[tr] في الحب والحياة"
+    },
+    "b2": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "صورة - في صورة"
+    },
+    "b20": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] الجامع الصحيح للبخاري كاملًا"
+    },
+    "b21": {
+      "desc": "Tarih dersini değiştirdiler - Drive'daki kendi dosyanız",
+      "name": "الإسلام"
+    },
+    "b3": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] رسائل من القرآن"
+    },
+    "b4": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] رسائل من النبي"
+    },
+    "b5": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] على خطى الرسول"
+    },
+    "b6": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] رسائل من الصحابة"
+    },
+    "b7": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] رسائل من التابعين"
+    },
+    "b8": {
+      "desc": "Safi al-Rahman al-Mubarakpuri - Drive üzerinde kendi dosyanız",
+      "name": "[tr] الرحيق المختوم"
+    },
+    "b9": {
+      "desc": "Drive üzerinde kendi dosyanız",
+      "name": "[tr] كلمة"
+    },
+    "cardMaker": {
+      "desc": "Herhangi bir Kur'an'ı veya Dografyayı Paylaşılabilir Bir Görüntü Kartına Dönüştür",
+      "name": "[tr] Dawah Card Maker"
+    },
+    "cardmaker": {
+      "desc": "Herhangi bir ayet, indirilebilir veya paylaşılabilir bir görüntü kartına sahipti",
+      "name": "[tr] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "Hesaplayıcılar",
+      "dhikr": "Daffr",
+      "learn": "Öğrenme Öğrenme Öğrenme Öğrenme",
+      "quran": "Kur'an-ı Kerim",
+      "stories": "Hikaye Hikayeleri",
+      "utils": "[tr] Utilities"
+    },
+    "dailysystem": {
+      "desc": "Gününüz duaya bağlıdır - dua, dy ve Kur'an her dua zamanında",
+      "name": "Müslüman Yaşam Sistemi"
+    },
+    "defaultSort": "Varsayılan liste",
+    "dhikrkit": {
+      "desc": "Adhkar, du'as ve tek bir yerde, karşı bir tatbeeh ve paylaşılabilir bir bağlantı",
+      "name": "Noor of D Painr"
+    },
+    "favorites": "Favoriler Favoriler",
+    "groupKhatma": {
+      "desc": "Katılımcılar ve Track Complete arasındaki Dağ parçaları",
+      "name": "Grup Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Katılımcılar arasındaki dağılma parçaları ve ilerleme ve özveriyi takip edin",
+      "name": "Grup Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "Toplantıda her kişi için ayrı bir karşı",
+      "name": "Grup Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Altı Kitaptan Seçmeler, narrator ve sınıfta belgelenen",
+      "name": "The Noble Let's"
+    },
+    "hajj": {
+      "desc": "Ritual Steps ve Pratik İpuçları",
+      "name": "Hajj & Umrah Rehberi"
+    },
+    "hijri": {
+      "desc": "Hijri  Gregor Gregorian Dönüşüm, Olaylar ve Daha Hızlı Teklifler",
+      "name": "Hijri Takvim"
+    },
+    "ibadat": {
+      "desc": "Wudu, Dualar ve Sunnahs, Hızlıca ve Zakat",
+      "name": "Kur'an Rehberleri"
+    },
+    "islamicVideos": {
+      "desc": "Gerçekleştirilmiş YouTube Channels Categorized by Age, Language, Field",
+      "name": "İslam Video Kütüphanesi"
+    },
+    "islamicvideos": {
+      "desc": "Öğrenin, izlemek ve faydalanın - YouTube kanalları yaş, dil ve alan tarafından sınıflandırıldı",
+      "name": "İslam Video Kütüphanesi"
+    },
+    "kidsAdab": {
+      "desc": "Güzel Etik Hakkında Yedi Kısa Öykü",
+      "name": "Çocuk Manners Hikayeleri"
+    },
+    "kidsadab": {
+      "desc": "İyi ahlakiler hakkında yedi kısa hikaye",
+      "name": "Çocuklar için Adab Hikayeleri"
+    },
+    "libfatwa": {
+      "desc": "Belgelenmiş yağ ibadet, işlemler, fiqh ve etquette olarak sınıflandırılmıştır.",
+      "name": "Şükrü"
+    },
+    "libhisn": {
+      "desc": "Sabah, akşam, uyku ve yemek adhkar - ses ile 132 bölüm",
+      "name": "Onunla Müslüman"
+    },
+    "libkhutbah": {
+      "desc": "Khutbahs ve aqeedah, saflaştırma ve etik dersler",
+      "name": "[tr] Khutbahs"
+    },
+    "libquiz": {
+      "desc": "5820 tafsir, fiqh, aqeedah ve hadith, anında düzeltme",
+      "name": "[tr] Quizzes"
+    },
+    "libsiraj": {
+      "desc": "Nadir Kuric kelimelerin anlamları - 114 surahs'ta ayet ve kelime arama",
+      "name": "Al-Siraj nişanlısı"
+    },
+    "libtafsir": {
+      "desc": "Kur'an'ın her yerine Kur'an'a andolsun.",
+      "name": "[tr] Tafsir al-Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Peygamberin Hijrah’dan Osmanlı devletinin sonuna kadar olaylar",
+      "name": "İslam Tarihi"
+    },
+    "mawarith": {
+      "brothers": "Kardeş Kardeşler",
+      "calculate": "Hesaplama",
+      "daughters": "Kızım",
+      "desc": "Heir Ortak Vakalarda Hissediyor",
+      "details": "Detaylar",
+      "estate": "Emlak Değeri",
+      "father": "Baba Baba",
+      "grandfather": "Büyükbaba Büyükbaba",
+      "grandmother": "Büyükannem",
+      "maternalUncles": "[tr] Maternal Uncles",
+      "mother": "Anne Anne",
+      "name": "Inheritance",
+      "paternalUncles": "[tr] Paternal Uncles",
+      "shares": "[tr] Shares",
+      "sisters": "Kızkardeşler",
+      "sons": "[tr] Sons",
+      "wives": "[tr] Wives"
+    },
+    "munasabat": {
+      "desc": "Seyahat, Hastalık, Distress, Home, Food",
+      "name": "Occasion Daffr"
+    },
+    "mushaf": {
+      "desc": "Bütün Kur'an'ı Takip Et",
+      "name": "Benim Mushaf"
+    },
+    "mustajab": {
+      "desc": "Dua yanıtlandığında ve Khatm Dua",
+      "name": "Dualar Times"
+    },
+    "noor": {
+      "desc": "18 Bölümler: Müfredat ve Salaf Şekilleri, Dersler, Seerah, Peygamberler, İsimler, Dografr, Quizzes & Sertifikalar, Çocuklar Corner",
+      "name": "Noor al-Huda - Eğitim Müfredat"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Daughtr, Dua Times, Radio, Zakat, Kartlar - Offline",
+      "name": "Noor Portal - App"
+    },
+    "noorCompanion": {
+      "desc": "İLGİLİ BÜYÜ ÜNİVERSİTESİ",
+      "name": "Hayır,"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, dua süreleri, radyo, zakat ve kartlar - çevrimdışı çalışır",
+      "name": "Noor Gateway - App"
+    },
+    "noorcompanion": {
+      "desc": "Yapıladığınız sakin bir inanç hatırlatması: aralığı, içerik türü ve sakin mod",
+      "name": "Hayır,"
+    },
+    "notes": "Notlar Notlar Notlar Notlar Not Notlar Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Not Notlar",
+    "prayerTimes": {
+      "desc": "Isha, Kontdown, Çoklu Hesaplama Yöntemleri ve Madhabs",
+      "name": "Dua Times"
+    },
+    "prayertimes": {
+      "desc": "Isha, countdown, çoklu hesaplama yöntemleri ve okullar",
+      "name": "Dua Times"
+    },
+    "qada": {
+      "desc": "Missed Days'i kayıt edin ve Them Up",
+      "name": "[tr] Missed Fasts Tracker"
+    },
+    "qibla": {
+      "accuracy": "doğruluk",
+      "angle": "Yüz Yüz",
+      "calibrate": "[tr] Calibrate",
+      "compass": "[tr] Compass",
+      "desc": "Yerinizden Qibla Angle, Manyetik Kuzey Devitasyonunu Doğruladı",
+      "direction": "Yönellem",
+      "liveCompass": "Canlı Compass",
+      "name": "Qibla Yön"
+    },
+    "quiz": {
+      "desc": "5820 Tafsir, Fiqh, Aqidah, Anında Düzeltme ile Sorular",
+      "name": "[tr] Quizzes"
+    },
+    "quizBank": {
+      "desc": "Üç Soru Türü, Haftalık Mücadele Sertifikaları, Tamamlama Sertifikaları",
+      "name": "Quizzes & Sertifikalar"
+    },
+    "quizbank": {
+      "desc": "Soru bankası üç tür, haftalık bir meydan okuma ve tuval üzerine çizilen sertifikalar",
+      "name": "Quizzes & Sertifikalar"
+    },
+    "quranfull": {
+      "desc": "Tamam Mushaf – surahs, parçalar, arama, alıntı, çeviri ve tafsir",
+      "name": "Kutsal Kur'an"
+    },
+    "ramadan": {
+      "desc": "Günlük Dua ve Görevler, Son On Gece ve Eid",
+      "name": "Ramazan Takvimi"
+    },
+    "recentlyUsed": "Son zamanlarda Kullanıldı",
+    "reciters": {
+      "desc": "158 Rerahs, Live Radio, Full Surah Downloads Offline",
+      "name": "[tr] Reciters, Recitation & Radio"
+    },
+    "removeFromFavorites": "Favorilerden Kaldırın",
+    "salah": {
+      "desc": "Çocuklar ve Yeni Müslümanlar için Adım-Adım Rehberi",
+      "name": "Duayı öğrenin"
+    },
+    "seerah": {
+      "desc": "Peygamberin Hayatının Zamanı",
+      "name": "Peygamber"
+    },
+    "sitesDir": {
+      "desc": "Bölüm Explanations ile 18 Referans Siteleri",
+      "name": "İslam Siteleri Rehber"
+    },
+    "sitesdir": {
+      "desc": "Her sitenin bölümlerinin açıklaması ile 18 referans siteleri",
+      "name": "İslam Siteleri Rehber"
+    },
+    "subtitle": "Yasal Hesaplar, Günlük Araçlar ve Eğitim Kaynakları",
+    "tadabbur": {
+      "desc": "Kur'an'ın Kur'anları Üzerine Düşüncelerinizi yazın",
+      "name": "[tr] Tadabbur Journal"
+    },
+    "tasbeeh": {
+      "desc": "Gathering Every Person için Ayrı Counter for each Person in Gathering",
+      "name": "Grup Tasbih"
+    },
+    "title": "Araçlar & Hesaplar",
+    "visiting": {
+      "desc": "Hastayı ziyaret etmek, tebrikler ve tebrikler",
+      "name": "Ziyaret Et & Condolence Etiquette"
+    },
+    "voiceAzkar": {
+      "desc": "Sesiniz için Kişisel Rekor Allah'ı Hatırlatıyor",
+      "name": "Your Voice with D Painr"
+    },
+    "voiceazkar": {
+      "desc": "Allah'ı hatırladığınızda kişisel bir ses kaydı",
+      "name": "Your Adhkar"
+    },
+    "wird": {
+      "desc": "Günlük Kur Sayfalarını Takip Et",
+      "name": "Günlük Kur Okuma Kılavuzu"
+    },
+    "zakat": {
+      "amountPerPerson": "Kişi başına gelir",
+      "calculate": "Hesaplama",
+      "cash": "Nakit Nakit Nakit",
+      "debtsOwe": "Borçlar Sizi Ey",
+      "debtsOwed": "Borçlar sana",
+      "desc": "Zakat ve Nisab'ı otomatik olarak hesaplayın",
+      "fitr": "[tr] Zakat al-Fitr",
+      "gold": "[tr] Gold & Silver",
+      "goldPrice": "Gram Için Altın Fiyatı (21K)",
+      "name": "Zakat Hesap",
+      "nisab": "[tr] Nisab",
+      "persons": "Kişi sayısı",
+      "result": "Sonuç Sonuç",
+      "total": "Toplam Toplam Toplam Toplam Toplam Toplam Toplam",
+      "trade": "[tr] Trade Goods",
+      "zakatDue": "Zakat Çünkü"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

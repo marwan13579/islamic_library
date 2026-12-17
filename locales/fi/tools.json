@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Työkalut ja laskurit",
-    "subtitle": "Oikeudelliset laskurit, Daily Työkalut ja koulutusresurssit",
-    "categories": {
-      "calc": "Laskimet",
-      "learn": "Oppiminen",
-      "dhikr": "Dhikr",
-      "quran": "Koraani",
-      "stories": "Tarinoita",
-      "utils": "Hyödykkeet"
-    },
-    "actions": {
-      "open": "Avaa",
-      "use": "Käyttö",
-      "calculate": "Laske",
-      "start": "Alku",
-      "continue": "Jatka",
-      "reset": "Nollaa",
-      "save": "Tallenna",
-      "export": "Vie",
-      "import": "Tuo",
-      "share": "Osuus",
-      "download": "Lataa",
-      "print": "Tulosta"
-    },
-    "favorites": "Suosikit",
-    "addToFavorites": "Lisää suosikkeihin",
-    "removeFromFavorites": "Poista suosikeista",
-    "notes": "Huomautukset",
-    "addNote": "Lisää huomautus",
-    "recentlyUsed": "Äskettäin käytetty",
-    "defaultSort": "Oletus",
-    "zakat": {
-      "name": "Zakat Laskin",
-      "desc": "Laske Zakat ja Nisab automaattisesti",
-      "goldPrice": "Kultahinta Gram (21K)",
-      "cash": "Käteisraha",
-      "gold": "Kulta ja hopea",
-      "trade": "Kauppatavarat",
-      "debtsOwed": "Velka sinulle",
-      "debtsOwe": "Velat sinulle Owe",
-      "nisab": "Nisab",
-      "zakatDue": "Zakat Due",
-      "calculate": "Laske",
-      "result": "Tulos",
-      "fitr": "Zakat al-Fitr",
-      "persons": "Henkilömäärä",
-      "amountPerPerson": "Määrä henkilöä kohti",
-      "total": "Yhteensä"
-    },
-    "mawarith": {
-      "name": "Perintölaskin",
-      "desc": "Perintäosuudet yhteisissä asioissa",
-      "estate": "Kiinteistöarvo",
-      "wives": "Vaimo",
-      "sons": "Pojat",
-      "daughters": "Tytär",
-      "father": "Isä",
-      "mother": "Äiti",
-      "grandfather": "Isoisä",
-      "grandmother": "Isoäiti",
-      "brothers": "Veljet",
-      "sisters": "Sisaret",
-      "paternalUncles": "Isäsetät",
-      "maternalUncles": "Äiti-enot",
-      "calculate": "Laske",
-      "shares": "Osakkeet",
-      "details": "Yksityiskohdat"
-    },
-    "qibla": {
-      "name": "Qibla-suunta",
-      "desc": "Qibla Angle sijaintisi, Live Compass Korjaavat magneettinen pohjoinen poikkeama",
-      "angle": "Kulma",
-      "direction": "Suunta",
-      "compass": "Kompassi",
-      "liveCompass": "Livekompassi",
-      "calibrate": "Kalibroi",
-      "accuracy": "Tarkkuus"
-    },
-    "prayerTimes": {
-      "name": "Rukousajat",
-      "desc": "Fajr to Isha, Countdown, useita laskentamenetelmiä ja Madhabs"
-    },
-    "hijri": {
-      "name": "Hijri-kalenteri",
-      "desc": "Hijri ↔ Gregorian muuntaminen, Tapahtumat, ja Suositeltava paastoaminen"
-    },
-    "qada": {
-      "name": "Fasts-seurantalaite puuttuu",
-      "desc": "Tallenna puuttuu päivät ja kappaleiden teko ne ylös"
-    },
-    "hajj": {
-      "name": "Hajj & Umrahin opas",
-      "desc": "Rituaalivaiheet ja käytännön vinkit"
-    },
-    "mustajab": {
-      "name": "Vastaus Rukousajat",
-      "desc": "Ajat Kun Dua on vastannut, ja Khatm Dua"
-    },
-    "asma": {
-      "name": "Allahin nimet",
-      "desc": "99 Nimiä merkitykset"
-    },
-    "munasabat": {
-      "name": "Occasion Dhikr",
-      "desc": "Matkailu, Sairaus, Hätä, Koti, Ruoka"
-    },
-    "ramadan": {
-      "name": "Ramadan-kalenteri",
-      "desc": "Päivittäinen Dua ja tehtävät, viimeiset kymmenen yötä ja Eid"
-    },
-    "anbiya": {
-      "name": "Profeettojen tarinoita",
-      "desc": "25 Profeettaa ja heidän tarinoitaan ja kokemuksiaan"
-    },
-    "seerah": {
-      "name": "Profeetallinen elämäkerta",
-      "desc": "Profeetan elämän aikataulu"
-    },
-    "ibadat": {
-      "name": "Palvontaopas",
-      "desc": "Wudu, Rukousvelvoitteet & Sunnahs, paastoaminen ja Zakat"
-    },
-    "salah": {
-      "name": "Opi rukous",
-      "desc": "Vaiheittainen opas lapsille ja uusille muslimeille"
-    },
-    "kidsAdab": {
-      "name": "Lasten käytöstavat Tarinat",
-      "desc": "Seitsemän lyhyttä tarinaa kauniista etiikasta"
-    },
-    "voiceAzkar": {
-      "name": "Tallenna äänesi kanssa Dhikr",
-      "desc": "Henkilökohtainen äänimuisti Allahille"
-    },
-    "tadabbur": {
-      "name": "Tadabbur Journal",
-      "desc": "Kirjoita pohdinnot Koraanin Verses"
-    },
-    "wird": {
-      "name": "Päivittäinen Koraanin lukuseuraaja",
-      "desc": "Seuraa päivittäin Koraanin sivuja"
-    },
-    "tasbeeh": {
-      "name": "Ryhmä Tasbih",
-      "desc": "Erillinen Counter for each Person in Gathering"
-    },
-    "noorCompanion": {
-      "name": "Noor Companion",
-      "desc": "Hellä uskomuistuttaja."
-    },
-    "cardMaker": {
-      "name": "Dawah Card Maker",
-      "desc": "Muuta Verse, Hadith, tai Dhikr osaksi jaettavissa kuvakortti"
-    },
-    "groupKhatma": {
-      "name": "Ryhmä Khatma",
-      "desc": "Jaa osat osallistujien kesken ja radan loppuun saattaminen"
-    },
-    "sitesDir": {
-      "name": "Islamilaisten sivustojen hakemisto",
-      "desc": "18 Vertailukohteet ja osion selitykset"
-    },
-    "reciters": {
-      "name": "Recitit, recitation & Radio",
-      "desc": "158 Reciters with their Surahs, Live Radio, Full Surah Downloads Offline"
-    },
-    "islamicVideos": {
-      "name": "Islamilainen videokirjasto",
-      "desc": "Varmennetut YouTube-kanavat Luokiteltu ikä, kieli, kenttä"
-    },
-    "quiz": {
-      "name": "Quizzes",
-      "desc": "5820 Kysymyksiä Tafsirissa, Fiqhissä, Aqidahissa, Hadithissa ja pikainen oikaisu"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "Viisi rukousta kaupungissasi, hälytys ja Adhan Sound rukousajalla"
-    },
-    "noor": {
-      "name": "Noor al-Huda ",
-      "desc": "18 jaksot: Ansioluettelo & Salaf Kuviot, Oppitunnit, Seerah, Profeetat, Nimet, Dhikr, Quizzes & Sertifikaatit, Lasten kulma"
-    },
-    "noorApp": {
-      "name": "Noor Portal ",
-      "desc": "Mushaf, Dhikr, Rukous Ajat, Radio, Zakat, Kortit"
-    },
-    "quizBank": {
-      "name": "Quizzes & Sertifikaatit",
-      "desc": "Kolme kysymystyyppiä, viikon haaste, täydennystodistukset"
-    },
-    "noorapp": {
-      "name": "Noor Gateway App",
-      "desc": "Mushaf, adhkar, rukousajat, radio, zakat ja kortit toimii offline"
-    },
-    "quizbank": {
-      "name": "Quizzes & Sertifikaatit",
-      "desc": "Kysymyspankki kolmen tyyppisiä, viikoittain haaste, ja valmistumistodistukset tehty kankaalla"
-    },
-    "groupkhatma": {
-      "name": "Ryhmä Khatmah",
-      "desc": "Jakaa osia osallistujien kesken ja seurata edistymistä ja omistautumista"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "Muuta kaikki jae, hadith tai dhikr ladattavissa, jaettu kuvakortti"
-    },
-    "quranfull": {
-      "name": "Pyhä Koraani",
-      "desc": "Täydellinen Mushaf Surahs, osat, haku, lausunta, käännös ja tafsir"
-    },
-    "dailysystem": {
-      "name": "Muslimien elämänjärjestelmä",
-      "desc": "Päiväsi sidottu rukous rukous, dhikr ja Koraani joka rukoushetkellä"
-    },
-    "adhkar": {
-      "name": "Kattava Adhkar",
-      "desc": "12 jaksoa: aamu, ilta, nukkua, rukouksen jälkeen, wudu, istighfar ja enemmän"
-    },
-    "dhikrkit": {
-      "name": "Dhikr",
-      "desc": "Adhkar, du'as ja hadithit yhdessä paikassa, jossa on laskuri tasbeeh ja jaettu linkki"
-    },
-    "mushaf": {
-      "name": "Mushafini",
-      "desc": "Seuraa Koraanin täydellistä muistiasi"
-    },
-    "hadithcol": {
-      "name": "Noble Hadith",
-      "desc": "Valintat Kuusi Kirjat, dokumentoitu kertoja ja luokka"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'in al-Nawawi",
-      "desc": "42 hadiths kerätty lyhyt selitys"
-    },
-    "kidsadab": {
-      "name": "Adab- tarinoita lapsille",
-      "desc": "Seitsemän novellia hyvästä moraalista"
-    },
-    "gtasbeeh": {
-      "name": "Ryhmä Tasbeeh",
-      "desc": "Erillinen laskuri jokaiselle kokoontumisen henkilölle"
-    },
-    "noorcompanion": {
-      "name": "Noor Companion",
-      "desc": "Rauhallinen uskomuisto, jonka määrität: väliaika, sisältötyyppi ja rauhallinen tila"
-    },
-    "visiting": {
-      "name": "Etiketti",
-      "desc": "Sairaiden vierailu, surunvalittelut ja onnittelut"
-    },
-    "voiceazkar": {
-      "name": "Tallenna Adhkar",
-      "desc": "Henkilökohtainen ääninauhuri, kun muistat Allahin"
-    },
-    "prayertimes": {
-      "name": "Rukousajat",
-      "desc": "Fajr to Isha, lähtölaskenta, useita laskentamenetelmiä ja koulut"
-    },
-    "sitesdir": {
-      "name": "Islamilaisten sivustojen hakemisto",
-      "desc": "18 vertailukohtaa ja selvitys kunkin sivuston osioista"
-    },
-    "libfatwa": {
-      "name": "Fatwas",
-      "desc": "Dokumentoitu rasva oli luokiteltu palvonta, liiketoimet, fiqh ja etiketti"
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyassar",
-      "desc": "Koraanin jokaisen säkeistön tafsir merkityksineen - 114 surahia"
-    },
-    "libsiraj": {
-      "name": "Al-Siraj fi Bayan Ghareeb al-Quran",
-      "desc": "Harvinaisten Koraanisten sanojen merkitykset ..."
-    },
-    "libhisn": {
-      "name": "Hisn al-Muslim",
-      "desc": "Aamu, ilta, uni ja ruoka adhkar 132 lukua audio"
-    },
-    "libkhutbah": {
-      "name": "Khutbahs",
-      "desc": "Khutbahit ja opetusta aqeedah, puhdistus ja etiikka"
-    },
-    "libtarikh": {
-      "name": "Islamilainen historia",
-      "desc": "Tapahtumia Profeetan Hijrahista ottomaanien valtion loppuun"
-    },
-    "islamicvideos": {
-      "name": "Islamilainen videokirjasto",
-      "desc": "Opi, katsella ja hyötyä "
-    },
-    "libquiz": {
-      "name": "Quizzes",
-      "desc": "5820 kysymystä tafsirissa, fiqh:ssa, aqeedassa ja hadithissa, ja välitön korjaus"
-    },
-    "b0": {
-      "name": "-Ei se mitään.",
-      "desc": "Äänenreititys Oma tiedosto Drive"
-    },
-    "b1": {
-      "name": "...",
-      "desc": "Ibn Kathir "
-    },
-    "b2": {
-      "name": "-Ei hätää.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b3": {
-      "name": "-Ei.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b4": {
-      "name": "-Ei.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b5": {
-      "name": "...",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b6": {
-      "name": "-Ei.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b7": {
-      "name": "-Ei.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b8": {
-      "name": "...",
-      "desc": "Safi al-Rahman al-Mubarakpuri "
-    },
-    "b9": {
-      "name": "...",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b10": {
-      "name": "-Ei se mitään.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b11": {
-      "name": "100",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b12": {
-      "name": "...",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b13": {
-      "name": "-Ei hätää.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b14": {
-      "name": "...",
-      "desc": "Abd al-Karim Zaydan "
-    },
-    "b15": {
-      "name": "-Ei.",
-      "desc": "Oppaasi ymmärrystä ja pohdintaa Koraanin Oma tiedosto"
-    },
-    "b16": {
-      "name": "-Ei.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b17": {
-      "name": "...",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b18": {
-      "name": "-Ei se mitään.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b19": {
-      "name": "-Ei.",
-      "desc": "Tohtori Mustafa Mahmoud"
-    },
-    "b20": {
-      "name": "-Ei.",
-      "desc": "Oma tiedostosi Drivella"
-    },
-    "b21": {
-      "name": "-Ei se mitään.",
-      "desc": "He muuttivat historian kulkua Oma tiedosto Drive"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Laske",
+      "continue": "Jatka",
+      "download": "Lataa",
+      "export": "Vie",
+      "import": "Tuo",
+      "open": "Avaa",
+      "print": "Tulosta",
+      "reset": "Nollaa",
+      "save": "Tallenna",
+      "share": "Osuus",
+      "start": "Alku",
+      "use": "Käyttö"
+    },
+    "addNote": "Lisää huomautus",
+    "addToFavorites": "Lisää suosikkeihin",
+    "adhkar": {
+      "desc": "12 jaksoa: aamu, ilta, nukkua, rukouksen jälkeen, wudu, istighfar ja enemmän",
+      "name": "Kattava Adhkar"
+    },
+    "anbiya": {
+      "desc": "25 Profeettaa ja heidän tarinoitaan ja kokemuksiaan",
+      "name": "Profeettojen tarinoita"
+    },
+    "arbaeen": {
+      "desc": "42 hadiths kerätty lyhyt selitys",
+      "name": "[fi] Al-Arba'in al-Nawawi"
+    },
+    "asma": {
+      "desc": "99 Nimiä merkitykset",
+      "name": "Allahin nimet"
+    },
+    "athan": {
+      "desc": "Viisi rukousta kaupungissasi, hälytys ja Adhan Sound rukousajalla",
+      "name": "[fi] Adhan Times"
+    },
+    "b0": {
+      "desc": "Äänenreititys Oma tiedosto Drive",
+      "name": "-Ei se mitään."
+    },
+    "b1": {
+      "desc": "Ibn Kathir ",
+      "name": "..."
+    },
+    "b10": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei se mitään."
+    },
+    "b11": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "100"
+    },
+    "b12": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "..."
+    },
+    "b13": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei hätää."
+    },
+    "b14": {
+      "desc": "Abd al-Karim Zaydan ",
+      "name": "..."
+    },
+    "b15": {
+      "desc": "Oppaasi ymmärrystä ja pohdintaa Koraanin Oma tiedosto",
+      "name": "-Ei."
+    },
+    "b16": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei."
+    },
+    "b17": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "..."
+    },
+    "b18": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei se mitään."
+    },
+    "b19": {
+      "desc": "Tohtori Mustafa Mahmoud",
+      "name": "-Ei."
+    },
+    "b2": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei hätää."
+    },
+    "b20": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei."
+    },
+    "b21": {
+      "desc": "He muuttivat historian kulkua Oma tiedosto Drive",
+      "name": "-Ei se mitään."
+    },
+    "b3": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei."
+    },
+    "b4": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei."
+    },
+    "b5": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "..."
+    },
+    "b6": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei."
+    },
+    "b7": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "-Ei."
+    },
+    "b8": {
+      "desc": "Safi al-Rahman al-Mubarakpuri ",
+      "name": "..."
+    },
+    "b9": {
+      "desc": "Oma tiedostosi Drivella",
+      "name": "..."
+    },
+    "cardMaker": {
+      "desc": "Muuta Verse, Hadith, tai Dhikr osaksi jaettavissa kuvakortti",
+      "name": "[fi] Dawah Card Maker"
+    },
+    "cardmaker": {
+      "desc": "Muuta kaikki jae, hadith tai dhikr ladattavissa, jaettu kuvakortti",
+      "name": "[fi] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "Laskimet",
+      "dhikr": "[fi] Dhikr",
+      "learn": "Oppiminen",
+      "quran": "Koraani",
+      "stories": "Tarinoita",
+      "utils": "Hyödykkeet"
+    },
+    "dailysystem": {
+      "desc": "Päiväsi sidottu rukous rukous, dhikr ja Koraani joka rukoushetkellä",
+      "name": "Muslimien elämänjärjestelmä"
+    },
+    "defaultSort": "Oletus",
+    "dhikrkit": {
+      "desc": "Adhkar, du'as ja hadithit yhdessä paikassa, jossa on laskuri tasbeeh ja jaettu linkki",
+      "name": "Dhikr"
+    },
+    "favorites": "Suosikit",
+    "groupKhatma": {
+      "desc": "Jaa osat osallistujien kesken ja radan loppuun saattaminen",
+      "name": "Ryhmä Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Jakaa osia osallistujien kesken ja seurata edistymistä ja omistautumista",
+      "name": "Ryhmä Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "Erillinen laskuri jokaiselle kokoontumisen henkilölle",
+      "name": "Ryhmä Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Valintat Kuusi Kirjat, dokumentoitu kertoja ja luokka",
+      "name": "Noble Hadith"
+    },
+    "hajj": {
+      "desc": "Rituaalivaiheet ja käytännön vinkit",
+      "name": "Hajj & Umrahin opas"
+    },
+    "hijri": {
+      "desc": "Hijri ↔ Gregorian muuntaminen, Tapahtumat, ja Suositeltava paastoaminen",
+      "name": "Hijri-kalenteri"
+    },
+    "ibadat": {
+      "desc": "Wudu, Rukousvelvoitteet & Sunnahs, paastoaminen ja Zakat",
+      "name": "Palvontaopas"
+    },
+    "islamicVideos": {
+      "desc": "Varmennetut YouTube-kanavat Luokiteltu ikä, kieli, kenttä",
+      "name": "Islamilainen videokirjasto"
+    },
+    "islamicvideos": {
+      "desc": "Opi, katsella ja hyötyä ",
+      "name": "Islamilainen videokirjasto"
+    },
+    "kidsAdab": {
+      "desc": "Seitsemän lyhyttä tarinaa kauniista etiikasta",
+      "name": "Lasten käytöstavat Tarinat"
+    },
+    "kidsadab": {
+      "desc": "Seitsemän novellia hyvästä moraalista",
+      "name": "Adab- tarinoita lapsille"
+    },
+    "libfatwa": {
+      "desc": "Dokumentoitu rasva oli luokiteltu palvonta, liiketoimet, fiqh ja etiketti",
+      "name": "[fi] Fatwas"
+    },
+    "libhisn": {
+      "desc": "Aamu, ilta, uni ja ruoka adhkar 132 lukua audio",
+      "name": "[fi] Hisn al-Muslim"
+    },
+    "libkhutbah": {
+      "desc": "Khutbahit ja opetusta aqeedah, puhdistus ja etiikka",
+      "name": "[fi] Khutbahs"
+    },
+    "libquiz": {
+      "desc": "5820 kysymystä tafsirissa, fiqh:ssa, aqeedassa ja hadithissa, ja välitön korjaus",
+      "name": "[fi] Quizzes"
+    },
+    "libsiraj": {
+      "desc": "Harvinaisten Koraanisten sanojen merkitykset ...",
+      "name": "[fi] Al-Siraj fi Bayan Ghareeb al-Quran"
+    },
+    "libtafsir": {
+      "desc": "Koraanin jokaisen säkeistön tafsir merkityksineen - 114 surahia",
+      "name": "[fi] Tafsir al-Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Tapahtumia Profeetan Hijrahista ottomaanien valtion loppuun",
+      "name": "Islamilainen historia"
+    },
+    "mawarith": {
+      "brothers": "Veljet",
+      "calculate": "Laske",
+      "daughters": "Tytär",
+      "desc": "Perintäosuudet yhteisissä asioissa",
+      "details": "Yksityiskohdat",
+      "estate": "Kiinteistöarvo",
+      "father": "Isä",
+      "grandfather": "Isoisä",
+      "grandmother": "Isoäiti",
+      "maternalUncles": "Äiti-enot",
+      "mother": "Äiti",
+      "name": "Perintölaskin",
+      "paternalUncles": "Isäsetät",
+      "shares": "Osakkeet",
+      "sisters": "Sisaret",
+      "sons": "Pojat",
+      "wives": "Vaimo"
+    },
+    "munasabat": {
+      "desc": "Matkailu, Sairaus, Hätä, Koti, Ruoka",
+      "name": "[fi] Occasion Dhikr"
+    },
+    "mushaf": {
+      "desc": "Seuraa Koraanin täydellistä muistiasi",
+      "name": "Mushafini"
+    },
+    "mustajab": {
+      "desc": "Ajat Kun Dua on vastannut, ja Khatm Dua",
+      "name": "Vastaus Rukousajat"
+    },
+    "noor": {
+      "desc": "18 jaksot: Ansioluettelo & Salaf Kuviot, Oppitunnit, Seerah, Profeetat, Nimet, Dhikr, Quizzes & Sertifikaatit, Lasten kulma",
+      "name": "Noor al-Huda "
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Rukous Ajat, Radio, Zakat, Kortit",
+      "name": "Noor Portal "
+    },
+    "noorCompanion": {
+      "desc": "Hellä uskomuistuttaja.",
+      "name": "[fi] Noor Companion"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, rukousajat, radio, zakat ja kortit toimii offline",
+      "name": "Noor Gateway App"
+    },
+    "noorcompanion": {
+      "desc": "Rauhallinen uskomuisto, jonka määrität: väliaika, sisältötyyppi ja rauhallinen tila",
+      "name": "[fi] Noor Companion"
+    },
+    "notes": "Huomautukset",
+    "prayerTimes": {
+      "desc": "Fajr to Isha, Countdown, useita laskentamenetelmiä ja Madhabs",
+      "name": "Rukousajat"
+    },
+    "prayertimes": {
+      "desc": "Fajr to Isha, lähtölaskenta, useita laskentamenetelmiä ja koulut",
+      "name": "Rukousajat"
+    },
+    "qada": {
+      "desc": "Tallenna puuttuu päivät ja kappaleiden teko ne ylös",
+      "name": "Fasts-seurantalaite puuttuu"
+    },
+    "qibla": {
+      "accuracy": "Tarkkuus",
+      "angle": "Kulma",
+      "calibrate": "Kalibroi",
+      "compass": "Kompassi",
+      "desc": "Qibla Angle sijaintisi, Live Compass Korjaavat magneettinen pohjoinen poikkeama",
+      "direction": "Suunta",
+      "liveCompass": "Livekompassi",
+      "name": "Qibla-suunta"
+    },
+    "quiz": {
+      "desc": "5820 Kysymyksiä Tafsirissa, Fiqhissä, Aqidahissa, Hadithissa ja pikainen oikaisu",
+      "name": "[fi] Quizzes"
+    },
+    "quizBank": {
+      "desc": "Kolme kysymystyyppiä, viikon haaste, täydennystodistukset",
+      "name": "Quizzes & Sertifikaatit"
+    },
+    "quizbank": {
+      "desc": "Kysymyspankki kolmen tyyppisiä, viikoittain haaste, ja valmistumistodistukset tehty kankaalla",
+      "name": "Quizzes & Sertifikaatit"
+    },
+    "quranfull": {
+      "desc": "Täydellinen Mushaf Surahs, osat, haku, lausunta, käännös ja tafsir",
+      "name": "Pyhä Koraani"
+    },
+    "ramadan": {
+      "desc": "Päivittäinen Dua ja tehtävät, viimeiset kymmenen yötä ja Eid",
+      "name": "Ramadan-kalenteri"
+    },
+    "recentlyUsed": "Äskettäin käytetty",
+    "reciters": {
+      "desc": "158 Reciters with their Surahs, Live Radio, Full Surah Downloads Offline",
+      "name": "Recitit, recitation & Radio"
+    },
+    "removeFromFavorites": "Poista suosikeista",
+    "salah": {
+      "desc": "Vaiheittainen opas lapsille ja uusille muslimeille",
+      "name": "Opi rukous"
+    },
+    "seerah": {
+      "desc": "Profeetan elämän aikataulu",
+      "name": "Profeetallinen elämäkerta"
+    },
+    "sitesDir": {
+      "desc": "18 Vertailukohteet ja osion selitykset",
+      "name": "Islamilaisten sivustojen hakemisto"
+    },
+    "sitesdir": {
+      "desc": "18 vertailukohtaa ja selvitys kunkin sivuston osioista",
+      "name": "Islamilaisten sivustojen hakemisto"
+    },
+    "subtitle": "Oikeudelliset laskurit, Daily Työkalut ja koulutusresurssit",
+    "tadabbur": {
+      "desc": "Kirjoita pohdinnot Koraanin Verses",
+      "name": "[fi] Tadabbur Journal"
+    },
+    "tasbeeh": {
+      "desc": "Erillinen Counter for each Person in Gathering",
+      "name": "Ryhmä Tasbih"
+    },
+    "title": "Työkalut ja laskurit",
+    "visiting": {
+      "desc": "Sairaiden vierailu, surunvalittelut ja onnittelut",
+      "name": "Etiketti"
+    },
+    "voiceAzkar": {
+      "desc": "Henkilökohtainen äänimuisti Allahille",
+      "name": "Tallenna äänesi kanssa Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "Henkilökohtainen ääninauhuri, kun muistat Allahin",
+      "name": "Tallenna Adhkar"
+    },
+    "wird": {
+      "desc": "Seuraa päivittäin Koraanin sivuja",
+      "name": "Päivittäinen Koraanin lukuseuraaja"
+    },
+    "zakat": {
+      "amountPerPerson": "Määrä henkilöä kohti",
+      "calculate": "Laske",
+      "cash": "Käteisraha",
+      "debtsOwe": "Velat sinulle Owe",
+      "debtsOwed": "Velka sinulle",
+      "desc": "Laske Zakat ja Nisab automaattisesti",
+      "fitr": "[fi] Zakat al-Fitr",
+      "gold": "Kulta ja hopea",
+      "goldPrice": "Kultahinta Gram (21K)",
+      "name": "Zakat Laskin",
+      "nisab": "[fi] Nisab",
+      "persons": "Henkilömäärä",
+      "result": "Tulos",
+      "total": "Yhteensä",
+      "trade": "Kauppatavarat",
+      "zakatDue": "[fi] Zakat Due"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

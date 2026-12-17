@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "it",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Accessibilità",
-    "subtitle": "Opzioni per rendere il sito più facile da usare per tutti",
-    "language": {
-      "title": "🌐 Lingua",
-      "desc": "Scegli la lingua dell'interfaccia"
+    "accessibilityMode": {
+      "desc": "Abilitare tutte le funzionalità di accessibilità",
+      "disabled": "Disabili",
+      "enabled": "Abilitato",
+      "title": "♿ Modalità di accesso"
+    },
+    "captions": {
+      "desc": "Cappucci di supporto per contenuti audio/video",
+      "enabled": "Abilitato",
+      "languages": "Lingue di cattura",
+      "title": "🎥 Capzioni e Trascrizioni",
+      "transcripts": "Trascrizioni complete"
+    },
+    "colorBlind": {
+      "achromatopsia": "[it] Achromatopsia (B/W)",
+      "desc": "Color-blind schemi di colore sicuro",
+      "deuteranopia": "[it] Deuteranopia (Green)",
+      "protanopia": "Protanopia (rosso)",
+      "title": "Supporto cieco di colore",
+      "tritanopia": "Tritanopia (blu)"
+    },
+    "contrast": {
+      "desc": "Modalità di contrasto colore",
+      "modes": {
+        "high": "Alto",
+        "inverted": "Invertito",
+        "maximum": "Massimo",
+        "normal": "Normale"
+      },
+      "title": "🎨 Contrasto"
+    },
+    "dyslexia": {
+      "desc": "Fonti e strumenti per dislessia",
+      "font": "Font di dislessia",
+      "highlight": "Linea Highlight",
+      "ruler": "Regola di lettura",
+      "spacing": "Spacing potenziato",
+      "title": "Supporto per la dislessia"
     },
     "fontSize": {
-      "title": "🔤 Dimensione del carattere",
       "desc": "Regolare la dimensione del carattere",
       "levels": {
-        "normal": "Normale",
-        "large": "Grande",
         "extraLarge": "Extra grande",
-        "huge": "Enorme"
-      }
+        "huge": "Enorme",
+        "large": "Grande",
+        "normal": "Normale"
+      },
+      "title": "🔤 Dimensione del carattere"
     },
-    "lineHeight": {
-      "title": "↕️ Altezza della linea",
-      "desc": "Spazio tra linee",
-      "levels": {
-        "normal": "Normale",
-        "relaxed": "Relax",
-        "loose": "Loose"
-      }
+    "keyboardNavigation": {
+      "desc": "Rendere accessibili tutti gli elementi tastiera",
+      "focusOrder": "Logico Focus Ordine",
+      "focusVisible": "Focus visibile",
+      "noKeyboardTraps": "Nessun Trappola di tastiera",
+      "tabIndex": "Indice della scheda",
+      "title": "Navigazione tastiera"
+    },
+    "keyboardShortcuts": {
+      "desc": "Visualizza e impara le scorciatoie",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: Diminuire il carattere",
+        "increaseFont": "Ctrl + +: Aumentare il carattere",
+        "openLanguage": "Alt + L: Lingue aperte",
+        "openSettings": "Alt + S: Impostazioni aperte",
+        "resetFont": "[it] Ctrl + 0: Reset font",
+        "skipToContent": "Alt + 1: Salta al contenuto",
+        "skipToNav": "Alt + 2: Vai alla navigazione",
+        "skipToSearch": "Alt + 3: Salta alla ricerca",
+        "toggleContrast": "Alt + C: contrasto",
+        "toggleMenu": "Alt + M: menu Toggle",
+        "toggleMotion": "Alt + R: Ridurre il movimento",
+        "toggleSimple": "[it] Alt + P: Toggle simple mode",
+        "toggleTheme": "Alt + T: Tema Toggle"
+      },
+      "showHelp": "Mostra aiuto",
+      "title": "⌨️ Tastiera scorciatoie"
+    },
+    "language": {
+      "desc": "Scegli la lingua dell'interfaccia",
+      "title": "🌐 Lingua"
     },
     "letterSpacing": {
-      "title": "🔠 Letter Spacing",
       "desc": "Spazio tra lettere",
       "levels": {
         "normal": "Normale",
         "wide": "Va bene",
-        "wider": "Wider"
-      }
+        "wider": "[it] Wider"
+      },
+      "title": "[it] 🔠 Letter Spacing"
     },
-    "contrast": {
-      "title": "🎨 Contrasto",
-      "desc": "Modalità di contrasto colore",
-      "modes": {
+    "lineHeight": {
+      "desc": "Spazio tra linee",
+      "levels": {
+        "loose": "[it] Loose",
         "normal": "Normale",
-        "high": "Alto",
-        "maximum": "Massimo",
-        "inverted": "Invertito"
-      }
-    },
-    "accessibilityMode": {
-      "title": "♿ Modalità di accesso",
-      "desc": "Abilitare tutte le funzionalità di accessibilità",
-      "enabled": "Abilitato",
-      "disabled": "Disabili"
-    },
-    "reduceMotion": {
-      "title": "🎞️ Ridurre il movimento",
-      "desc": "Smettere animazioni non essenziali",
-      "respectSystem": "Impostazione del sistema di controllo"
-    },
-    "readingMode": {
-      "title": "Modalità di lettura",
-      "desc": "font e colori ottimizzati per la lettura estesa",
-      "sepia": "Sepia (Paper)",
-      "dark": "Oscuro",
-      "light": "Luce"
-    },
-    "simpleMode": {
-      "title": "🧠 Modalità semplice",
-      "desc": "Interfaccia semplificata con meno distrazione"
-    },
-    "keyboardShortcuts": {
-      "title": "⌨️ Tastiera scorciatoie",
-      "desc": "Visualizza e impara le scorciatoie",
-      "showHelp": "Mostra aiuto",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Salta al contenuto",
-        "skipToNav": "Alt + 2: Vai alla navigazione",
-        "skipToSearch": "Alt + 3: Salta alla ricerca",
-        "toggleMenu": "Alt + M: menu Toggle",
-        "toggleTheme": "Alt + T: Tema Toggle",
-        "openSettings": "Alt + S: Impostazioni aperte",
-        "openLanguage": "Alt + L: Lingue aperte",
-        "increaseFont": "Ctrl + +: Aumentare il carattere",
-        "decreaseFont": "Ctrl + -: Diminuire il carattere",
-        "resetFont": "Ctrl + 0: Reset font",
-        "toggleContrast": "Alt + C: contrasto",
-        "toggleMotion": "Alt + R: Ridurre il movimento",
-        "toggleSimple": "Alt + P: Toggle simple mode"
-      }
-    },
-    "screenReader": {
-      "title": "Supporto per lettore di schermo",
-      "desc": "Migliora la compatibilità con NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Annuncio di stato",
-      "liveRegions": "Regioni dal vivo",
-      "labels": "Etichette",
-      "descriptions": "Descrizioni"
-    },
-    "keyboardNavigation": {
-      "title": "Navigazione tastiera",
-      "desc": "Rendere accessibili tutti gli elementi tastiera",
-      "focusVisible": "Focus visibile",
-      "focusOrder": "Logico Focus Ordine",
-      "noKeyboardTraps": "Nessun Trappola di tastiera",
-      "tabIndex": "Indice della scheda"
-    },
-    "captions": {
-      "title": "🎥 Capzioni e Trascrizioni",
-      "desc": "Cappucci di supporto per contenuti audio/video",
-      "enabled": "Abilitato",
-      "languages": "Lingue di cattura",
-      "transcripts": "Trascrizioni complete"
-    },
-    "colorBlind": {
-      "title": "Supporto cieco di colore",
-      "desc": "Color-blind schemi di colore sicuro",
-      "protanopia": "Protanopia (rosso)",
-      "deuteranopia": "Deuteranopia (Green)",
-      "tritanopia": "Tritanopia (blu)",
-      "achromatopsia": "Achromatopsia (B/W)"
-    },
-    "dyslexia": {
-      "title": "Supporto per la dislessia",
-      "desc": "Fonti e strumenti per dislessia",
-      "font": "Font di dislessia",
-      "ruler": "Regola di lettura",
-      "spacing": "Spacing potenziato",
-      "highlight": "Linea Highlight"
+        "relaxed": "Relax"
+      },
+      "title": "↕️ Altezza della linea"
     },
     "persistence": {
-      "title": "💾 Salvare le preferenze",
-      "desc": "Salvare le impostazioni di accessibilità a livello locale",
       "autoSave": "Salvataggio automatico",
-      "sync": "Sync Across Devices"
+      "desc": "Salvare le impostazioni di accessibilità a livello locale",
+      "sync": "[it] Sync Across Devices",
+      "title": "💾 Salvare le preferenze"
+    },
+    "readingMode": {
+      "dark": "Oscuro",
+      "desc": "font e colori ottimizzati per la lettura estesa",
+      "light": "Luce",
+      "sepia": "[it] Sepia (Paper)",
+      "title": "Modalità di lettura"
+    },
+    "reduceMotion": {
+      "desc": "Smettere animazioni non essenziali",
+      "respectSystem": "Impostazione del sistema di controllo",
+      "title": "🎞️ Ridurre il movimento"
     },
     "reset": {
-      "title": "🔄 Reset",
-      "desc": "Ripristina tutte le impostazioni di accessibilità ai default",
+      "button": "Ripristino",
       "confirm": "Confermare il ripristino",
-      "button": "Ripristino"
-    }
-  },
-  "_meta": {
-    "language": "it",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Ripristina tutte le impostazioni di accessibilità ai default",
+      "title": "[it] 🔄 Reset"
+    },
+    "screenReader": {
+      "announcements": "Annuncio di stato",
+      "desc": "Migliora la compatibilità con NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Descrizioni",
+      "labels": "Etichette",
+      "liveRegions": "Regioni dal vivo",
+      "title": "Supporto per lettore di schermo"
+    },
+    "simpleMode": {
+      "desc": "Interfaccia semplificata con meno distrazione",
+      "title": "🧠 Modalità semplice"
+    },
+    "subtitle": "Opzioni per rendere il sito più facile da usare per tutti",
+    "title": "Accessibilità"
   }
 }

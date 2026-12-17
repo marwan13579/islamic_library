@@ -1,0 +1,22 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sakina.launcher",
+      "sha256_cert_fingerprints": [
+        "13:5C:B1:23:96:40:0B:8B:9F:B3:59:4F:7A:1E:C8:2B:70:27:C0:F2:53:0D:1A:82:81:D3:CF:01:36:50:E4:72"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aistudio.islamiclibrary.qmrkzx",
+      "sha256_cert_fingerprints": [
+        "52:D6:D7:36:B0:C1:DD:44:87:6A:94:F3:A8:84:84:7C:10:F6:4C:41:3F:EB:8F:09:5E:F3:A4:3E:E6:46:C9:C5"
+      ]
+    }
+  }
+]

@@ -152,7 +152,7 @@ test("☐ البحث: المحرك الموحّد والنافذة المنبث�
   }
   const modal = read("src/components/search-modal.js");
   assert.match(modal, /function createSearchModal\(\)/, "نافذة البحث غير موجودة");
-  assert.match(modal, /function openSearchModal\(\)/, "فتح النافذة غير موجود");
+  assert.match(modal, /(?:function|export async function) openSearchModal\(/, "فتح النافذة غير موجود");
   assert.match(modal, /searchAll|quickSearch/, "المحرك الموحّد غير مرفوع");
 });
 

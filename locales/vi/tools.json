@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Công cụ và Bàn tính",
-    "subtitle": "Máy tính pháp lý, công cụ hàng ngày và tài nguyên giáo dục",
-    "categories": {
-      "calc": "Bàn tính",
-      "learn": "Học",
-      "dhikr": "Name",
-      "quran": "Quran",
-      "stories": "Chuyện",
-      "utils": "Tiện ích"
-    },
-    "actions": {
-      "open": "Mở",
-      "use": "Dùng",
-      "calculate": "Tính",
-      "start": "Chạy",
-      "continue": "Tiếp tục",
-      "reset": "Đặt lại",
-      "save": "Lưu",
-      "export": "Xuất",
-      "import": "Nhập",
-      "share": "Chia sẻ",
-      "download": "Tải về",
-      "print": "In ấn"
-    },
-    "favorites": "Yêu thích",
-    "addToFavorites": "Thêm vào yêu thích",
-    "removeFromFavorites": "Bỏ khỏi những yêu thích",
-    "notes": "Ghi chú",
-    "addNote": "Thêm chú thích",
-    "recentlyUsed": "Mới dùng",
-    "defaultSort": "Kiểu mặc định",
-    "zakat": {
-      "name": "Máy tính Zakat",
-      "desc": "Tính toán phương tiện và Nisab tự động",
-      "goldPrice": "Giá vàng trên mỗi gm (21K)",
-      "cash": "Cash",
-      "gold": "Vàng và bạc",
-      "trade": "Hàng hóa thương mại",
-      "debtsOwed": "Nợ nần bạn",
-      "debtsOwe": "Bạn nợ",
-      "nisab": "Nisab",
-      "zakatDue": "Comment",
-      "calculate": "Tính",
-      "result": "Kết quả",
-      "fitr": "Zakat al-Fitr",
-      "persons": "Số Nhân",
-      "amountPerPerson": "Tổng số người",
-      "total": "Tổng"
-    },
-    "mawarith": {
-      "name": "Máy tính thừa kế",
-      "desc": "Người kế vị trong những trường hợp thông thường",
-      "estate": "Giá trị bất động sản",
-      "wives": "Vợ",
-      "sons": "Con trai",
-      "daughters": "Con gái",
-      "father": "Phụ vương",
-      "mother": "Mẹ",
-      "grandfather": "Ông nội",
-      "grandmother": "Bà nội",
-      "brothers": "Anh em",
-      "sisters": "Chị",
-      "paternalUncles": "Chú Pateral",
-      "maternalUncles": "Name",
-      "calculate": "Tính",
-      "shares": "Chia sẻ",
-      "details": "Chi tiết"
-    },
-    "qibla": {
-      "name": "Chỉ đạo Tềbla",
-      "desc": "Góc đảo Qbla từ vị trí của bạn, trực tiếp chỉnh sửa tính từ Bắc bay",
-      "angle": "Góc",
-      "direction": "Hướng",
-      "compass": "Com- pa",
-      "liveCompass": "Name",
-      "calibrate": "Cân chỉnh",
-      "accuracy": "Độ chính xác"
-    },
-    "prayerTimes": {
-      "name": "Thời kỳ cầu nguyện",
-      "desc": "Fajr đến Isha, Countdown, nhiều phương pháp tính toán và Madabis"
-    },
-    "hijri": {
-      "name": "Lịch Hijri",
-      "desc": "Hijri  tôm hùm Gregorian, sự kiện và đề nghị kiêng ăn"
-    },
-    "qada": {
-      "name": "Lỗi theo dõi nhanh",
-      "desc": "Kỷ lục bị mất ngày tháng và theo dõi"
-    },
-    "hajj": {
-      "name": "Hướng dẫn Hajjj & Urah",
-      "desc": "Những bước đi theo nghi thức và lời khuyên thực tế"
-    },
-    "mustajab": {
-      "name": "Thời kỳ cầu nguyện được nhậm",
-      "desc": "Thời kỳ Dua được giải đáp, và Khatm Dua"
-    },
-    "asma": {
-      "name": "Tên thánh Allah",
-      "desc": "Nhóm 99 tên có ý nghĩa"
-    },
-    "munasabat": {
-      "name": "Name",
-      "desc": "Du lịch, bệnh tật, khốn khó, nhà cửa, thức ăn"
-    },
-    "ramadan": {
-      "name": "Lịch Rama",
-      "desc": "Nhật Báo và Nhiệm vụ, 10 đêm cuối cùng và Eid"
-    },
-    "anbiya": {
-      "name": "Những câu chuyện của các nhà tiên tri",
-      "desc": "25 Các nhà tiên tri kể chuyện và bài học"
-    },
-    "seerah": {
-      "name": "Địa lý tiên tri",
-      "desc": "Dòng thời gian trong cuộc đời Nhà tiên tri"
-    },
-    "ibadat": {
-      "name": "Công việc hướng dẫn sự thờ phượng",
-      "desc": "Wudu, Obligations & Sunnahs, Fast và Zakat"
-    },
-    "salah": {
-      "name": "Học cầu nguyện",
-      "desc": "Hướng dẫn bước chân cho trẻ em và người Hồi giáo mới"
-    },
-    "kidsAdab": {
-      "name": "Những câu chuyện lịch sự của trẻ em",
-      "desc": "Bảy câu chuyện ngắn về đạo đức đẹp"
-    },
-    "voiceAzkar": {
-      "name": "Ghi âm giọng nói của bạn bằng ngôn ngữ Dhikr",
-      "desc": "Bộ thu âm cho giọng nói của bạn nhớ đến thánh Allah"
-    },
-    "tadabbur": {
-      "name": "Nhật ký Tadabbur",
-      "desc": "Hãy ghi ra những câu Kinh Thánh chính xác"
-    },
-    "wird": {
-      "name": "Bộ theo dõi đọc kinh hàng ngày",
-      "desc": "Theo dõi trang Kinh Thánh mỗi ngày"
-    },
-    "tasbeeh": {
-      "name": "Nhóm Tasbih",
-      "desc": "Mỗi người phản đối nhau"
-    },
-    "noorCompanion": {
-      "name": "Comment",
-      "desc": "Đức tin dịu dàng nhắc nhở bạn"
-    },
-    "cardMaker": {
-      "name": "Name",
-      "desc": "Biến bất cứ câu nào, Hadith, hoặc Dihikr thành thẻ ảnh có thể chia sẻ"
-    },
-    "groupKhatma": {
-      "name": "Nhóm Khatma",
-      "desc": "Phân phối các phần giữa các bộ phận tham gia và theo dõi hoàn chỉnh"
-    },
-    "sitesDir": {
-      "name": "Thư mục Nơi Mạng Hồi giáo",
-      "desc": "18 Những chỗ ngồi có tham khảo với các lời giải thích"
-    },
-    "reciters": {
-      "name": "Người tuyển dụng, người tuyển dụng và radio",
-      "desc": "158 người dùng máy nhắn tin, phát thanh trực tiếp, tải về toàn bộ trang web của Surah"
-    },
-    "islamicVideos": {
-      "name": "Thư viện phim ảnh Hồi giáo",
-      "desc": "Kênh YouTube được xây dựng bởi tuổi tác, ngôn ngữ, Field"
-    },
-    "quiz": {
-      "name": "Quizzes",
-      "desc": "5820 câu hỏi tại Tafsir, Fiqh, Aqidah, Haith với sự sửa đổi tức thời"
-    },
-    "athan": {
-      "name": "Thời Adhan",
-      "desc": "Năm lời cầu nguyện trong thành phố, cảnh giác và tiếng Adhan vào thời điểm cầu nguyện"
-    },
-    "noor": {
-      "name": "Noor al-Huda — Giáo dục Curriclulum",
-      "desc": "18 Mục: Curriclum & Salaf figures, Bài học, Seerah, Tiên tri, Tên, Dhikr, Quizzes & chứng thực, góc phố Trẻ em"
-    },
-    "noorApp": {
-      "name": "Cổng Noor — Áp dụng",
-      "desc": "Mushaf, Dihikr, Times, Radio, Zakat, Cards — Làm việc ngoài đường"
-    },
-    "quizBank": {
-      "name": "Chứng nhận Quizzes",
-      "desc": "Ba loại câu hỏi, thử thách hàng tuần, chứng chỉ hoàn chỉnh"
-    },
-    "noorapp": {
-      "name": "Cổng Koor — Áp dụng",
-      "desc": "Mushaf, Adamkar, giờ cầu nguyện, radio, zakat và bài — hoạt động ngoại tuyến"
-    },
-    "quizbank": {
-      "name": "Chứng nhận Quizzes",
-      "desc": "Ngân hàng câu hỏi gồm ba loại, một thách thức hàng tuần, và hoàn thành bằng chứng vẽ trên vải"
-    },
-    "groupkhatma": {
-      "name": "Nhóm Khatmah",
-      "desc": "Phân phối các bộ phận trong số những người tham gia và theo dõi tiến bộ và sự dâng mình"
-    },
-    "cardmaker": {
-      "name": "Trình tạo quân bài Dua",
-      "desc": "Biến bất cứ đoạn nào, cóith hoặc dhikr thành một thẻ ảnh có thể tải về được, có thể chia sẻ được"
-    },
-    "quranfull": {
-      "name": "Kinh Koran thánh",
-      "desc": "Cả bộ phận Mushaf — Surahs, bộ phận, tìm kiếm, đọc kinh, dịch thuật và tafsir"
-    },
-    "dailysystem": {
-      "name": "Hệ thống sống Hồi giáo",
-      "desc": "Ngày của bạn gắn liền với lời cầu nguyện — cầu nguyện, dhikr và Quran vào mỗi lúc cầu nguyện"
-    },
-    "adhkar": {
-      "name": "Adhkar đầy đủ",
-      "desc": "12 phần: buổi sáng, buổi tối, ngủ, sau khi cầu nguyện, Wudu, tầm thường và nhiều hơn"
-    },
-    "dhikrkit": {
-      "name": "Name",
-      "desc": "Adhkar, du'as và hadiths ở một nơi, với một phản lực và một liên kết có thể chia sẻ"
-    },
-    "mushaf": {
-      "name": "Mushaf của tôi",
-      "desc": "Theo dõi toàn bộ kinh Koran của bạn"
-    },
-    "hadithcol": {
-      "name": "Nguồn cao quý",
-      "desc": "Những sự lựa chọn từ 6 cuốn sách, được ghi nhận bởi người kể chuyện và cấp bậc"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'in al-Nawawi",
-      "desc": "42 hath được thu thập với một lời giải thích ngắn gọn"
-    },
-    "kidsadab": {
-      "name": "Những câu chuyện về Adab cho trẻ em",
-      "desc": "Bảy câu chuyện ngắn về đạo đức tốt"
-    },
-    "gtasbeeh": {
-      "name": "Nhóm Tasbeeh",
-      "desc": "Mỗi người trong cuộc họp riêng"
-    },
-    "noorcompanion": {
-      "name": "Comment",
-      "desc": "Một nhắc nhở đức tin yên tĩnh bạn cấu hình: khoảng, nội dung và chế độ bình tĩnh"
-    },
-    "visiting": {
-      "name": "Name",
-      "desc": "Đi thăm người bệnh, chia buồn và chúc mừng"
-    },
-    "voiceazkar": {
-      "name": "Thu âm Adhkar",
-      "desc": "Một máy ghi âm giọng nói cá nhân trong khi bạn nhớ đến Allah"
-    },
-    "prayertimes": {
-      "name": "Thời kỳ cầu nguyện",
-      "desc": "Fajr đến Isha, đếm ngược, nhiều phương pháp tính toán và trường học"
-    },
-    "sitesdir": {
-      "name": "Thư mục Nơi Mạng Hồi giáo",
-      "desc": "18 trang web tham khảo với một lời giải thích của mỗi khu vực"
-    },
-    "libfatwa": {
-      "name": "Fatwas",
-      "desc": "Chất béo được phân loại trong sự thờ phượng, giao dịch, fiqh và nghi thức"
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyasar",
-      "desc": "Tafsir của mỗi câu trong kinh Quran với ý nghĩa của nó — 114 surahs"
-    },
-    "libsiraj": {
-      "name": "Al- Siraj fi Bayan Ghareeb al-Quran",
-      "desc": "Ý nghĩa của những từ kinh Koran hiếm có — 6111 trong 114 chữ surah với việc tìm kiếm câu và từ"
-    },
-    "libhisn": {
-      "name": "Name",
-      "desc": "Buổi sáng, buổi tối, ngủ và thức ăn adhkar — 132 chương với âm thanh"
-    },
-    "libkhutbah": {
-      "name": "Khotbaps",
-      "desc": "Khoubah và bài học ở Aqeedah, tẩy uế và đạo đức"
-    },
-    "libtarikh": {
-      "name": "Lịch sử Hồi giáo",
-      "desc": "Những sự kiện từ Hijrah của Nhà tiên tri đến sự kết thúc của đế chế Ottoman"
-    },
-    "islamicvideos": {
-      "name": "Thư viện phim ảnh Hồi giáo",
-      "desc": "Học hỏi, xem và nhận lợi ích — các kênh YouTube được lưu trữ theo độ tuổi, ngôn ngữ và lĩnh vực"
-    },
-    "libquiz": {
-      "name": "Quizzes",
-      "desc": "5820 câu hỏi trong Tafsir, fiqh, aqeedah và hadith, với sửa chữa ngay lập tức"
-    },
-    "b0": {
-      "name": "thể hiện lòng biết ơn qua lời cầu nguyện",
-      "desc": "Đọc Kinh Thánh — Tập tin của bạn trên đĩa"
-    },
-    "b1": {
-      "name": "thể hiện lòng kính sợ Đức Giê - hô - va",
-      "desc": "Ibn Kathir — Hồ sơ của bạn trên đường"
-    },
-    "b2": {
-      "name": "thể hiện lòng biết ơn qua lời cầu nguyện",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b3": {
-      "name": "thể hiện lòng thương xót.",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b4": {
-      "name": "thể hiện lòng thương xót.",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b5": {
-      "name": "thể hiện lòng thương xót",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b6": {
-      "name": "thể hiện lòng kính sợ Đức Chúa Trời",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b7": {
-      "name": "thể hiện lòng kính sợ Đức Chúa Trời",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b8": {
-      "name": "hạ cánh",
-      "desc": "Safi al-Rahman al-Mubaakpuri — tập tin của bạn trên Drive"
-    },
-    "b9": {
-      "name": "teppi82",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b10": {
-      "name": "hạ cánh",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b11": {
-      "name": "100  hạ cánh",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b12": {
-      "name": "hạ cánh",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b13": {
-      "name": "thể hiện lòng kính trọng đối với người khác, 1 / 2",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b14": {
-      "name": "thể hiện lòng biết ơn",
-      "desc": "Abd al-Kaim Zaydan — hồ sơ riêng của bạn trên Drive"
-    },
-    "b15": {
-      "name": "thể hiện lòng kính sợ Đức Chúa Trời",
-      "desc": "Hướng dẫn của bạn về sự hiểu biết và suy ngẫm về kinh Koran — tập tin của chính bạn"
-    },
-    "b16": {
-      "name": "thể hiện lòng thương xót",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b17": {
-      "name": "hạ cánh",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b18": {
-      "name": "thể hiện lòng kính sợ Đức Chúa Trời",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b19": {
-      "name": "Chúa Giê - su",
-      "desc": "Tiến sĩ Musfa xét nghiệm: Hồ sơ của bạn trên đường"
-    },
-    "b20": {
-      "name": "thể hiện lòng biết ơn qua lời cầu nguyện",
-      "desc": "Hồ sơ của bạn trên Drive"
-    },
-    "b21": {
-      "name": "thể hiện lòng kính sợ Đức Chúa Trời",
-      "desc": "Họ đã thay đổi lịch sử — tập tin của bạn về Drive"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Tính",
+      "continue": "Tiếp tục",
+      "download": "Tải về",
+      "export": "Xuất",
+      "import": "Nhập",
+      "open": "Mở",
+      "print": "In ấn",
+      "reset": "Đặt lại",
+      "save": "Lưu",
+      "share": "Chia sẻ",
+      "start": "Chạy",
+      "use": "Dùng"
+    },
+    "addNote": "Thêm chú thích",
+    "addToFavorites": "Thêm vào yêu thích",
+    "adhkar": {
+      "desc": "12 phần: buổi sáng, buổi tối, ngủ, sau khi cầu nguyện, Wudu, tầm thường và nhiều hơn",
+      "name": "Adhkar đầy đủ"
+    },
+    "anbiya": {
+      "desc": "25 Các nhà tiên tri kể chuyện và bài học",
+      "name": "Những câu chuyện của các nhà tiên tri"
+    },
+    "arbaeen": {
+      "desc": "42 hath được thu thập với một lời giải thích ngắn gọn",
+      "name": "[vi] Al-Arba'in al-Nawawi"
+    },
+    "asma": {
+      "desc": "Nhóm 99 tên có ý nghĩa",
+      "name": "Tên thánh Allah"
+    },
+    "athan": {
+      "desc": "Năm lời cầu nguyện trong thành phố, cảnh giác và tiếng Adhan vào thời điểm cầu nguyện",
+      "name": "Thời Adhan"
+    },
+    "b0": {
+      "desc": "Đọc Kinh Thánh — Tập tin của bạn trên đĩa",
+      "name": "thể hiện lòng biết ơn qua lời cầu nguyện"
+    },
+    "b1": {
+      "desc": "Ibn Kathir — Hồ sơ của bạn trên đường",
+      "name": "thể hiện lòng kính sợ Đức Giê - hô - va"
+    },
+    "b10": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "hạ cánh"
+    },
+    "b11": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "100  hạ cánh"
+    },
+    "b12": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "hạ cánh"
+    },
+    "b13": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng kính trọng đối với người khác, 1 / 2"
+    },
+    "b14": {
+      "desc": "Abd al-Kaim Zaydan — hồ sơ riêng của bạn trên Drive",
+      "name": "thể hiện lòng biết ơn"
+    },
+    "b15": {
+      "desc": "Hướng dẫn của bạn về sự hiểu biết và suy ngẫm về kinh Koran — tập tin của chính bạn",
+      "name": "thể hiện lòng kính sợ Đức Chúa Trời"
+    },
+    "b16": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng thương xót"
+    },
+    "b17": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "hạ cánh"
+    },
+    "b18": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng kính sợ Đức Chúa Trời"
+    },
+    "b19": {
+      "desc": "Tiến sĩ Musfa xét nghiệm: Hồ sơ của bạn trên đường",
+      "name": "Chúa Giê - su"
+    },
+    "b2": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng biết ơn qua lời cầu nguyện"
+    },
+    "b20": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng biết ơn qua lời cầu nguyện"
+    },
+    "b21": {
+      "desc": "Họ đã thay đổi lịch sử — tập tin của bạn về Drive",
+      "name": "thể hiện lòng kính sợ Đức Chúa Trời"
+    },
+    "b3": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng thương xót."
+    },
+    "b4": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng thương xót."
+    },
+    "b5": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng thương xót"
+    },
+    "b6": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng kính sợ Đức Chúa Trời"
+    },
+    "b7": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "thể hiện lòng kính sợ Đức Chúa Trời"
+    },
+    "b8": {
+      "desc": "Safi al-Rahman al-Mubaakpuri — tập tin của bạn trên Drive",
+      "name": "hạ cánh"
+    },
+    "b9": {
+      "desc": "Hồ sơ của bạn trên Drive",
+      "name": "teppi82"
+    },
+    "cardMaker": {
+      "desc": "Biến bất cứ câu nào, Hadith, hoặc Dihikr thành thẻ ảnh có thể chia sẻ",
+      "name": "Name"
+    },
+    "cardmaker": {
+      "desc": "Biến bất cứ đoạn nào, cóith hoặc dhikr thành một thẻ ảnh có thể tải về được, có thể chia sẻ được",
+      "name": "Trình tạo quân bài Dua"
+    },
+    "categories": {
+      "calc": "Bàn tính",
+      "dhikr": "Name",
+      "learn": "Học",
+      "quran": "[vi] Quran",
+      "stories": "Chuyện",
+      "utils": "Tiện ích"
+    },
+    "dailysystem": {
+      "desc": "Ngày của bạn gắn liền với lời cầu nguyện — cầu nguyện, dhikr và Quran vào mỗi lúc cầu nguyện",
+      "name": "Hệ thống sống Hồi giáo"
+    },
+    "defaultSort": "Kiểu mặc định",
+    "dhikrkit": {
+      "desc": "Adhkar, du'as và hadiths ở một nơi, với một phản lực và một liên kết có thể chia sẻ",
+      "name": "Name"
+    },
+    "favorites": "Yêu thích",
+    "groupKhatma": {
+      "desc": "Phân phối các phần giữa các bộ phận tham gia và theo dõi hoàn chỉnh",
+      "name": "Nhóm Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Phân phối các bộ phận trong số những người tham gia và theo dõi tiến bộ và sự dâng mình",
+      "name": "Nhóm Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "Mỗi người trong cuộc họp riêng",
+      "name": "Nhóm Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Những sự lựa chọn từ 6 cuốn sách, được ghi nhận bởi người kể chuyện và cấp bậc",
+      "name": "Nguồn cao quý"
+    },
+    "hajj": {
+      "desc": "Những bước đi theo nghi thức và lời khuyên thực tế",
+      "name": "Hướng dẫn Hajjj & Urah"
+    },
+    "hijri": {
+      "desc": "Hijri  tôm hùm Gregorian, sự kiện và đề nghị kiêng ăn",
+      "name": "Lịch Hijri"
+    },
+    "ibadat": {
+      "desc": "Wudu, Obligations & Sunnahs, Fast và Zakat",
+      "name": "Công việc hướng dẫn sự thờ phượng"
+    },
+    "islamicVideos": {
+      "desc": "Kênh YouTube được xây dựng bởi tuổi tác, ngôn ngữ, Field",
+      "name": "Thư viện phim ảnh Hồi giáo"
+    },
+    "islamicvideos": {
+      "desc": "Học hỏi, xem và nhận lợi ích — các kênh YouTube được lưu trữ theo độ tuổi, ngôn ngữ và lĩnh vực",
+      "name": "Thư viện phim ảnh Hồi giáo"
+    },
+    "kidsAdab": {
+      "desc": "Bảy câu chuyện ngắn về đạo đức đẹp",
+      "name": "Những câu chuyện lịch sự của trẻ em"
+    },
+    "kidsadab": {
+      "desc": "Bảy câu chuyện ngắn về đạo đức tốt",
+      "name": "Những câu chuyện về Adab cho trẻ em"
+    },
+    "libfatwa": {
+      "desc": "Chất béo được phân loại trong sự thờ phượng, giao dịch, fiqh và nghi thức",
+      "name": "[vi] Fatwas"
+    },
+    "libhisn": {
+      "desc": "Buổi sáng, buổi tối, ngủ và thức ăn adhkar — 132 chương với âm thanh",
+      "name": "Name"
+    },
+    "libkhutbah": {
+      "desc": "Khoubah và bài học ở Aqeedah, tẩy uế và đạo đức",
+      "name": "Khotbaps"
+    },
+    "libquiz": {
+      "desc": "5820 câu hỏi trong Tafsir, fiqh, aqeedah và hadith, với sửa chữa ngay lập tức",
+      "name": "[vi] Quizzes"
+    },
+    "libsiraj": {
+      "desc": "Ý nghĩa của những từ kinh Koran hiếm có — 6111 trong 114 chữ surah với việc tìm kiếm câu và từ",
+      "name": "Al- Siraj fi Bayan Ghareeb al-Quran"
+    },
+    "libtafsir": {
+      "desc": "Tafsir của mỗi câu trong kinh Quran với ý nghĩa của nó — 114 surahs",
+      "name": "Tafsir al-Muyasar"
+    },
+    "libtarikh": {
+      "desc": "Những sự kiện từ Hijrah của Nhà tiên tri đến sự kết thúc của đế chế Ottoman",
+      "name": "Lịch sử Hồi giáo"
+    },
+    "mawarith": {
+      "brothers": "Anh em",
+      "calculate": "Tính",
+      "daughters": "Con gái",
+      "desc": "Người kế vị trong những trường hợp thông thường",
+      "details": "Chi tiết",
+      "estate": "Giá trị bất động sản",
+      "father": "Phụ vương",
+      "grandfather": "Ông nội",
+      "grandmother": "Bà nội",
+      "maternalUncles": "Name",
+      "mother": "Mẹ",
+      "name": "Máy tính thừa kế",
+      "paternalUncles": "Chú Pateral",
+      "shares": "Chia sẻ",
+      "sisters": "Chị",
+      "sons": "Con trai",
+      "wives": "Vợ"
+    },
+    "munasabat": {
+      "desc": "Du lịch, bệnh tật, khốn khó, nhà cửa, thức ăn",
+      "name": "Name"
+    },
+    "mushaf": {
+      "desc": "Theo dõi toàn bộ kinh Koran của bạn",
+      "name": "Mushaf của tôi"
+    },
+    "mustajab": {
+      "desc": "Thời kỳ Dua được giải đáp, và Khatm Dua",
+      "name": "Thời kỳ cầu nguyện được nhậm"
+    },
+    "noor": {
+      "desc": "18 Mục: Curriclum & Salaf figures, Bài học, Seerah, Tiên tri, Tên, Dhikr, Quizzes & chứng thực, góc phố Trẻ em",
+      "name": "Noor al-Huda — Giáo dục Curriclulum"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dihikr, Times, Radio, Zakat, Cards — Làm việc ngoài đường",
+      "name": "Cổng Noor — Áp dụng"
+    },
+    "noorCompanion": {
+      "desc": "Đức tin dịu dàng nhắc nhở bạn",
+      "name": "Comment"
+    },
+    "noorapp": {
+      "desc": "Mushaf, Adamkar, giờ cầu nguyện, radio, zakat và bài — hoạt động ngoại tuyến",
+      "name": "Cổng Koor — Áp dụng"
+    },
+    "noorcompanion": {
+      "desc": "Một nhắc nhở đức tin yên tĩnh bạn cấu hình: khoảng, nội dung và chế độ bình tĩnh",
+      "name": "Comment"
+    },
+    "notes": "Ghi chú",
+    "prayerTimes": {
+      "desc": "Fajr đến Isha, Countdown, nhiều phương pháp tính toán và Madabis",
+      "name": "Thời kỳ cầu nguyện"
+    },
+    "prayertimes": {
+      "desc": "Fajr đến Isha, đếm ngược, nhiều phương pháp tính toán và trường học",
+      "name": "Thời kỳ cầu nguyện"
+    },
+    "qada": {
+      "desc": "Kỷ lục bị mất ngày tháng và theo dõi",
+      "name": "Lỗi theo dõi nhanh"
+    },
+    "qibla": {
+      "accuracy": "Độ chính xác",
+      "angle": "Góc",
+      "calibrate": "Cân chỉnh",
+      "compass": "Com- pa",
+      "desc": "Góc đảo Qbla từ vị trí của bạn, trực tiếp chỉnh sửa tính từ Bắc bay",
+      "direction": "Hướng",
+      "liveCompass": "Name",
+      "name": "Chỉ đạo Tềbla"
+    },
+    "quiz": {
+      "desc": "5820 câu hỏi tại Tafsir, Fiqh, Aqidah, Haith với sự sửa đổi tức thời",
+      "name": "[vi] Quizzes"
+    },
+    "quizBank": {
+      "desc": "Ba loại câu hỏi, thử thách hàng tuần, chứng chỉ hoàn chỉnh",
+      "name": "Chứng nhận Quizzes"
+    },
+    "quizbank": {
+      "desc": "Ngân hàng câu hỏi gồm ba loại, một thách thức hàng tuần, và hoàn thành bằng chứng vẽ trên vải",
+      "name": "Chứng nhận Quizzes"
+    },
+    "quranfull": {
+      "desc": "Cả bộ phận Mushaf — Surahs, bộ phận, tìm kiếm, đọc kinh, dịch thuật và tafsir",
+      "name": "Kinh Koran thánh"
+    },
+    "ramadan": {
+      "desc": "Nhật Báo và Nhiệm vụ, 10 đêm cuối cùng và Eid",
+      "name": "Lịch Rama"
+    },
+    "recentlyUsed": "Mới dùng",
+    "reciters": {
+      "desc": "158 người dùng máy nhắn tin, phát thanh trực tiếp, tải về toàn bộ trang web của Surah",
+      "name": "Người tuyển dụng, người tuyển dụng và radio"
+    },
+    "removeFromFavorites": "Bỏ khỏi những yêu thích",
+    "salah": {
+      "desc": "Hướng dẫn bước chân cho trẻ em và người Hồi giáo mới",
+      "name": "Học cầu nguyện"
+    },
+    "seerah": {
+      "desc": "Dòng thời gian trong cuộc đời Nhà tiên tri",
+      "name": "Địa lý tiên tri"
+    },
+    "sitesDir": {
+      "desc": "18 Những chỗ ngồi có tham khảo với các lời giải thích",
+      "name": "Thư mục Nơi Mạng Hồi giáo"
+    },
+    "sitesdir": {
+      "desc": "18 trang web tham khảo với một lời giải thích của mỗi khu vực",
+      "name": "Thư mục Nơi Mạng Hồi giáo"
+    },
+    "subtitle": "Máy tính pháp lý, công cụ hàng ngày và tài nguyên giáo dục",
+    "tadabbur": {
+      "desc": "Hãy ghi ra những câu Kinh Thánh chính xác",
+      "name": "Nhật ký Tadabbur"
+    },
+    "tasbeeh": {
+      "desc": "Mỗi người phản đối nhau",
+      "name": "Nhóm Tasbih"
+    },
+    "title": "Công cụ và Bàn tính",
+    "visiting": {
+      "desc": "Đi thăm người bệnh, chia buồn và chúc mừng",
+      "name": "Name"
+    },
+    "voiceAzkar": {
+      "desc": "Bộ thu âm cho giọng nói của bạn nhớ đến thánh Allah",
+      "name": "Ghi âm giọng nói của bạn bằng ngôn ngữ Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "Một máy ghi âm giọng nói cá nhân trong khi bạn nhớ đến Allah",
+      "name": "Thu âm Adhkar"
+    },
+    "wird": {
+      "desc": "Theo dõi trang Kinh Thánh mỗi ngày",
+      "name": "Bộ theo dõi đọc kinh hàng ngày"
+    },
+    "zakat": {
+      "amountPerPerson": "Tổng số người",
+      "calculate": "Tính",
+      "cash": "[vi] Cash",
+      "debtsOwe": "Bạn nợ",
+      "debtsOwed": "Nợ nần bạn",
+      "desc": "Tính toán phương tiện và Nisab tự động",
+      "fitr": "[vi] Zakat al-Fitr",
+      "gold": "Vàng và bạc",
+      "goldPrice": "Giá vàng trên mỗi gm (21K)",
+      "name": "Máy tính Zakat",
+      "nisab": "[vi] Nisab",
+      "persons": "Số Nhân",
+      "result": "Kết quả",
+      "total": "Tổng",
+      "trade": "Hàng hóa thương mại",
+      "zakatDue": "Comment"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

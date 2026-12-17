@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Nástroje a kalkulačky",
-    "subtitle": "Právní kalkulačky, denní nástroje a vzdělávací zdroje",
-    "categories": {
-      "calc": "Kalkulačky",
-      "learn": "Učení",
-      "dhikr": "Dhikr",
-      "quran": "Korán",
-      "stories": "Příběhy",
-      "utils": "Nástroje"
-    },
-    "actions": {
-      "open": "Otevřít",
-      "use": "Použití",
-      "calculate": "Vypočítejte",
-      "start": "Start",
-      "continue": "Pokračovat",
-      "reset": "Obnovit",
-      "save": "Uložit",
-      "export": "Vývoz",
-      "import": "Importovat",
-      "share": "Sdílet",
-      "download": "Stáhnout",
-      "print": "Tisk"
-    },
-    "favorites": "Oblíbené",
-    "addToFavorites": "Přidat do oblíbených",
-    "removeFromFavorites": "Odstranit z oblíbených",
-    "notes": "Poznámky",
-    "addNote": "Přidat poznámku",
-    "recentlyUsed": "Nedávno použité",
-    "defaultSort": "Výchozí Třídit",
-    "zakat": {
-      "name": "Kalkulačka Zakat",
-      "desc": "Vypočítejte svůj Zakat a Nisab automaticky",
-      "goldPrice": "Zlatá cena za Gram (21K)",
-      "cash": "Hotovost",
-      "gold": "Zlato a stříbro",
-      "trade": "Obchodní zboží",
-      "debtsOwed": "Dluhy, které ti byly vyplaceny",
-      "debtsOwe": "Dluhy You Owe",
-      "nisab": "Nisab",
-      "zakatDue": "Zakat Due",
-      "calculate": "Vypočítejte",
-      "result": "Výsledek",
-      "fitr": "Zakat al- Fitr",
-      "persons": "Počet osob",
-      "amountPerPerson": "Částka na osobu",
-      "total": "Celkem"
-    },
-    "mawarith": {
-      "name": "Výpočet dědičnosti",
-      "desc": "Dědictví ve společných případech",
-      "estate": "Hodnota nemovitosti",
-      "wives": "Manželky",
-      "sons": "Synové",
-      "daughters": "Dcery",
-      "father": "Otče.",
-      "mother": "Matko.",
-      "grandfather": "Dědečku.",
-      "grandmother": "Babičko.",
-      "brothers": "Bratři.",
-      "sisters": "Sestry",
-      "paternalUncles": "Otcovské strýce",
-      "maternalUncles": "Mateřské strýce",
-      "calculate": "Vypočítejte",
-      "shares": "Akcie",
-      "details": "Podrobnosti"
-    },
-    "qibla": {
-      "name": "Qibla Direction",
-      "desc": "Qibla Úhel z vašeho umístění, Live Compass Oprava magnetické Severní Deviation",
-      "angle": "Úhel",
-      "direction": "Směr",
-      "compass": "Kompas",
-      "liveCompass": "Živý kompas",
-      "calibrate": "Kalibrat",
-      "accuracy": "Přesnost"
-    },
-    "prayerTimes": {
-      "name": "Modlitební časy",
-      "desc": "Fajr to Isha, Countdown, Vícenásobné metody výpočtu a Madhabs"
-    },
-    "hijri": {
-      "name": "Kalendář Hijri",
-      "desc": "Hijri ↔ Gregorian Konverze, Události, a Doporučené půst"
-    },
-    "qada": {
-      "name": "Prošvihlý tracker",
-      "desc": "Nahrávání zmeškaných dnů a skladby je tvoří"
-    },
-    "hajj": {
-      "name": "Příručka Hajj & Umrah",
-      "desc": "Rituální kroky a praktické tipy"
-    },
-    "mustajab": {
-      "name": "Zodpovězené modlitební časy",
-      "desc": "Times When Dua is Answered, and Khatm Dua"
-    },
-    "asma": {
-      "name": "Jména Alláha",
-      "desc": "99 Jména s významy"
-    },
-    "munasabat": {
-      "name": "Příležitost Dhikr",
-      "desc": "Cestování, Nemoc, Narušení, Domů, Jídlo"
-    },
-    "ramadan": {
-      "name": "Ramadan Kalendář",
-      "desc": "Denní Dua a úkoly, posledních deset nocí a Eid"
-    },
-    "anbiya": {
-      "name": "Příběhy proroků",
-      "desc": "25 Proroků s jejich příběhy a lekce"
-    },
-    "seerah": {
-      "name": "Prorocká biografie",
-      "desc": "Časová osa Prorokova života"
-    },
-    "ibadat": {
-      "name": "Návod k uctění",
-      "desc": "Wudu, modlitba Povinnosti & Sunnahs, Stravování, a Zakat"
-    },
-    "salah": {
-      "name": "Naučte se modlitbu",
-      "desc": "Step-by-Step Guide pro děti a nové muslimy"
-    },
-    "kidsAdab": {
-      "name": "Dětské manýry",
-      "desc": "Sedm krátkých příběhů o krásné etiky"
-    },
-    "voiceAzkar": {
-      "name": "Nahrát svůj hlas s Dhikr",
-      "desc": "Osobní záznamník pro váš hlas vzpomínající Alláha"
-    },
-    "tadabbur": {
-      "name": "Tadabbur Journal",
-      "desc": "Napište své připomínky na Quranic verše"
-    },
-    "wird": {
-      "name": "Denní čtení Koránu Tracker",
-      "desc": "Sledovat vaše denní Koránové stránky"
-    },
-    "tasbeeh": {
-      "name": "Skupina Tasbih",
-      "desc": "Oddělený počítadlo pro každou osobu při shromažďování"
-    },
-    "noorCompanion": {
-      "name": "Noor Companion",
-      "desc": "Gentle Faith Reminder You Configure"
-    },
-    "cardMaker": {
-      "name": "Dawah Card Maker",
-      "desc": "Přeměnit jakýkoli verš, Hadith, nebo Dhikr na sdílenou kartu obrazu"
-    },
-    "groupKhatma": {
-      "name": "Skupina Khatma",
-      "desc": "Rozdělení částí mezi účastníky a dokončení trati"
-    },
-    "sitesDir": {
-      "name": "Adresář islámských stránek",
-      "desc": "18 Referenční stránky s vysvětlením sekce"
-    },
-    "reciters": {
-      "name": "Recitéři, recitace a rádio",
-      "desc": "158 Recitéři s jejich Surah, Live Radio, Full Surah Soubory Offline"
-    },
-    "islamicVideos": {
-      "name": "Islámská videoknihovna",
-      "desc": "Ověřené YouTube kanály katalogizované podle věku, jazyka, pole"
-    },
-    "quiz": {
-      "name": "Kvajávy",
-      "desc": "5820 Otázky v Tafsir, Fiqh, Aqidah, Hadith s okamžitou korekcí"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "Pět modliteb ve vašem městě, poplach a Adhan zvuk v modlitbě čas"
-    },
-    "noor": {
-      "name": "Noor al- Huda - Vzdělávací program",
-      "desc": "18 Sekce: Kurzium & Salaf Figures, Lekce, Seerah, Proroci, Jména, Dhikr, Quizzes & Certifikáty, Dětský koutek"
-    },
-    "noorApp": {
-      "name": "Portál Noor - App",
-      "desc": "Mushaf, Dhikr, Modlitební časy, Rádio, Zakat, Cards - Works Offline"
-    },
-    "quizBank": {
-      "name": "Kvízy a certifikáty",
-      "desc": "Tři typy otázek, týdenní výzva, dokončení certifikátů"
-    },
-    "noorapp": {
-      "name": "Noor Gateway - App",
-      "desc": "Mushaf, adhkar, modlitební časy, rádio, zakat a karty - funguje offline"
-    },
-    "quizbank": {
-      "name": "Kvízy a certifikáty",
-      "desc": "Vyptávací banka ve třech typech, týdenní výzva a osvědčení o dokončení vydaná na plátně"
-    },
-    "groupkhatma": {
-      "name": "Skupina Khatmah",
-      "desc": "Rozdělit části mezi účastníky a sledovat pokrok a obětavost"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "Přeměnit jakýkoli verš, hadith nebo dhikr na stažitelnou, sdílenou obrázkovou kartu"
-    },
-    "quranfull": {
-      "name": "Svatý Korán",
-      "desc": "Kompletní Mushaf - surah, díly, hledání, recitace, překlad a tafsir"
-    },
-    "dailysystem": {
-      "name": "Muslimský systém života",
-      "desc": "Váš den vázaný k modlitbě - modlitba, dhikr a Korán při každé modlitbě"
-    },
-    "adhkar": {
-      "name": "Komplexní adhkar",
-      "desc": "12 sekcí: ráno, večer, spánek, po modlitbě, wudu, istighfar a více"
-    },
-    "dhikrkit": {
-      "name": "Číslo Dhikru",
-      "desc": "Adhkar, du 'as a hadiths na jednom místě, s pultem tasbeeh a sdílení"
-    },
-    "mushaf": {
-      "name": "Můj Mushafe.",
-      "desc": "Sledovat vaše kompletní paměti Koránu"
-    },
-    "hadithcol": {
-      "name": "Vznešený Hadith",
-      "desc": "Výběry ze šesti knih, zdokumentované s vypravěčem a známkou"
-    },
-    "arbaeen": {
-      "name": "Al- Arba 'in al- Nawawi",
-      "desc": "42 haditů shromážděných s krátkým vysvětlením"
-    },
-    "kidsadab": {
-      "name": "Příběhy Adab pro děti",
-      "desc": "Sedm krátkých příběhů o dobré morálce"
-    },
-    "gtasbeeh": {
-      "name": "Skupina Tasbeeh",
-      "desc": "Samostatný pult pro každou osobu na shromáždění"
-    },
-    "noorcompanion": {
-      "name": "Noor Companion",
-      "desc": "Klidná připomínka víry, kterou nastavíte: interval, typ obsahu a klidný režim"
-    },
-    "visiting": {
-      "name": "Návštěva & Condolence Etiquette",
-      "desc": "Návštěva nemocných, soustrast a gratulace"
-    },
-    "voiceazkar": {
-      "name": "Nahrávat svůj Adhkar",
-      "desc": "Osobní hlasový záznamník, zatímco vy vzpomínáte na Alláha."
-    },
-    "prayertimes": {
-      "name": "Modlitební časy",
-      "desc": "Fajr to Isha, odpočítávání, více metod výpočtu a školy"
-    },
-    "sitesdir": {
-      "name": "Adresář islámských stránek",
-      "desc": "18 referenčních míst s vysvětlením jednotlivých sekcí stránek"
-    },
-    "libfatwa": {
-      "name": "Fatal",
-      "desc": "Dokumentovaný fatwas klasifikován v uctívání, transakce, fiqh a etiketa"
-    },
-    "libtafsir": {
-      "name": "Tafsir al- Muyassar",
-      "desc": "Tafr každého verše Koránu se svým významem - 114 surah"
-    },
-    "libsiraj": {
-      "name": "Al- Siraj fi Bayan Ghareeb al- Colon",
-      "desc": "Význam vzácných Quranic slov - 6111 pojmů ve 114 surahs s verš textu a hledání slov"
-    },
-    "libhisn": {
-      "name": "Je al- muslim",
-      "desc": "Ráno, večer, spánek a jídlo adhkar - 132 kapitol s audio"
-    },
-    "libkhutbah": {
-      "name": "Khutbahsworld. kgm",
-      "desc": "Khutbahs a lekce v aqeadah, čištění a etika"
-    },
-    "libtarikh": {
-      "name": "Islámská historie",
-      "desc": "Události z Prorokovy Hijry do konce Osmanského státu"
-    },
-    "islamicvideos": {
-      "name": "Islámská videoknihovna",
-      "desc": "Učit se, sledovat a těžit - dokumentované YouTube kanály klasifikované podle věku, jazyka a pole"
-    },
-    "libquiz": {
-      "name": "Kvajávy",
-      "desc": "5820 otázek v tafsir, fiqh, aqedah a hadith, s okamžitou korekcí"
-    },
-    "b0": {
-      "name": "Tak to je.",
-      "desc": "Audio recitace - Váš vlastní soubor na disku"
-    },
-    "b1": {
-      "name": "A teď...",
-      "desc": "Ibn Kathir - váš vlastní soubor na Drive"
-    },
-    "b2": {
-      "name": "Je to tady.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b3": {
-      "name": "Tak to je.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b4": {
-      "name": "Je to tady.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b5": {
-      "name": "Tak to je.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b6": {
-      "name": "Je to tak.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b7": {
-      "name": "Tak to je.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b8": {
-      "name": "Tak to je.",
-      "desc": "Safi al- Rahman al- Mubarakpuri - váš vlastní soubor na Drive"
-    },
-    "b9": {
-      "name": "- Co?",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b10": {
-      "name": "Tak to je.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b11": {
-      "name": "100",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b12": {
-      "name": "Tak to je.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b13": {
-      "name": "Je to tady.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b14": {
-      "name": "A teď...",
-      "desc": "Abd al- Karim Zaydan - váš vlastní soubor na Drive"
-    },
-    "b15": {
-      "name": "A teď...",
-      "desc": "Průvodce pochopením a odrazem Koránu - váš vlastní soubor"
-    },
-    "b16": {
-      "name": "Tak to je.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b17": {
-      "name": "Tak to je.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b18": {
-      "name": "Je to tak.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b19": {
-      "name": "Je to tak.",
-      "desc": "Dr. Mustafa Mahmoud - Váš vlastní soubor na disku"
-    },
-    "b20": {
-      "name": "Je to tady.",
-      "desc": "Váš vlastní soubor na disku"
-    },
-    "b21": {
-      "name": "Je to tady.",
-      "desc": "Změnili průběh historie - váš vlastní soubor na disku"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Vypočítejte",
+      "continue": "Pokračovat",
+      "download": "Stáhnout",
+      "export": "Vývoz",
+      "import": "Importovat",
+      "open": "Otevřít",
+      "print": "Tisk",
+      "reset": "Obnovit",
+      "save": "Uložit",
+      "share": "Sdílet",
+      "start": "[cs] Start",
+      "use": "Použití"
+    },
+    "addNote": "Přidat poznámku",
+    "addToFavorites": "Přidat do oblíbených",
+    "adhkar": {
+      "desc": "12 sekcí: ráno, večer, spánek, po modlitbě, wudu, istighfar a více",
+      "name": "Komplexní adhkar"
+    },
+    "anbiya": {
+      "desc": "25 Proroků s jejich příběhy a lekce",
+      "name": "Příběhy proroků"
+    },
+    "arbaeen": {
+      "desc": "42 haditů shromážděných s krátkým vysvětlením",
+      "name": "Al- Arba 'in al- Nawawi"
+    },
+    "asma": {
+      "desc": "99 Jména s významy",
+      "name": "Jména Alláha"
+    },
+    "athan": {
+      "desc": "Pět modliteb ve vašem městě, poplach a Adhan zvuk v modlitbě čas",
+      "name": "[cs] Adhan Times"
+    },
+    "b0": {
+      "desc": "Audio recitace - Váš vlastní soubor na disku",
+      "name": "Tak to je."
+    },
+    "b1": {
+      "desc": "Ibn Kathir - váš vlastní soubor na Drive",
+      "name": "A teď..."
+    },
+    "b10": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Tak to je."
+    },
+    "b11": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "100"
+    },
+    "b12": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Tak to je."
+    },
+    "b13": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Je to tady."
+    },
+    "b14": {
+      "desc": "Abd al- Karim Zaydan - váš vlastní soubor na Drive",
+      "name": "A teď..."
+    },
+    "b15": {
+      "desc": "Průvodce pochopením a odrazem Koránu - váš vlastní soubor",
+      "name": "A teď..."
+    },
+    "b16": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Tak to je."
+    },
+    "b17": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Tak to je."
+    },
+    "b18": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Je to tak."
+    },
+    "b19": {
+      "desc": "Dr. Mustafa Mahmoud - Váš vlastní soubor na disku",
+      "name": "Je to tak."
+    },
+    "b2": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Je to tady."
+    },
+    "b20": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Je to tady."
+    },
+    "b21": {
+      "desc": "Změnili průběh historie - váš vlastní soubor na disku",
+      "name": "Je to tady."
+    },
+    "b3": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Tak to je."
+    },
+    "b4": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Je to tady."
+    },
+    "b5": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Tak to je."
+    },
+    "b6": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Je to tak."
+    },
+    "b7": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "Tak to je."
+    },
+    "b8": {
+      "desc": "Safi al- Rahman al- Mubarakpuri - váš vlastní soubor na Drive",
+      "name": "Tak to je."
+    },
+    "b9": {
+      "desc": "Váš vlastní soubor na disku",
+      "name": "- Co?"
+    },
+    "cardMaker": {
+      "desc": "Přeměnit jakýkoli verš, Hadith, nebo Dhikr na sdílenou kartu obrazu",
+      "name": "[cs] Dawah Card Maker"
+    },
+    "cardmaker": {
+      "desc": "Přeměnit jakýkoli verš, hadith nebo dhikr na stažitelnou, sdílenou obrázkovou kartu",
+      "name": "[cs] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "Kalkulačky",
+      "dhikr": "[cs] Dhikr",
+      "learn": "Učení",
+      "quran": "Korán",
+      "stories": "Příběhy",
+      "utils": "Nástroje"
+    },
+    "dailysystem": {
+      "desc": "Váš den vázaný k modlitbě - modlitba, dhikr a Korán při každé modlitbě",
+      "name": "Muslimský systém života"
+    },
+    "defaultSort": "Výchozí Třídit",
+    "dhikrkit": {
+      "desc": "Adhkar, du 'as a hadiths na jednom místě, s pultem tasbeeh a sdílení",
+      "name": "Číslo Dhikru"
+    },
+    "favorites": "Oblíbené",
+    "groupKhatma": {
+      "desc": "Rozdělení částí mezi účastníky a dokončení trati",
+      "name": "Skupina Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Rozdělit části mezi účastníky a sledovat pokrok a obětavost",
+      "name": "Skupina Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "Samostatný pult pro každou osobu na shromáždění",
+      "name": "Skupina Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Výběry ze šesti knih, zdokumentované s vypravěčem a známkou",
+      "name": "Vznešený Hadith"
+    },
+    "hajj": {
+      "desc": "Rituální kroky a praktické tipy",
+      "name": "Příručka Hajj & Umrah"
+    },
+    "hijri": {
+      "desc": "Hijri ↔ Gregorian Konverze, Události, a Doporučené půst",
+      "name": "Kalendář Hijri"
+    },
+    "ibadat": {
+      "desc": "Wudu, modlitba Povinnosti & Sunnahs, Stravování, a Zakat",
+      "name": "Návod k uctění"
+    },
+    "islamicVideos": {
+      "desc": "Ověřené YouTube kanály katalogizované podle věku, jazyka, pole",
+      "name": "Islámská videoknihovna"
+    },
+    "islamicvideos": {
+      "desc": "Učit se, sledovat a těžit - dokumentované YouTube kanály klasifikované podle věku, jazyka a pole",
+      "name": "Islámská videoknihovna"
+    },
+    "kidsAdab": {
+      "desc": "Sedm krátkých příběhů o krásné etiky",
+      "name": "Dětské manýry"
+    },
+    "kidsadab": {
+      "desc": "Sedm krátkých příběhů o dobré morálce",
+      "name": "Příběhy Adab pro děti"
+    },
+    "libfatwa": {
+      "desc": "Dokumentovaný fatwas klasifikován v uctívání, transakce, fiqh a etiketa",
+      "name": "Fatal"
+    },
+    "libhisn": {
+      "desc": "Ráno, večer, spánek a jídlo adhkar - 132 kapitol s audio",
+      "name": "Je al- muslim"
+    },
+    "libkhutbah": {
+      "desc": "Khutbahs a lekce v aqeadah, čištění a etika",
+      "name": "Khutbahsworld. kgm"
+    },
+    "libquiz": {
+      "desc": "5820 otázek v tafsir, fiqh, aqedah a hadith, s okamžitou korekcí",
+      "name": "Kvajávy"
+    },
+    "libsiraj": {
+      "desc": "Význam vzácných Quranic slov - 6111 pojmů ve 114 surahs s verš textu a hledání slov",
+      "name": "Al- Siraj fi Bayan Ghareeb al- Colon"
+    },
+    "libtafsir": {
+      "desc": "Tafr každého verše Koránu se svým významem - 114 surah",
+      "name": "Tafsir al- Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Události z Prorokovy Hijry do konce Osmanského státu",
+      "name": "Islámská historie"
+    },
+    "mawarith": {
+      "brothers": "Bratři.",
+      "calculate": "Vypočítejte",
+      "daughters": "Dcery",
+      "desc": "Dědictví ve společných případech",
+      "details": "Podrobnosti",
+      "estate": "Hodnota nemovitosti",
+      "father": "Otče.",
+      "grandfather": "Dědečku.",
+      "grandmother": "Babičko.",
+      "maternalUncles": "Mateřské strýce",
+      "mother": "Matko.",
+      "name": "Výpočet dědičnosti",
+      "paternalUncles": "Otcovské strýce",
+      "shares": "Akcie",
+      "sisters": "Sestry",
+      "sons": "Synové",
+      "wives": "Manželky"
+    },
+    "munasabat": {
+      "desc": "Cestování, Nemoc, Narušení, Domů, Jídlo",
+      "name": "Příležitost Dhikr"
+    },
+    "mushaf": {
+      "desc": "Sledovat vaše kompletní paměti Koránu",
+      "name": "Můj Mushafe."
+    },
+    "mustajab": {
+      "desc": "[cs] Times When Dua is Answered, and Khatm Dua",
+      "name": "Zodpovězené modlitební časy"
+    },
+    "noor": {
+      "desc": "18 Sekce: Kurzium & Salaf Figures, Lekce, Seerah, Proroci, Jména, Dhikr, Quizzes & Certifikáty, Dětský koutek",
+      "name": "Noor al- Huda - Vzdělávací program"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Modlitební časy, Rádio, Zakat, Cards - Works Offline",
+      "name": "Portál Noor - App"
+    },
+    "noorCompanion": {
+      "desc": "[cs] Gentle Faith Reminder You Configure",
+      "name": "[cs] Noor Companion"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, modlitební časy, rádio, zakat a karty - funguje offline",
+      "name": "Noor Gateway - App"
+    },
+    "noorcompanion": {
+      "desc": "Klidná připomínka víry, kterou nastavíte: interval, typ obsahu a klidný režim",
+      "name": "[cs] Noor Companion"
+    },
+    "notes": "Poznámky",
+    "prayerTimes": {
+      "desc": "Fajr to Isha, Countdown, Vícenásobné metody výpočtu a Madhabs",
+      "name": "Modlitební časy"
+    },
+    "prayertimes": {
+      "desc": "Fajr to Isha, odpočítávání, více metod výpočtu a školy",
+      "name": "Modlitební časy"
+    },
+    "qada": {
+      "desc": "Nahrávání zmeškaných dnů a skladby je tvoří",
+      "name": "Prošvihlý tracker"
+    },
+    "qibla": {
+      "accuracy": "Přesnost",
+      "angle": "Úhel",
+      "calibrate": "Kalibrat",
+      "compass": "Kompas",
+      "desc": "Qibla Úhel z vašeho umístění, Live Compass Oprava magnetické Severní Deviation",
+      "direction": "Směr",
+      "liveCompass": "Živý kompas",
+      "name": "[cs] Qibla Direction"
+    },
+    "quiz": {
+      "desc": "5820 Otázky v Tafsir, Fiqh, Aqidah, Hadith s okamžitou korekcí",
+      "name": "Kvajávy"
+    },
+    "quizBank": {
+      "desc": "Tři typy otázek, týdenní výzva, dokončení certifikátů",
+      "name": "Kvízy a certifikáty"
+    },
+    "quizbank": {
+      "desc": "Vyptávací banka ve třech typech, týdenní výzva a osvědčení o dokončení vydaná na plátně",
+      "name": "Kvízy a certifikáty"
+    },
+    "quranfull": {
+      "desc": "Kompletní Mushaf - surah, díly, hledání, recitace, překlad a tafsir",
+      "name": "Svatý Korán"
+    },
+    "ramadan": {
+      "desc": "Denní Dua a úkoly, posledních deset nocí a Eid",
+      "name": "Ramadan Kalendář"
+    },
+    "recentlyUsed": "Nedávno použité",
+    "reciters": {
+      "desc": "158 Recitéři s jejich Surah, Live Radio, Full Surah Soubory Offline",
+      "name": "Recitéři, recitace a rádio"
+    },
+    "removeFromFavorites": "Odstranit z oblíbených",
+    "salah": {
+      "desc": "Step-by-Step Guide pro děti a nové muslimy",
+      "name": "Naučte se modlitbu"
+    },
+    "seerah": {
+      "desc": "Časová osa Prorokova života",
+      "name": "Prorocká biografie"
+    },
+    "sitesDir": {
+      "desc": "18 Referenční stránky s vysvětlením sekce",
+      "name": "Adresář islámských stránek"
+    },
+    "sitesdir": {
+      "desc": "18 referenčních míst s vysvětlením jednotlivých sekcí stránek",
+      "name": "Adresář islámských stránek"
+    },
+    "subtitle": "Právní kalkulačky, denní nástroje a vzdělávací zdroje",
+    "tadabbur": {
+      "desc": "Napište své připomínky na Quranic verše",
+      "name": "[cs] Tadabbur Journal"
+    },
+    "tasbeeh": {
+      "desc": "Oddělený počítadlo pro každou osobu při shromažďování",
+      "name": "Skupina Tasbih"
+    },
+    "title": "Nástroje a kalkulačky",
+    "visiting": {
+      "desc": "Návštěva nemocných, soustrast a gratulace",
+      "name": "Návštěva & Condolence Etiquette"
+    },
+    "voiceAzkar": {
+      "desc": "Osobní záznamník pro váš hlas vzpomínající Alláha",
+      "name": "Nahrát svůj hlas s Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "Osobní hlasový záznamník, zatímco vy vzpomínáte na Alláha.",
+      "name": "Nahrávat svůj Adhkar"
+    },
+    "wird": {
+      "desc": "Sledovat vaše denní Koránové stránky",
+      "name": "Denní čtení Koránu Tracker"
+    },
+    "zakat": {
+      "amountPerPerson": "Částka na osobu",
+      "calculate": "Vypočítejte",
+      "cash": "Hotovost",
+      "debtsOwe": "Dluhy You Owe",
+      "debtsOwed": "Dluhy, které ti byly vyplaceny",
+      "desc": "Vypočítejte svůj Zakat a Nisab automaticky",
+      "fitr": "Zakat al- Fitr",
+      "gold": "Zlato a stříbro",
+      "goldPrice": "Zlatá cena za Gram (21K)",
+      "name": "Kalkulačka Zakat",
+      "nisab": "[cs] Nisab",
+      "persons": "Počet osob",
+      "result": "Výsledek",
+      "total": "Celkem",
+      "trade": "Obchodní zboží",
+      "zakatDue": "[cs] Zakat Due"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

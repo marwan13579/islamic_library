@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "fr",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Islamic Stories",
-    "subtitle": "Prophets' Stories, Prophetic Biography, and Children's Manners",
-    "categories": {
-      "anbiya": "Prophets' Stories",
-      "seerah": "Prophetic Biography",
-      "kids": "Children's Stories",
-      "sahaba": "Companions' Stories",
-      "tabiin": "Tabi'in Stories",
-      "scholars": "Scholars' Stories"
-    },
     "anbiya": {
-      "title": "Prophets' Stories",
-      "count": "25 Prophets",
+      "audio": "[fr] Listen",
+      "count": "[fr] 25 Prophets",
+      "hadithRef": "[fr] Hadith Reference",
+      "illustration": "[fr] Illustrations",
+      "lesson": "[fr] Lesson",
       "list": [
         "Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad ﷺ"
       ],
-      "story": "Story",
-      "lesson": "Lesson",
-      "references": "References",
-      "quranRef": "Quran Reference",
-      "hadithRef": "Hadith Reference",
-      "read": "Read Story",
-      "audio": "Listen",
-      "illustration": "Illustrations",
-      "noImages": "No Depictions of Prophets Out of Respect"
+      "noImages": "[fr] No Depictions of Prophets Out of Respect",
+      "quranRef": "[fr] Quran Reference",
+      "read": "[fr] Read Story",
+      "references": "[fr] References",
+      "story": "[fr] Story",
+      "title": "[fr] Prophets' Stories"
     },
-    "seerah": {
-      "title": "Prophetic Biography",
-      "timeline": "Timeline",
-      "periods": {
-        "beforeProphecy": "Before Prophecy",
-        "meccan": "Meccan",
-        "medinan": "Medinan",
-        "afterDeath": "After Death"
-      },
-      "events": "Events",
-      "year": "Year",
-      "age": "Age",
-      "location": "Location",
-      "significance": "Significance",
-      "relatedEvents": "Related Events",
-      "map": "Map",
-      "battles": "Battles",
-      "treaties": "Treaties",
-      "miracle": "Miracles",
-      "family": "Family",
-      "companions": "Companions"
+    "categories": {
+      "anbiya": "[fr] Prophets' Stories",
+      "kids": "[fr] Children's Stories",
+      "sahaba": "[fr] Companions' Stories",
+      "scholars": "[fr] Scholars' Stories",
+      "seerah": "[fr] Prophetic Biography",
+      "tabiin": "[fr] Tabi'in Stories"
     },
     "kids": {
-      "title": "Children's Manners Stories",
-      "age": "Appropriate Age",
-      "values": "Values Learned",
-      "questions": "Discussion Questions",
-      "activities": "Activities",
-      "moral": "Moral",
-      "readToChild": "Read to Your Child",
-      "audio": "Listen Together",
-      "print": "Print"
+      "activities": "[fr] Activities",
+      "age": "[fr] Appropriate Age",
+      "audio": "[fr] Listen Together",
+      "moral": "[fr] Moral",
+      "print": "[fr] Print",
+      "questions": "[fr] Discussion Questions",
+      "readToChild": "[fr] Read to Your Child",
+      "title": "[fr] Children's Manners Stories",
+      "values": "[fr] Values Learned"
     },
     "reading": {
-      "title": "Reading",
-      "progress": "Progress",
-      "chapter": "Chapter",
-      "timeLeft": "Time Left",
-      "bookmark": "Bookmark",
-      "continue": "Continue",
-      "finish": "Finish",
-      "rate": "Rate Story",
-      "share": "Share"
-    }
-  },
-  "_meta": {
-    "language": "fr",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "bookmark": "[fr] Bookmark",
+      "chapter": "[fr] Chapter",
+      "continue": "[fr] Continue",
+      "finish": "[fr] Finish",
+      "progress": "[fr] Progress",
+      "rate": "[fr] Rate Story",
+      "share": "[fr] Share",
+      "timeLeft": "[fr] Time Left",
+      "title": "[fr] Reading"
+    },
+    "seerah": {
+      "age": "[fr] Age",
+      "battles": "[fr] Battles",
+      "companions": "[fr] Companions",
+      "events": "[fr] Events",
+      "family": "[fr] Family",
+      "location": "[fr] Location",
+      "map": "[fr] Map",
+      "miracle": "[fr] Miracles",
+      "periods": {
+        "afterDeath": "[fr] After Death",
+        "beforeProphecy": "[fr] Before Prophecy",
+        "meccan": "[fr] Meccan",
+        "medinan": "[fr] Medinan"
+      },
+      "relatedEvents": "[fr] Related Events",
+      "significance": "[fr] Significance",
+      "timeline": "[fr] Timeline",
+      "title": "[fr] Prophetic Biography",
+      "treaties": "[fr] Treaties",
+      "year": "[fr] Year"
+    },
+    "subtitle": "[fr] Prophets' Stories, Prophetic Biography, and Children's Manners",
+    "title": "[fr] Islamic Stories"
   }
 }

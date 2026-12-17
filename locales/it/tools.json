@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Strumenti e Calcolatori",
-    "subtitle": "Calcolatori legali, strumenti quotidiani e risorse educative",
-    "categories": {
-      "calc": "Calcolatori",
-      "learn": "Apprendimento",
-      "dhikr": "Dhikr",
-      "quran": "Quran",
-      "stories": "Storie",
-      "utils": "Utilità"
-    },
-    "actions": {
-      "open": "Aperto",
-      "use": "Uso",
-      "calculate": "Calcola",
-      "start": "Inizio",
-      "continue": "Continua",
-      "reset": "Ripristino",
-      "save": "Salva",
-      "export": "Esportazione",
-      "import": "Importazioni",
-      "share": "Condividi",
-      "download": "Scarica",
-      "print": "Stampa"
-    },
-    "favorites": "Preferiti",
-    "addToFavorites": "Aggiungi ai preferiti",
-    "removeFromFavorites": "Rimuovi dai preferiti",
-    "notes": "Note",
-    "addNote": "Aggiungi nota",
-    "recentlyUsed": "Usato recentemente",
-    "defaultSort": "Ordine di default",
-    "zakat": {
-      "name": "Calcolatore di Zakat",
-      "desc": "Calcola il tuo Zakat e Nisab automaticamente",
-      "goldPrice": "Prezzo d'oro per grammo (21K)",
-      "cash": "Contanti",
-      "gold": "Oro e Argento",
-      "trade": "Merci commerciali",
-      "debtsOwed": "Debiti dovuti a te",
-      "debtsOwe": "Debiti che hai",
-      "nisab": "Nisab",
-      "zakatDue": "Zakat Due",
-      "calculate": "Calcola",
-      "result": "Risultato",
-      "fitr": "Zakat al-Fitr",
-      "persons": "Numero di persone",
-      "amountPerPerson": "Importo per persona",
-      "total": "Totale"
-    },
-    "mawarith": {
-      "name": "Calcolatore di eredizione",
-      "desc": "Condividi in casi comuni",
-      "estate": "Valore della proprietà",
-      "wives": "Mogli",
-      "sons": "Figli",
-      "daughters": "Figlie",
-      "father": "Padre",
-      "mother": "Madre",
-      "grandfather": "Nonno",
-      "grandmother": "Nonna",
-      "brothers": "Fratelli",
-      "sisters": "Sorelle",
-      "paternalUncles": "Zii Paternali",
-      "maternalUncles": "Zii materni",
-      "calculate": "Calcola",
-      "shares": "Azioni",
-      "details": "Dettagli"
-    },
-    "qibla": {
-      "name": "Direzione Qibla",
-      "desc": "Angolo Qibla dalla tua posizione, Live Compass Correcting Magnetic North Deviation",
-      "angle": "Angolo",
-      "direction": "Direzione",
-      "compass": "Compasso",
-      "liveCompass": "Bussola viva",
-      "calibrate": "Calibrazione",
-      "accuracy": "Accuratezza"
-    },
-    "prayerTimes": {
-      "name": "Tempi di preghiera",
-      "desc": "Fajr a Isha, Countdown, Metodi di calcolo multipli e Madhabs"
-    },
-    "hijri": {
-      "name": "Calendario degli eventi",
-      "desc": "Hijri ↔ conversione gregoriana, eventi e digiuno consigliato"
-    },
-    "qada": {
-      "name": "Tracciatore di veloci mancati",
-      "desc": "Registra i giorni mancati e traccia che li fanno su"
-    },
-    "hajj": {
-      "name": "Guida di Hajj & Umrah",
-      "desc": "Passi rituali e consigli pratici"
-    },
-    "mustajab": {
-      "name": "Tempi di preghiera",
-      "desc": "Times When Dua is Answered, and Khatm Dua"
-    },
-    "asma": {
-      "name": "I nomi di Allah",
-      "desc": "I 99 nomi con significati"
-    },
-    "munasabat": {
-      "name": "Occasioni Dhikr",
-      "desc": "Viaggi, Malattia, Distress, Casa, Cibo"
-    },
-    "ramadan": {
-      "name": "Calendario Ramadan",
-      "desc": "Quotidiano Dua e Compiti, Ultimi Dieci Notti ed Eid"
-    },
-    "anbiya": {
-      "name": "Storie dei Profeti",
-      "desc": "25 Profeti con le loro storie e lezioni"
-    },
-    "seerah": {
-      "name": "Biografia profetica",
-      "desc": "Timeline della vita del Profeta صلyu الله عليه وسلم"
-    },
-    "ibadat": {
-      "name": "Atti della guida all'adorazione",
-      "desc": "Wudu, Obblighi di preghiera & Sunnahs, digiuno, e Zakat"
-    },
-    "salah": {
-      "name": "Impara la preghiera",
-      "desc": "Guida passo per passo per bambini e nuovi musulmani"
-    },
-    "kidsAdab": {
-      "name": "Storie per bambini",
-      "desc": "Sette storie brevi su bella etica"
-    },
-    "voiceAzkar": {
-      "name": "Registra la tua voce con Dhikr",
-      "desc": "Registratore personale per la vostra voce Ricordando Allah"
-    },
-    "tadabbur": {
-      "name": "Tadabbur Journal",
-      "desc": "Scrivi le tue riflessioni su Versi Quranici"
-    },
-    "wird": {
-      "name": "Tracker di lettura Quran giornaliero",
-      "desc": "Traccia le tue pagine Quran quotidiane"
-    },
-    "tasbeeh": {
-      "name": "Gruppo Tasbih",
-      "desc": "Contatore separato per ogni persona in riunione"
-    },
-    "noorCompanion": {
-      "name": "Noor Companion",
-      "desc": "Rimettitore di fede gentile Configura"
-    },
-    "cardMaker": {
-      "name": "Dawah Card Maker",
-      "desc": "Trasformare qualsiasi Verse, Hadith o Dhikr in una scheda immagine condivisa"
-    },
-    "groupKhatma": {
-      "name": "Gruppo Khatma",
-      "desc": "Distribuire parti tra i partecipanti e Track Completion"
-    },
-    "sitesDir": {
-      "name": "Elenco dei Siti Islamici",
-      "desc": "18 Siti di riferimento con spiegazioni di sezione"
-    },
-    "reciters": {
-      "name": "Reciters, Recitation & Radio",
-      "desc": "158 Reiters con le loro Surah, Radio dal vivo, Surah completa Download Offline"
-    },
-    "islamicVideos": {
-      "name": "Libreria video islamica",
-      "desc": "Canali di YouTube verificati Categorized da età, lingua, campo"
-    },
-    "quiz": {
-      "name": "Quizzes",
-      "desc": "5820 Domande a Tafsir, Fiqh, Aqidah, Hadith con correzione istantanea"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "Cinque preghiere nella tua città, allerta e suono adhan al tempo di preghiera"
-    },
-    "noor": {
-      "name": "Noor al-Huda — Curriculum educativo",
-      "desc": "18 Sezioni: Curriculum & Salaf Figures, Lezioni, Seerah, Profeti, Nomi, Dhikr, Quizzes & Certificati, Kids Corner"
-    },
-    "noorApp": {
-      "name": "Noor Portal — App",
-      "desc": "Mushaf, Dhikr, Tempo di Preghiera, Radio, Zakat, Carte — Opere Offline"
-    },
-    "quizBank": {
-      "name": "Quizze e Certificati",
-      "desc": "Tre tipi di domande, sfida settimanale, certificati di completamento"
-    },
-    "noorapp": {
-      "name": "Noor Gateway — App",
-      "desc": "Mushaf, adhkar, tempi di preghiera, radio, zakat e carte — funziona offline"
-    },
-    "quizbank": {
-      "name": "Quizze e Certificati",
-      "desc": "Banca delle domande in tre tipi, una sfida settimanale e certificati di completamento disegnati su tela"
-    },
-    "groupkhatma": {
-      "name": "Gruppo Khatmah",
-      "desc": "Distribuire parti tra i partecipanti e seguire i progressi e la dedizione"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "Trasforma qualsiasi versetto, hadith o dhikr in una scheda di immagine scaricabile e condivisibile"
-    },
-    "quranfull": {
-      "name": "Il Santo Corano",
-      "desc": "Mushaf completo — surah, parti, ricerca, recitazione, traduzione e tafsir"
-    },
-    "dailysystem": {
-      "name": "Sistema di vita musulmano",
-      "desc": "La vostra giornata legata alla preghiera — preghiera, dhikr e Corano in ogni tempo di preghiera"
-    },
-    "adhkar": {
-      "name": "Adhkar completa",
-      "desc": "12 sezioni: mattina, sera, sonno, dopo la preghiera, wudu, istighfar e altro ancora"
-    },
-    "dhikrkit": {
-      "name": "Noor di Dhikr",
-      "desc": "Adhkar, du'as e hadiths in un posto, con un contatore tasbeeh e un link condivisibile"
-    },
-    "mushaf": {
-      "name": "Il mio Mushaf",
-      "desc": "Traccia la tua completa memorizzazione Quran"
-    },
-    "hadithcol": {
-      "name": "Il Nobile Hadith",
-      "desc": "Selezioni dei Sei Libri, documentate con narratore e grado"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'in al-Nawawi",
-      "desc": "42 hadith raccolti con una breve spiegazione"
-    },
-    "kidsadab": {
-      "name": "Storie di Adab per bambini",
-      "desc": "Sette racconti sulla buona morale"
-    },
-    "gtasbeeh": {
-      "name": "Gruppo Tasbeeh",
-      "desc": "Un contatore separato per ogni persona nella riunione"
-    },
-    "noorcompanion": {
-      "name": "Noor Companion",
-      "desc": "Un tranquillo promemoria di fede si configura: intervallo, tipo di contenuto e modalità calma"
-    },
-    "visiting": {
-      "name": "Visitare & Condolence Etiquette",
-      "desc": "Visitare i malati, le condoglianze e le congratulazioni"
-    },
-    "voiceazkar": {
-      "name": "Registra il tuo Adhkar",
-      "desc": "Un registratore vocale personale mentre si ricorda Allah"
-    },
-    "prayertimes": {
-      "name": "Tempi di preghiera",
-      "desc": "Fajr a Isha, conto alla rovescia, metodi di calcolo multipli e scuole"
-    },
-    "sitesdir": {
-      "name": "Elenco dei Siti Islamici",
-      "desc": "18 siti di riferimento con una spiegazione delle sezioni di ciascun sito"
-    },
-    "libfatwa": {
-      "name": "Fatwas",
-      "desc": "Fatwa documentata classificata in adorazione, transazioni, fiqh ed etiquette"
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyassar",
-      "desc": "Tafsir di ogni versetto del Corano con il suo significato — 114 surahs"
-    },
-    "libsiraj": {
-      "name": "Al-Siraj fi Bayan Ghareeb al-Quran",
-      "desc": "Significati di rare parole Quraniche — 6111 termini in 114 surahs con testo in versi e ricerca di parole"
-    },
-    "libhisn": {
-      "name": "Hisn al-Muslim",
-      "desc": "Mattina, sera, sonno e cibo adhkar — 132 capitoli con audio"
-    },
-    "libkhutbah": {
-      "name": "Khutbahs",
-      "desc": "Khutbahs e lezioni in aqeedah, purificazione ed etica"
-    },
-    "libtarikh": {
-      "name": "Storia islamica",
-      "desc": "Eventi dal Profeta Hijrah alla fine dello stato ottomano"
-    },
-    "islamicvideos": {
-      "name": "Libreria video islamica",
-      "desc": "Imparare, guardare e beneficiare — i canali di YouTube documentati classificati per età, lingua e campo"
-    },
-    "libquiz": {
-      "name": "Quizzes",
-      "desc": "5820 domande in tafsir, fiqh, aqeedah e hadith, con correzione istantanea"
-    },
-    "b0": {
-      "name": "القحطاني بووت فارس عباد",
-      "desc": "Recitazione audio — il proprio file su Drive"
-    },
-    "b1": {
-      "name": "البداية",
-      "desc": "Ibn Kathir — il tuo file su Drive"
-    },
-    "b2": {
-      "name": "القرن الكريم كلمة في صورة",
-      "desc": "Il tuo file su Drive"
-    },
-    "b3": {
-      "name": "رسائل من",
-      "desc": "Il tuo file su Drive"
-    },
-    "b4": {
-      "name": "رسائل منبي",
-      "desc": "Il tuo file su Drive"
-    },
-    "b5": {
-      "name": "FORMAZIONE E FORMAZIONE",
-      "desc": "Il tuo file su Drive"
-    },
-    "b6": {
-      "name": "رسائل من الصحابة",
-      "desc": "Il tuo file su Drive"
-    },
-    "b7": {
-      "name": "رسائل من التابين",
-      "desc": "Il tuo file su Drive"
-    },
-    "b8": {
-      "name": "الرحيق المختوم",
-      "desc": "Safi al-Rahman al-Mubarakpuri — il tuo file su Drive"
-    },
-    "b9": {
-      "name": "كلمة",
-      "desc": "Il tuo file su Drive"
-    },
-    "b10": {
-      "name": "ما لا يسع المسلمسلم جهله",
-      "desc": "Il tuo file su Drive"
-    },
-    "b11": {
-      "name": "100 سسال وجواب في عقيدة التوحيد",
-      "desc": "Il tuo file su Drive"
-    },
-    "b12": {
-      "name": "التفسير الميسر",
-      "desc": "Il tuo file su Drive"
-    },
-    "b13": {
-      "name": "اليوم الفآر 2 — القيامة الكبر",
-      "desc": "Il tuo file su Drive"
-    },
-    "b14": {
-      "name": "Traduzione:",
-      "desc": "Abd al-Karim Zaydan — il tuo file su Drive"
-    },
-    "b15": {
-      "name": "القرة أتدبر القر",
-      "desc": "La vostra guida per comprendere e riflettere sul Corano — il vostro file"
-    },
-    "b16": {
-      "name": "فقه الدعوة",
-      "desc": "Il tuo file su Drive"
-    },
-    "b17": {
-      "name": "مدينة",
-      "desc": "Il tuo file su Drive"
-    },
-    "b18": {
-      "name": "سيف الله خالد بن الوليد",
-      "desc": "Il tuo file su Drive"
-    },
-    "b19": {
-      "name": "في الحب والحياة",
-      "desc": "Dr. Mustafa Mahmoud — il tuo file su Drive"
-    },
-    "b20": {
-      "name": "الجامع الصحيح لبخاري كاملًا",
-      "desc": "Il tuo file su Drive"
-    },
-    "b21": {
-      "name": "مائة من عظماء امة القسلام",
-      "desc": "Hanno cambiato il corso della storia — il tuo file su Drive"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Calcola",
+      "continue": "Continua",
+      "download": "Scarica",
+      "export": "Esportazione",
+      "import": "Importazioni",
+      "open": "Aperto",
+      "print": "Stampa",
+      "reset": "Ripristino",
+      "save": "Salva",
+      "share": "Condividi",
+      "start": "Inizio",
+      "use": "Uso"
+    },
+    "addNote": "Aggiungi nota",
+    "addToFavorites": "Aggiungi ai preferiti",
+    "adhkar": {
+      "desc": "12 sezioni: mattina, sera, sonno, dopo la preghiera, wudu, istighfar e altro ancora",
+      "name": "Adhkar completa"
+    },
+    "anbiya": {
+      "desc": "25 Profeti con le loro storie e lezioni",
+      "name": "Storie dei Profeti"
+    },
+    "arbaeen": {
+      "desc": "42 hadith raccolti con una breve spiegazione",
+      "name": "[it] Al-Arba'in al-Nawawi"
+    },
+    "asma": {
+      "desc": "I 99 nomi con significati",
+      "name": "I nomi di Allah"
+    },
+    "athan": {
+      "desc": "Cinque preghiere nella tua città, allerta e suono adhan al tempo di preghiera",
+      "name": "[it] Adhan Times"
+    },
+    "b0": {
+      "desc": "Recitazione audio — il proprio file su Drive",
+      "name": "القحطاني بووت فارس عباد"
+    },
+    "b1": {
+      "desc": "Ibn Kathir — il tuo file su Drive",
+      "name": "البداية"
+    },
+    "b10": {
+      "desc": "Il tuo file su Drive",
+      "name": "ما لا يسع المسلمسلم جهله"
+    },
+    "b11": {
+      "desc": "Il tuo file su Drive",
+      "name": "100 سسال وجواب في عقيدة التوحيد"
+    },
+    "b12": {
+      "desc": "Il tuo file su Drive",
+      "name": "[it] التفسير الميسر"
+    },
+    "b13": {
+      "desc": "Il tuo file su Drive",
+      "name": "اليوم الفآر 2 — القيامة الكبر"
+    },
+    "b14": {
+      "desc": "Abd al-Karim Zaydan — il tuo file su Drive",
+      "name": "Traduzione:"
+    },
+    "b15": {
+      "desc": "La vostra guida per comprendere e riflettere sul Corano — il vostro file",
+      "name": "القرة أتدبر القر"
+    },
+    "b16": {
+      "desc": "Il tuo file su Drive",
+      "name": "فقه الدعوة"
+    },
+    "b17": {
+      "desc": "Il tuo file su Drive",
+      "name": "مدينة"
+    },
+    "b18": {
+      "desc": "Il tuo file su Drive",
+      "name": "[it] سيف الله خالد بن الوليد"
+    },
+    "b19": {
+      "desc": "Dr. Mustafa Mahmoud — il tuo file su Drive",
+      "name": "[it] في الحب والحياة"
+    },
+    "b2": {
+      "desc": "Il tuo file su Drive",
+      "name": "القرن الكريم كلمة في صورة"
+    },
+    "b20": {
+      "desc": "Il tuo file su Drive",
+      "name": "الجامع الصحيح لبخاري كاملًا"
+    },
+    "b21": {
+      "desc": "Hanno cambiato il corso della storia — il tuo file su Drive",
+      "name": "مائة من عظماء امة القسلام"
+    },
+    "b3": {
+      "desc": "Il tuo file su Drive",
+      "name": "رسائل من"
+    },
+    "b4": {
+      "desc": "Il tuo file su Drive",
+      "name": "رسائل منبي"
+    },
+    "b5": {
+      "desc": "Il tuo file su Drive",
+      "name": "FORMAZIONE E FORMAZIONE"
+    },
+    "b6": {
+      "desc": "Il tuo file su Drive",
+      "name": "[it] رسائل من الصحابة"
+    },
+    "b7": {
+      "desc": "Il tuo file su Drive",
+      "name": "رسائل من التابين"
+    },
+    "b8": {
+      "desc": "Safi al-Rahman al-Mubarakpuri — il tuo file su Drive",
+      "name": "[it] الرحيق المختوم"
+    },
+    "b9": {
+      "desc": "Il tuo file su Drive",
+      "name": "[it] كلمة"
+    },
+    "cardMaker": {
+      "desc": "Trasformare qualsiasi Verse, Hadith o Dhikr in una scheda immagine condivisa",
+      "name": "[it] Dawah Card Maker"
+    },
+    "cardmaker": {
+      "desc": "Trasforma qualsiasi versetto, hadith o dhikr in una scheda di immagine scaricabile e condivisibile",
+      "name": "[it] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "Calcolatori",
+      "dhikr": "[it] Dhikr",
+      "learn": "Apprendimento",
+      "quran": "[it] Quran",
+      "stories": "Storie",
+      "utils": "Utilità"
+    },
+    "dailysystem": {
+      "desc": "La vostra giornata legata alla preghiera — preghiera, dhikr e Corano in ogni tempo di preghiera",
+      "name": "Sistema di vita musulmano"
+    },
+    "defaultSort": "Ordine di default",
+    "dhikrkit": {
+      "desc": "Adhkar, du'as e hadiths in un posto, con un contatore tasbeeh e un link condivisibile",
+      "name": "Noor di Dhikr"
+    },
+    "favorites": "Preferiti",
+    "groupKhatma": {
+      "desc": "Distribuire parti tra i partecipanti e Track Completion",
+      "name": "Gruppo Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Distribuire parti tra i partecipanti e seguire i progressi e la dedizione",
+      "name": "Gruppo Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "Un contatore separato per ogni persona nella riunione",
+      "name": "Gruppo Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Selezioni dei Sei Libri, documentate con narratore e grado",
+      "name": "Il Nobile Hadith"
+    },
+    "hajj": {
+      "desc": "Passi rituali e consigli pratici",
+      "name": "Guida di Hajj & Umrah"
+    },
+    "hijri": {
+      "desc": "Hijri ↔ conversione gregoriana, eventi e digiuno consigliato",
+      "name": "Calendario degli eventi"
+    },
+    "ibadat": {
+      "desc": "Wudu, Obblighi di preghiera & Sunnahs, digiuno, e Zakat",
+      "name": "Atti della guida all'adorazione"
+    },
+    "islamicVideos": {
+      "desc": "Canali di YouTube verificati Categorized da età, lingua, campo",
+      "name": "Libreria video islamica"
+    },
+    "islamicvideos": {
+      "desc": "Imparare, guardare e beneficiare — i canali di YouTube documentati classificati per età, lingua e campo",
+      "name": "Libreria video islamica"
+    },
+    "kidsAdab": {
+      "desc": "Sette storie brevi su bella etica",
+      "name": "Storie per bambini"
+    },
+    "kidsadab": {
+      "desc": "Sette racconti sulla buona morale",
+      "name": "Storie di Adab per bambini"
+    },
+    "libfatwa": {
+      "desc": "Fatwa documentata classificata in adorazione, transazioni, fiqh ed etiquette",
+      "name": "[it] Fatwas"
+    },
+    "libhisn": {
+      "desc": "Mattina, sera, sonno e cibo adhkar — 132 capitoli con audio",
+      "name": "[it] Hisn al-Muslim"
+    },
+    "libkhutbah": {
+      "desc": "Khutbahs e lezioni in aqeedah, purificazione ed etica",
+      "name": "[it] Khutbahs"
+    },
+    "libquiz": {
+      "desc": "5820 domande in tafsir, fiqh, aqeedah e hadith, con correzione istantanea",
+      "name": "[it] Quizzes"
+    },
+    "libsiraj": {
+      "desc": "Significati di rare parole Quraniche — 6111 termini in 114 surahs con testo in versi e ricerca di parole",
+      "name": "[it] Al-Siraj fi Bayan Ghareeb al-Quran"
+    },
+    "libtafsir": {
+      "desc": "Tafsir di ogni versetto del Corano con il suo significato — 114 surahs",
+      "name": "[it] Tafsir al-Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Eventi dal Profeta Hijrah alla fine dello stato ottomano",
+      "name": "Storia islamica"
+    },
+    "mawarith": {
+      "brothers": "Fratelli",
+      "calculate": "Calcola",
+      "daughters": "Figlie",
+      "desc": "Condividi in casi comuni",
+      "details": "Dettagli",
+      "estate": "Valore della proprietà",
+      "father": "Padre",
+      "grandfather": "Nonno",
+      "grandmother": "Nonna",
+      "maternalUncles": "Zii materni",
+      "mother": "Madre",
+      "name": "Calcolatore di eredizione",
+      "paternalUncles": "Zii Paternali",
+      "shares": "Azioni",
+      "sisters": "Sorelle",
+      "sons": "Figli",
+      "wives": "Mogli"
+    },
+    "munasabat": {
+      "desc": "Viaggi, Malattia, Distress, Casa, Cibo",
+      "name": "Occasioni Dhikr"
+    },
+    "mushaf": {
+      "desc": "Traccia la tua completa memorizzazione Quran",
+      "name": "Il mio Mushaf"
+    },
+    "mustajab": {
+      "desc": "[it] Times When Dua is Answered, and Khatm Dua",
+      "name": "Tempi di preghiera"
+    },
+    "noor": {
+      "desc": "18 Sezioni: Curriculum & Salaf Figures, Lezioni, Seerah, Profeti, Nomi, Dhikr, Quizzes & Certificati, Kids Corner",
+      "name": "Noor al-Huda — Curriculum educativo"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Tempo di Preghiera, Radio, Zakat, Carte — Opere Offline",
+      "name": "[it] Noor Portal — App"
+    },
+    "noorCompanion": {
+      "desc": "Rimettitore di fede gentile Configura",
+      "name": "[it] Noor Companion"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, tempi di preghiera, radio, zakat e carte — funziona offline",
+      "name": "[it] Noor Gateway — App"
+    },
+    "noorcompanion": {
+      "desc": "Un tranquillo promemoria di fede si configura: intervallo, tipo di contenuto e modalità calma",
+      "name": "[it] Noor Companion"
+    },
+    "notes": "Note",
+    "prayerTimes": {
+      "desc": "Fajr a Isha, Countdown, Metodi di calcolo multipli e Madhabs",
+      "name": "Tempi di preghiera"
+    },
+    "prayertimes": {
+      "desc": "Fajr a Isha, conto alla rovescia, metodi di calcolo multipli e scuole",
+      "name": "Tempi di preghiera"
+    },
+    "qada": {
+      "desc": "Registra i giorni mancati e traccia che li fanno su",
+      "name": "Tracciatore di veloci mancati"
+    },
+    "qibla": {
+      "accuracy": "Accuratezza",
+      "angle": "Angolo",
+      "calibrate": "Calibrazione",
+      "compass": "Compasso",
+      "desc": "Angolo Qibla dalla tua posizione, Live Compass Correcting Magnetic North Deviation",
+      "direction": "Direzione",
+      "liveCompass": "Bussola viva",
+      "name": "Direzione Qibla"
+    },
+    "quiz": {
+      "desc": "5820 Domande a Tafsir, Fiqh, Aqidah, Hadith con correzione istantanea",
+      "name": "[it] Quizzes"
+    },
+    "quizBank": {
+      "desc": "Tre tipi di domande, sfida settimanale, certificati di completamento",
+      "name": "Quizze e Certificati"
+    },
+    "quizbank": {
+      "desc": "Banca delle domande in tre tipi, una sfida settimanale e certificati di completamento disegnati su tela",
+      "name": "Quizze e Certificati"
+    },
+    "quranfull": {
+      "desc": "Mushaf completo — surah, parti, ricerca, recitazione, traduzione e tafsir",
+      "name": "Il Santo Corano"
+    },
+    "ramadan": {
+      "desc": "Quotidiano Dua e Compiti, Ultimi Dieci Notti ed Eid",
+      "name": "Calendario Ramadan"
+    },
+    "recentlyUsed": "Usato recentemente",
+    "reciters": {
+      "desc": "158 Reiters con le loro Surah, Radio dal vivo, Surah completa Download Offline",
+      "name": "[it] Reciters, Recitation & Radio"
+    },
+    "removeFromFavorites": "Rimuovi dai preferiti",
+    "salah": {
+      "desc": "Guida passo per passo per bambini e nuovi musulmani",
+      "name": "Impara la preghiera"
+    },
+    "seerah": {
+      "desc": "Timeline della vita del Profeta صلyu الله عليه وسلم",
+      "name": "Biografia profetica"
+    },
+    "sitesDir": {
+      "desc": "18 Siti di riferimento con spiegazioni di sezione",
+      "name": "Elenco dei Siti Islamici"
+    },
+    "sitesdir": {
+      "desc": "18 siti di riferimento con una spiegazione delle sezioni di ciascun sito",
+      "name": "Elenco dei Siti Islamici"
+    },
+    "subtitle": "Calcolatori legali, strumenti quotidiani e risorse educative",
+    "tadabbur": {
+      "desc": "Scrivi le tue riflessioni su Versi Quranici",
+      "name": "[it] Tadabbur Journal"
+    },
+    "tasbeeh": {
+      "desc": "Contatore separato per ogni persona in riunione",
+      "name": "Gruppo Tasbih"
+    },
+    "title": "Strumenti e Calcolatori",
+    "visiting": {
+      "desc": "Visitare i malati, le condoglianze e le congratulazioni",
+      "name": "Visitare & Condolence Etiquette"
+    },
+    "voiceAzkar": {
+      "desc": "Registratore personale per la vostra voce Ricordando Allah",
+      "name": "Registra la tua voce con Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "Un registratore vocale personale mentre si ricorda Allah",
+      "name": "Registra il tuo Adhkar"
+    },
+    "wird": {
+      "desc": "Traccia le tue pagine Quran quotidiane",
+      "name": "Tracker di lettura Quran giornaliero"
+    },
+    "zakat": {
+      "amountPerPerson": "Importo per persona",
+      "calculate": "Calcola",
+      "cash": "Contanti",
+      "debtsOwe": "Debiti che hai",
+      "debtsOwed": "Debiti dovuti a te",
+      "desc": "Calcola il tuo Zakat e Nisab automaticamente",
+      "fitr": "[it] Zakat al-Fitr",
+      "gold": "Oro e Argento",
+      "goldPrice": "Prezzo d'oro per grammo (21K)",
+      "name": "Calcolatore di Zakat",
+      "nisab": "[it] Nisab",
+      "persons": "Numero di persone",
+      "result": "Risultato",
+      "total": "Totale",
+      "trade": "Merci commerciali",
+      "zakatDue": "[it] Zakat Due"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

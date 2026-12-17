@@ -857,7 +857,7 @@ function warmQuranCorpus() {
 /**
  * Open the search modal.
  */
-export async function openSearchModal() {
+export async function openSearchModal(initialQuery = "") {
   if (!document.getElementById("searchModal")) {
     createSearchModal();
   }
@@ -892,6 +892,15 @@ export async function openSearchModal() {
   // Load smart suggestions
   const suggestions = await getSmartSuggestions();
   renderSuggestions(suggestions);
+
+  // تمرير الاستعلام إلى المدخل بعد اكتمال فتح النافذة يمنع تعارض مهلة
+  // تحميل الاقتراحات مع كتابة المستخدم ويحافظ على البحث الفوري.
+  const query = String(initialQuery || "").trim();
+  if (query) {
+    input.value = query;
+    document.getElementById("searchModalClear").hidden = false;
+    input.dispatchEvent(new Event("input"));
+  }
 }
 
 /**
@@ -924,27 +933,22 @@ async function performSearch() {
 
   const category = activeFilter === "all" ? null : activeFilter;
   // مصدرٌ واحد يفشل تحميله لا يُسقط البحث: ما سُجّل يُبحث فيه، وما لم يُسجَّل
-  // يُبحث عنه في المحاولة التالية.
+  // يُبحث عنه في المحاولة التالية. الانتظار هنا يضمن اكتمال مصادر الصفحة قبل
+  // الجمع، خصوصًا عندما تُفتح النافذة في صفحة ليست الفهرس لأول مرة.
   await registerDataSources().catch(() => {});
   // الشريطُ يُبنى من فئات المصادر، فبعد أوّل تسجيلٍ يصير ما لم يعد له مصدرٌ
   // خارجَ الشريط بدل أن يُظهر «لا نتائج» دائمًا.
   renderFilters();
   try {
-    // النصّ العميق (آيات، تفسير، غريب) يحتاج أوّلَ تحميلٍ للمدوّدة، والسقفُ
-    // هنا أوسعُ من سَقف المصادر الصغيرة، وإلّا أنهى البحثُ قرب اكتماله.
-    const timeoutPromise = new Promise((_, reject) =>
-      setTimeout(() => reject(new Error("timeout")), 9000)
-    );
-    const { results, categories, intent } = await Promise.race([
-      searchAll(query, {
-        limit: 50,
-        category,
-        onPhase: (phase) => setLoadingText(phase === "relaxed"
-          ? st("relaxedSearch")
-          : st("searchingCorpus")),
-      }),
-      timeoutPromise
-    ]);
+    // يعمل البحث بلا سقف زمني داخل الخادم: المدوّدة المحلية قد تُحمّل أول مرة
+    // ببطء في شبكة ضعيفة، وإلغاء الطلب قبل اكتماله أسوأ من انتظارٍ قصير.
+    const { results, categories, intent } = await searchAll(query, {
+      limit: 50,
+      category,
+      onPhase: (phase) => setLoadingText(phase === "relaxed"
+        ? st("relaxedSearch")
+        : st("searchingCorpus")),
+    });
     
     currentResults = results;
     selectedIndex = -1;

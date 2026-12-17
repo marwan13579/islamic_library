@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "ms",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Cerita Islam",
-    "subtitle": "Cerita Nabi-nabi, Biografi Nabi, dan Tokoh Anak-Anak",
-    "categories": {
-      "anbiya": "Cerita Nabi-nabi",
-      "seerah": "Biografi Nabi Muhammad",
-      "kids": "Cerita Anak-Anak Keanakan",
-      "sahaba": "Kisah Para Sahabat",
-      "tabiin": "Cerita Tabi'in",
-      "scholars": "Cerita Para Sarjana"
-    },
     "anbiya": {
-      "title": "Cerita Nabi-nabi",
+      "audio": "Dengar",
       "count": "Nabi 25",
+      "hadithRef": "Rujukan Khadikan",
+      "illustration": "Perumpamaan",
+      "lesson": "Pelajaran",
       "list": [
         "Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad"
       ],
-      "story": "Kisah",
-      "lesson": "Pelajaran",
-      "references": "Rujukan",
+      "noImages": "Tak Ada Penghancuran Nabi - Nabi karena Respek",
       "quranRef": "Rujukan Alquran",
-      "hadithRef": "Rujukan Khadikan",
       "read": "Kisah Baca",
-      "audio": "Dengar",
-      "illustration": "Perumpamaan",
-      "noImages": "Tak Ada Penghancuran Nabi - Nabi karena Respek"
+      "references": "Rujukan",
+      "story": "Kisah",
+      "title": "Cerita Nabi-nabi"
     },
-    "seerah": {
-      "title": "Biografi Nabi Muhammad",
-      "timeline": "Garis waktu",
-      "periods": {
-        "beforeProphecy": "Nubuat Sebelum Nubuat",
-        "meccan": "Mekkah",
-        "medinan": "Macedonia",
-        "afterDeath": "Kematian"
-      },
-      "events": "Peristiwa",
-      "year": "Tahun",
-      "age": "Usia",
-      "location": "Lokasi",
-      "significance": "Kecantikan",
-      "relatedEvents": "Peristiwa - Peristiwa Berkaitan",
-      "map": "map",
-      "battles": "Pertempuran",
-      "treaties": "Perlakuan",
-      "miracle": "Mukjizat",
-      "family": "Keluarga",
-      "companions": "Pasangan"
+    "categories": {
+      "anbiya": "Cerita Nabi-nabi",
+      "kids": "Cerita Anak-Anak Keanakan",
+      "sahaba": "Kisah Para Sahabat",
+      "scholars": "Cerita Para Sarjana",
+      "seerah": "Biografi Nabi Muhammad",
+      "tabiin": "Cerita Tabi'in"
     },
     "kids": {
-      "title": "Kisah - Kisah Anak - Anak Priangan",
-      "age": "Usia yang Dipamerkan",
-      "values": "Nilai - Nilai Belajar",
-      "questions": "Pertanyaan Diskusi Beskusi",
       "activities": "Kegiatan",
-      "moral": "♪ Moral ♪",
-      "readToChild": "Bacalah untuk Anak Anda",
+      "age": "Usia yang Dipamerkan",
       "audio": "Dengarkan Bersama-sama",
-      "print": "Cetakan"
+      "moral": "♪ Moral ♪",
+      "print": "Cetakan",
+      "questions": "Pertanyaan Diskusi Beskusi",
+      "readToChild": "Bacalah untuk Anak Anda",
+      "title": "Kisah - Kisah Anak - Anak Priangan",
+      "values": "Nilai - Nilai Belajar"
     },
     "reading": {
-      "title": "Pembacaan",
-      "progress": "Ada kemajuan",
-      "chapter": "Chapter",
-      "timeLeft": "Waktu Kiri",
       "bookmark": "Buku",
+      "chapter": "[ms] Chapter",
       "continue": "Teruskan",
       "finish": "Selesai",
+      "progress": "Ada kemajuan",
       "rate": "Kisah Bertatah di Ikh",
-      "share": "Kongsi"
-    }
-  },
-  "_meta": {
-    "language": "ms",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "share": "Kongsi",
+      "timeLeft": "Waktu Kiri",
+      "title": "Pembacaan"
+    },
+    "seerah": {
+      "age": "Usia",
+      "battles": "Pertempuran",
+      "companions": "Pasangan",
+      "events": "Peristiwa",
+      "family": "Keluarga",
+      "location": "Lokasi",
+      "map": "map",
+      "miracle": "Mukjizat",
+      "periods": {
+        "afterDeath": "Kematian",
+        "beforeProphecy": "Nubuat Sebelum Nubuat",
+        "meccan": "Mekkah",
+        "medinan": "Macedonia"
+      },
+      "relatedEvents": "Peristiwa - Peristiwa Berkaitan",
+      "significance": "Kecantikan",
+      "timeline": "Garis waktu",
+      "title": "Biografi Nabi Muhammad",
+      "treaties": "Perlakuan",
+      "year": "Tahun"
+    },
+    "subtitle": "Cerita Nabi-nabi, Biografi Nabi, dan Tokoh Anak-Anak",
+    "title": "Cerita Islam"
   }
 }

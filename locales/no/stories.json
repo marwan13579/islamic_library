@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "no",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Islamiske historier",
-    "subtitle": "Profeters historier, Profetisk Biografi og Barnemann",
-    "categories": {
-      "anbiya": "Profetens historier",
-      "seerah": "Profetisk biografi",
-      "kids": "Barnehistorier",
-      "sahaba": "Companions historier",
-      "tabiin": "Tabi'in historier",
-      "scholars": "Forskerhistorier"
-    },
     "anbiya": {
-      "title": "Profetens historier",
+      "audio": "Lytt",
       "count": "25 Profeter",
+      "hadithRef": "Hadith referanse",
+      "illustration": "Illustrasjoner",
+      "lesson": "Leksjon",
       "list": [
         "Adams",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad"
       ],
-      "story": "Story",
-      "lesson": "Leksjon",
-      "references": "Referanser",
+      "noImages": "Ingen avsky fra profetene av respekt",
       "quranRef": "Koranens referanse",
-      "hadithRef": "Hadith referanse",
       "read": "Les historie",
-      "audio": "Lytt",
-      "illustration": "Illustrasjoner",
-      "noImages": "Ingen avsky fra profetene av respekt"
+      "references": "Referanser",
+      "story": "[no] Story",
+      "title": "Profetens historier"
     },
-    "seerah": {
-      "title": "Profetisk biografi",
-      "timeline": "Tidslinje",
-      "periods": {
-        "beforeProphecy": "Før profeti",
-        "meccan": "Mekkan",
-        "medinan": "Medinan",
-        "afterDeath": "Etter døden"
-      },
-      "events": "Events",
-      "year": "År",
-      "age": "Alder",
-      "location": "Beliggenhet",
-      "significance": "Significance",
-      "relatedEvents": "Relaterte hendelser",
-      "map": "Kart",
-      "battles": "slag",
-      "treaties": "traktater",
-      "miracle": "Mirakler",
-      "family": "Familie",
-      "companions": "Companions"
+    "categories": {
+      "anbiya": "Profetens historier",
+      "kids": "Barnehistorier",
+      "sahaba": "Companions historier",
+      "scholars": "Forskerhistorier",
+      "seerah": "Profetisk biografi",
+      "tabiin": "Tabi'in historier"
     },
     "kids": {
-      "title": "Barnemannshistorier",
-      "age": "Passende alder",
-      "values": "Verdier Lært",
-      "questions": "Diskusjonsspørsmål",
       "activities": "Aktiviteter",
-      "moral": "Moral",
-      "readToChild": "Les for barnet ditt",
+      "age": "Passende alder",
       "audio": "Lyt sammen",
-      "print": "Skriv ut"
+      "moral": "[no] Moral",
+      "print": "Skriv ut",
+      "questions": "Diskusjonsspørsmål",
+      "readToChild": "Les for barnet ditt",
+      "title": "Barnemannshistorier",
+      "values": "Verdier Lært"
     },
     "reading": {
-      "title": "Lese",
-      "progress": "Progresjon",
-      "chapter": "Kapittel",
-      "timeLeft": "Tid venstre",
       "bookmark": "Bokmerke",
+      "chapter": "Kapittel",
       "continue": "Fortsett",
       "finish": "Avslutt",
-      "rate": "Rate Story",
-      "share": "Dele"
-    }
-  },
-  "_meta": {
-    "language": "no",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "progress": "Progresjon",
+      "rate": "[no] Rate Story",
+      "share": "Dele",
+      "timeLeft": "Tid venstre",
+      "title": "Lese"
+    },
+    "seerah": {
+      "age": "Alder",
+      "battles": "slag",
+      "companions": "[no] Companions",
+      "events": "[no] Events",
+      "family": "Familie",
+      "location": "Beliggenhet",
+      "map": "Kart",
+      "miracle": "Mirakler",
+      "periods": {
+        "afterDeath": "Etter døden",
+        "beforeProphecy": "Før profeti",
+        "meccan": "Mekkan",
+        "medinan": "[no] Medinan"
+      },
+      "relatedEvents": "Relaterte hendelser",
+      "significance": "[no] Significance",
+      "timeline": "Tidslinje",
+      "title": "Profetisk biografi",
+      "treaties": "traktater",
+      "year": "År"
+    },
+    "subtitle": "Profeters historier, Profetisk Biografi og Barnemann",
+    "title": "Islamiske historier"
   }
 }

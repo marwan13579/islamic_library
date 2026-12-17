@@ -10,7 +10,7 @@
 <!-- حارس التشغيل المحلي: يمنع ظهور الصفحة فارغة عند الفتح من القرص -->
 <script src="src/lib/serve-hint.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title data-i18n="tools.القرآن الكريم">القرآن الكريم</title>
+<title data-i18n="tools.quranfull">القرآن الكريم</title>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="tools.css">
 <script src="noor-companion.js" defer></script>
@@ -180,7 +180,7 @@ header{
     <div class="langmenu" id="langMenu"></div>
   </div>
 
-  <h1 data-i18n="tools.القرآن الكريم">القرآن الكريم</h1>
+  <h1 data-i18n="tools.quranfull">القرآن الكريم</h1>
   <p>المصحف كاملًا — سور، أجزاء، بحث، تلاوة، ترجمة وتفسير، وعلامات مرجعية.</p>
 </header>
 
@@ -464,15 +464,11 @@ function ayahCard(surahNum, a){
   el.querySelector(".noteArea").addEventListener("input",e=>{
     notes[bmKey]=e.target.value; saveNotes();
   });
-  el.querySelector(".shareBtn").addEventListener("click",async e=>{
-    const s=e.target.dataset.s, n=e.target.dataset.n;
-    const meta=SURAH_META.find(x=>x[0]==s);
-    const text=a.text+"\n\n— سورة "+(meta?meta[1]:s)+", آية "+n;
-    try{
-      if(navigator.share){ await navigator.share({text}); return; }
-      await navigator.clipboard.writeText(text);
-      alert("تم نسخ الآية للمشاركة");
-    }catch(err){}
+  el.querySelector(".shareBtn").addEventListener("click", e => {
+    e.target.dispatchEvent(new CustomEvent("islamic-share-ayah", {
+      bubbles: true,
+      detail: { surah: surahNum, ayah: a.n, text: a.text }
+    }));
   });
   return el;
 }
@@ -779,7 +775,19 @@ function openFromUrl(){
 </script>
 <script type="module">
   import { createSearchModal } from "./src/components/search-modal.js";
+  import { shareAyah, shareVia, openSharedContent } from "./src/lib/share-integration.js";
+  import { openInLauncherOrSite } from "./src/lib/deep-links.js";
   createSearchModal();
+
+  document.addEventListener("islamic-share-ayah", async event => {
+    const { surah, ayah, text } = event.detail;
+    const meta = SURAH_META.find(x => Number(x[0]) === Number(surah));
+    const payload = shareAyah(surah, ayah, text, meta ? meta[1] : String(surah));
+    await shareVia(payload);
+  });
+
+  window.openIslamicLibraryContent = openSharedContent;
+  window.openInLauncherOrSite = openInLauncherOrSite;
 </script>
   <script type="module">
     import './src/components/language-selector.js';

@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Hulpmiddelen en rekenmachines",
-    "subtitle": "Juridische rekenmachines, dagelijkse hulpmiddelen en onderwijsmiddelen",
-    "categories": {
-      "calc": "Rekenmachines",
-      "learn": "Leren",
-      "dhikr": "Dhikr",
-      "quran": "Koran",
-      "stories": "Verhalen",
-      "utils": "Hulpmiddelen"
-    },
-    "actions": {
-      "open": "Open",
-      "use": "Gebruik",
-      "calculate": "Bereken",
-      "start": "Begin",
-      "continue": "Doorgaan",
-      "reset": "Reset",
-      "save": "Opslaan",
-      "export": "Uitvoer",
-      "import": "Importeren",
-      "share": "Delen",
-      "download": "Downloaden",
-      "print": "Afdrukken"
-    },
-    "favorites": "Favorieten",
-    "addToFavorites": "Toevoegen aan favorieten",
-    "removeFromFavorites": "Uit favorieten verwijderen",
-    "notes": "Opmerkingen",
-    "addNote": "Notitie toevoegen",
-    "recentlyUsed": "Onlangs gebruikt",
-    "defaultSort": "Standaard Sorteren",
-    "zakat": {
-      "name": "Zakat Calculator",
-      "desc": "Bereken uw Zakat en Nisab automatisch",
-      "goldPrice": "Goudprijs per gram (21K)",
-      "cash": "Kasmiddelen",
-      "gold": "Goud en zilver",
-      "trade": "Handelsgoederen",
-      "debtsOwed": "Schulden aan U",
-      "debtsOwe": "Schulden U Owe",
-      "nisab": "Nisab",
-      "zakatDue": "Datum",
-      "calculate": "Bereken",
-      "result": "Resultaat",
-      "fitr": "Zakat al-Fitr",
-      "persons": "Aantal personen",
-      "amountPerPerson": "Bedrag per persoon",
-      "total": "Totaal"
-    },
-    "mawarith": {
-      "name": "Overervingscalculator",
-      "desc": "Gemeenschappelijke zaken",
-      "estate": "Estate Value",
-      "wives": "Vrouwen",
-      "sons": "Zonen",
-      "daughters": "Dochters",
-      "father": "Vader.",
-      "mother": "Moeder",
-      "grandfather": "Grootvader",
-      "grandmother": "Grootmoeder",
-      "brothers": "Broers",
-      "sisters": "Zusters",
-      "paternalUncles": "Paternal Uncles",
-      "maternalUncles": "Moederlijke oenen",
-      "calculate": "Bereken",
-      "shares": "Aandelen",
-      "details": "Gegevens"
-    },
-    "qibla": {
-      "name": "Qibla-richting",
-      "desc": "Qibla Hoek van uw locatie, Live Kompas Correcting Magnetic North Deviation",
-      "angle": "Hoek",
-      "direction": "Richting",
-      "compass": "Kompas",
-      "liveCompass": "Live Kompas",
-      "calibrate": "Kalibreren",
-      "accuracy": "Nauwkeurigheid"
-    },
-    "prayerTimes": {
-      "name": "Gebedstijden",
-      "desc": "Fajr aan Isha, Countdown, Meervoudige berekeningsmethoden en Madhabs"
-    },
-    "hijri": {
-      "name": "Hijri-kalender",
-      "desc": "Hijri ↔ Gregoriaanse conversie, gebeurtenissen, en aanbevolen vasten"
-    },
-    "qada": {
-      "name": "Misted Fasts Tracker",
-      "desc": "Opnemen gemiste dagen en track maken van hen omhoog"
-    },
-    "hajj": {
-      "name": "Hajj & Umrah-gids",
-      "desc": "Rituele stappen en praktische tips"
-    },
-    "mustajab": {
-      "name": "Beantwoorde gebedstijden",
-      "desc": "Wanneer Dua wordt beantwoord, en Khatm Dua"
-    },
-    "asma": {
-      "name": "Namen van Allah",
-      "desc": "De 99 namen met betekenissen"
-    },
-    "munasabat": {
-      "name": "Occasion Dhikr",
-      "desc": "Reizen, Ziekte, Nood, Huis, Voedsel"
-    },
-    "ramadan": {
-      "name": "Ramadan Kalender",
-      "desc": "Dagelijkse Dua en taken, laatste tien nachten en Eid"
-    },
-    "anbiya": {
-      "name": "Verhalen van profeten",
-      "desc": "25 Profeten met hun verhalen en lessen"
-    },
-    "seerah": {
-      "name": "Profetische biografie",
-      "desc": "Tijdlijn van het leven van de Profeet"
-    },
-    "ibadat": {
-      "name": "Wetten van Aanbiddingsgids",
-      "desc": "Wudu, gebedsverplichtingen, vasten en Zakat"
-    },
-    "salah": {
-      "name": "Gebed leren",
-      "desc": "Stap-voor-stap handleiding voor kinderen en nieuwe moslims"
-    },
-    "kidsAdab": {
-      "name": "Verhalen over kindermanieren",
-      "desc": "Zeven korte verhalen over mooie ethiek"
-    },
-    "voiceAzkar": {
-      "name": "Neem je stem op met Dhikr",
-      "desc": "Persoonlijke recorder voor uw stem herinneren Allah"
-    },
-    "tadabbur": {
-      "name": "Tadabbur Journal",
-      "desc": "Schrijf je reflecties op koranteksten"
-    },
-    "wird": {
-      "name": "Dagelijkse koranlezer",
-      "desc": "Volg uw dagelijkse koranpagina's"
-    },
-    "tasbeeh": {
-      "name": "Groep Tasbih",
-      "desc": "Aparte teller voor elke persoon in het verzamelen"
-    },
-    "noorCompanion": {
-      "name": "Noor-Metgezel",
-      "desc": "Geloofsherinnering die u hebt ingesteld"
-    },
-    "cardMaker": {
-      "name": "Dawah Card Maker",
-      "desc": "Vers, Hadith of Dhikr omzetten in een gedeelde afbeeldingskaart"
-    },
-    "groupKhatma": {
-      "name": "Groep Khatma",
-      "desc": "Delen onder deelnemers verdelen en aanvullen"
-    },
-    "sitesDir": {
-      "name": "Islamic Sites Directory",
-      "desc": "18 Referentie-sites met sectie-uitleg"
-    },
-    "reciters": {
-      "name": "Reciteerders, recitatie en radio",
-      "desc": "158 reciterers met hun soera's, live radio, volledige soera downloads offline"
-    },
-    "islamicVideos": {
-      "name": "Islamitische videobibliotheek",
-      "desc": "Geverifieerde YouTube kanalen Gecategoriseerd door Leeftijd, Taal, Veld"
-    },
-    "quiz": {
-      "name": "Quizzen",
-      "desc": "5820 Vragen in Tafsir, Fiqh, Aqidah, Hadith met onmiddellijke correctie"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "Vijf gebeden in uw stad, Alert en Adhan geluid tijdens het gebed"
-    },
-    "noor": {
-      "name": "Noor al-Huda",
-      "desc": "18 secties: Curriculum & Salaf Cijfers, lessen, Seerah, Profeten, Namen, Dhikr, Quizzen & Certificaten, Kids Corner"
-    },
-    "noorApp": {
-      "name": "Noor Portal App",
-      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zakat, Kaarten Werkt Offline"
-    },
-    "quizBank": {
-      "name": "Quizzen & certificaten",
-      "desc": "Drie type vragen, Wekelijkse Uitdaging, Afronding Certificaten"
-    },
-    "noorapp": {
-      "name": "Noor Gateway App",
-      "desc": "Mushaf, adhkar, gebedstijden, radio, zakat en kaarten werken offline"
-    },
-    "quizbank": {
-      "name": "Quizzen & certificaten",
-      "desc": "Vragenbank in drie soorten, een wekelijkse uitdaging, en voltooiing certificaten getrokken op doek"
-    },
-    "groupkhatma": {
-      "name": "Groep Khatmah",
-      "desc": "Deeldelen onder deelnemers verdelen en voortgang en toewijding volgen"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "Verander een vers, hadith of dhikr in een downloadbare, deelbare afbeeldingskaart"
-    },
-    "quranfull": {
-      "name": "De Heilige Koran",
-      "desc": "Complete Mushaf surahs, onderdelen, zoeken, recitatie, vertaling en tafsir"
-    },
-    "dailysystem": {
-      "name": "Muslim Life System",
-      "desc": "Uw dag gebonden aan gebed, gebed, dhikr en koran bij elke gebedstijd"
-    },
-    "adhkar": {
-      "name": "Uitgebreide Adhkar",
-      "desc": "12 secties: ochtend, avond, slaap, na het gebed, Wudu, istighfar en meer"
-    },
-    "dhikrkit": {
-      "name": "Noor van Dhikr",
-      "desc": "Adhkar, du'as en hadiths op één plaats, met een teller tasbeeh en een deelbare link"
-    },
-    "mushaf": {
-      "name": "Mijn Mushaf",
-      "desc": "Volg uw volledige koran geheugen"
-    },
-    "hadithcol": {
-      "name": "The Noble Hadith",
-      "desc": "Selecties uit de Zes Boeken, gedocumenteerd met verteller en rang"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'in al-Nawawi",
-      "desc": "42 hadiths verzameld met een korte uitleg"
-    },
-    "kidsadab": {
-      "name": "Adab Verhalen voor kinderen",
-      "desc": "Zeven korte verhalen over goede moraal"
-    },
-    "gtasbeeh": {
-      "name": "Groep Tasbeeh",
-      "desc": "Een aparte teller voor elke persoon in de bijeenkomst"
-    },
-    "noorcompanion": {
-      "name": "Noor-Metgezel",
-      "desc": "Een kalme geloofsherinnering die u configureert: interval, inhoudstype en kalme modus"
-    },
-    "visiting": {
-      "name": "Bezoek & condoleance Etiquette",
-      "desc": "Bezoek aan de zieken, condoleances en felicitaties"
-    },
-    "voiceazkar": {
-      "name": "Neem uw Adhkar op",
-      "desc": "Een persoonlijke stemrecorder terwijl jij je Allah herinnert"
-    },
-    "prayertimes": {
-      "name": "Gebedstijden",
-      "desc": "Fajr aan Isha, aftellen, meerdere berekeningsmethoden en scholen"
-    },
-    "sitesdir": {
-      "name": "Islamic Sites Directory",
-      "desc": "18 referentielocaties met een toelichting op de secties van elke site"
-    },
-    "libfatwa": {
-      "name": "Vetwas",
-      "desc": "Gedocumenteerde vetwas ingedeeld in aanbidding, transacties, fiqh en etiquette"
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyassar",
-      "desc": "Tafsir van elk vers van de koran met de betekenis ervan. 114 soera's"
-    },
-    "libsiraj": {
-      "name": "Al-Siraj fi Bayan Ghareeb al-Quran",
-      "desc": "Betekenis van zeldzame koranwoorden 6111 termen in 114 soera's met vers tekst en woord zoeken"
-    },
-    "libhisn": {
-      "name": "Hisn al-Muslim",
-      "desc": "Morgen, avond, slaap en voedsel adhkar "
-    },
-    "libkhutbah": {
-      "name": "Khutbahs",
-      "desc": "Khutbahs en lessen in aqeedah, zuivering en ethiek"
-    },
-    "libtarikh": {
-      "name": "Islamitische geschiedenis",
-      "desc": "Gebeurtenissen van de Profeet Hijrah tot het einde van de Ottomaanse staat"
-    },
-    "islamicvideos": {
-      "name": "Islamitische videobibliotheek",
-      "desc": "Leren, kijken en profiteren Gedocumenteerde YouTube kanalen geclassificeerd naar leeftijd, taal en veld"
-    },
-    "libquiz": {
-      "name": "Quizzen",
-      "desc": "5820 vragen in tafsir, fiqh, aqeeda en hadith, met onmiddellijke correctie"
-    },
-    "b0": {
-      "name": ".",
-      "desc": "Audio recitation, uw eigen bestand op Drive"
-    },
-    "b1": {
-      "name": "*",
-      "desc": "Ibn Kathir uw eigen bestand op Drive"
-    },
-    "b2": {
-      "name": ".",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b3": {
-      "name": ".",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b4": {
-      "name": ".",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b5": {
-      "name": "* * * * * * *",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b6": {
-      "name": ".",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b7": {
-      "name": ".",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b8": {
-      "name": "*",
-      "desc": "Safi al-Rahman al-Mubarakpuri uw eigen bestand op Drive"
-    },
-    "b9": {
-      "name": "Wat?",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b10": {
-      "name": "ما لا يسع المسلم جهله",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b11": {
-      "name": "100",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b12": {
-      "name": "*",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b13": {
-      "name": "2",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b14": {
-      "name": "*",
-      "desc": "Abd al-Karim Zaydan Uw eigen dossier op Drive"
-    },
-    "b15": {
-      "name": ".",
-      "desc": "Uw gids voor het begrijpen en reflecteren op de koran Uw eigen bestand"
-    },
-    "b16": {
-      "name": ".",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b17": {
-      "name": "*",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b18": {
-      "name": ".",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b19": {
-      "name": "في الحب والحياة",
-      "desc": "Dr Mustafa Mahmoud uw eigen dossier op Drive"
-    },
-    "b20": {
-      "name": ".",
-      "desc": "Uw eigen bestand op Drive"
-    },
-    "b21": {
-      "name": ".",
-      "desc": "Ze veranderden de loop van de geschiedenis "
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Bereken",
+      "continue": "Doorgaan",
+      "download": "Downloaden",
+      "export": "Uitvoer",
+      "import": "Importeren",
+      "open": "[nl] Open",
+      "print": "Afdrukken",
+      "reset": "[nl] Reset",
+      "save": "Opslaan",
+      "share": "Delen",
+      "start": "Begin",
+      "use": "Gebruik"
+    },
+    "addNote": "Notitie toevoegen",
+    "addToFavorites": "Toevoegen aan favorieten",
+    "adhkar": {
+      "desc": "12 secties: ochtend, avond, slaap, na het gebed, Wudu, istighfar en meer",
+      "name": "Uitgebreide Adhkar"
+    },
+    "anbiya": {
+      "desc": "25 Profeten met hun verhalen en lessen",
+      "name": "Verhalen van profeten"
+    },
+    "arbaeen": {
+      "desc": "42 hadiths verzameld met een korte uitleg",
+      "name": "[nl] Al-Arba'in al-Nawawi"
+    },
+    "asma": {
+      "desc": "De 99 namen met betekenissen",
+      "name": "Namen van Allah"
+    },
+    "athan": {
+      "desc": "Vijf gebeden in uw stad, Alert en Adhan geluid tijdens het gebed",
+      "name": "[nl] Adhan Times"
+    },
+    "b0": {
+      "desc": "Audio recitation, uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b1": {
+      "desc": "Ibn Kathir uw eigen bestand op Drive",
+      "name": "*"
+    },
+    "b10": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "[nl] ما لا يسع المسلم جهله"
+    },
+    "b11": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "100"
+    },
+    "b12": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "*"
+    },
+    "b13": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "2"
+    },
+    "b14": {
+      "desc": "Abd al-Karim Zaydan Uw eigen dossier op Drive",
+      "name": "*"
+    },
+    "b15": {
+      "desc": "Uw gids voor het begrijpen en reflecteren op de koran Uw eigen bestand",
+      "name": "."
+    },
+    "b16": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b17": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "*"
+    },
+    "b18": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b19": {
+      "desc": "Dr Mustafa Mahmoud uw eigen dossier op Drive",
+      "name": "[nl] في الحب والحياة"
+    },
+    "b2": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b20": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b21": {
+      "desc": "Ze veranderden de loop van de geschiedenis ",
+      "name": "."
+    },
+    "b3": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b4": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b5": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "* * * * * * *"
+    },
+    "b6": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b7": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "."
+    },
+    "b8": {
+      "desc": "Safi al-Rahman al-Mubarakpuri uw eigen bestand op Drive",
+      "name": "*"
+    },
+    "b9": {
+      "desc": "Uw eigen bestand op Drive",
+      "name": "Wat?"
+    },
+    "cardMaker": {
+      "desc": "Vers, Hadith of Dhikr omzetten in een gedeelde afbeeldingskaart",
+      "name": "[nl] Dawah Card Maker"
+    },
+    "cardmaker": {
+      "desc": "Verander een vers, hadith of dhikr in een downloadbare, deelbare afbeeldingskaart",
+      "name": "[nl] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "Rekenmachines",
+      "dhikr": "[nl] Dhikr",
+      "learn": "Leren",
+      "quran": "Koran",
+      "stories": "Verhalen",
+      "utils": "Hulpmiddelen"
+    },
+    "dailysystem": {
+      "desc": "Uw dag gebonden aan gebed, gebed, dhikr en koran bij elke gebedstijd",
+      "name": "[nl] Muslim Life System"
+    },
+    "defaultSort": "Standaard Sorteren",
+    "dhikrkit": {
+      "desc": "Adhkar, du'as en hadiths op één plaats, met een teller tasbeeh en een deelbare link",
+      "name": "Noor van Dhikr"
+    },
+    "favorites": "Favorieten",
+    "groupKhatma": {
+      "desc": "Delen onder deelnemers verdelen en aanvullen",
+      "name": "Groep Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Deeldelen onder deelnemers verdelen en voortgang en toewijding volgen",
+      "name": "Groep Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "Een aparte teller voor elke persoon in de bijeenkomst",
+      "name": "Groep Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "Selecties uit de Zes Boeken, gedocumenteerd met verteller en rang",
+      "name": "[nl] The Noble Hadith"
+    },
+    "hajj": {
+      "desc": "Rituele stappen en praktische tips",
+      "name": "Hajj & Umrah-gids"
+    },
+    "hijri": {
+      "desc": "Hijri ↔ Gregoriaanse conversie, gebeurtenissen, en aanbevolen vasten",
+      "name": "Hijri-kalender"
+    },
+    "ibadat": {
+      "desc": "Wudu, gebedsverplichtingen, vasten en Zakat",
+      "name": "Wetten van Aanbiddingsgids"
+    },
+    "islamicVideos": {
+      "desc": "Geverifieerde YouTube kanalen Gecategoriseerd door Leeftijd, Taal, Veld",
+      "name": "Islamitische videobibliotheek"
+    },
+    "islamicvideos": {
+      "desc": "Leren, kijken en profiteren Gedocumenteerde YouTube kanalen geclassificeerd naar leeftijd, taal en veld",
+      "name": "Islamitische videobibliotheek"
+    },
+    "kidsAdab": {
+      "desc": "Zeven korte verhalen over mooie ethiek",
+      "name": "Verhalen over kindermanieren"
+    },
+    "kidsadab": {
+      "desc": "Zeven korte verhalen over goede moraal",
+      "name": "Adab Verhalen voor kinderen"
+    },
+    "libfatwa": {
+      "desc": "Gedocumenteerde vetwas ingedeeld in aanbidding, transacties, fiqh en etiquette",
+      "name": "Vetwas"
+    },
+    "libhisn": {
+      "desc": "Morgen, avond, slaap en voedsel adhkar ",
+      "name": "[nl] Hisn al-Muslim"
+    },
+    "libkhutbah": {
+      "desc": "Khutbahs en lessen in aqeedah, zuivering en ethiek",
+      "name": "[nl] Khutbahs"
+    },
+    "libquiz": {
+      "desc": "5820 vragen in tafsir, fiqh, aqeeda en hadith, met onmiddellijke correctie",
+      "name": "Quizzen"
+    },
+    "libsiraj": {
+      "desc": "Betekenis van zeldzame koranwoorden 6111 termen in 114 soera's met vers tekst en woord zoeken",
+      "name": "[nl] Al-Siraj fi Bayan Ghareeb al-Quran"
+    },
+    "libtafsir": {
+      "desc": "Tafsir van elk vers van de koran met de betekenis ervan. 114 soera's",
+      "name": "[nl] Tafsir al-Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Gebeurtenissen van de Profeet Hijrah tot het einde van de Ottomaanse staat",
+      "name": "Islamitische geschiedenis"
+    },
+    "mawarith": {
+      "brothers": "Broers",
+      "calculate": "Bereken",
+      "daughters": "Dochters",
+      "desc": "Gemeenschappelijke zaken",
+      "details": "Gegevens",
+      "estate": "[nl] Estate Value",
+      "father": "Vader.",
+      "grandfather": "Grootvader",
+      "grandmother": "Grootmoeder",
+      "maternalUncles": "Moederlijke oenen",
+      "mother": "Moeder",
+      "name": "Overervingscalculator",
+      "paternalUncles": "[nl] Paternal Uncles",
+      "shares": "Aandelen",
+      "sisters": "Zusters",
+      "sons": "Zonen",
+      "wives": "Vrouwen"
+    },
+    "munasabat": {
+      "desc": "Reizen, Ziekte, Nood, Huis, Voedsel",
+      "name": "[nl] Occasion Dhikr"
+    },
+    "mushaf": {
+      "desc": "Volg uw volledige koran geheugen",
+      "name": "Mijn Mushaf"
+    },
+    "mustajab": {
+      "desc": "Wanneer Dua wordt beantwoord, en Khatm Dua",
+      "name": "Beantwoorde gebedstijden"
+    },
+    "noor": {
+      "desc": "18 secties: Curriculum & Salaf Cijfers, lessen, Seerah, Profeten, Namen, Dhikr, Quizzen & Certificaten, Kids Corner",
+      "name": "Noor al-Huda"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zakat, Kaarten Werkt Offline",
+      "name": "Noor Portal App"
+    },
+    "noorCompanion": {
+      "desc": "Geloofsherinnering die u hebt ingesteld",
+      "name": "Noor-Metgezel"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, gebedstijden, radio, zakat en kaarten werken offline",
+      "name": "Noor Gateway App"
+    },
+    "noorcompanion": {
+      "desc": "Een kalme geloofsherinnering die u configureert: interval, inhoudstype en kalme modus",
+      "name": "Noor-Metgezel"
+    },
+    "notes": "Opmerkingen",
+    "prayerTimes": {
+      "desc": "Fajr aan Isha, Countdown, Meervoudige berekeningsmethoden en Madhabs",
+      "name": "Gebedstijden"
+    },
+    "prayertimes": {
+      "desc": "Fajr aan Isha, aftellen, meerdere berekeningsmethoden en scholen",
+      "name": "Gebedstijden"
+    },
+    "qada": {
+      "desc": "Opnemen gemiste dagen en track maken van hen omhoog",
+      "name": "Misted Fasts Tracker"
+    },
+    "qibla": {
+      "accuracy": "Nauwkeurigheid",
+      "angle": "Hoek",
+      "calibrate": "Kalibreren",
+      "compass": "Kompas",
+      "desc": "Qibla Hoek van uw locatie, Live Kompas Correcting Magnetic North Deviation",
+      "direction": "Richting",
+      "liveCompass": "Live Kompas",
+      "name": "Qibla-richting"
+    },
+    "quiz": {
+      "desc": "5820 Vragen in Tafsir, Fiqh, Aqidah, Hadith met onmiddellijke correctie",
+      "name": "Quizzen"
+    },
+    "quizBank": {
+      "desc": "Drie type vragen, Wekelijkse Uitdaging, Afronding Certificaten",
+      "name": "Quizzen & certificaten"
+    },
+    "quizbank": {
+      "desc": "Vragenbank in drie soorten, een wekelijkse uitdaging, en voltooiing certificaten getrokken op doek",
+      "name": "Quizzen & certificaten"
+    },
+    "quranfull": {
+      "desc": "Complete Mushaf surahs, onderdelen, zoeken, recitatie, vertaling en tafsir",
+      "name": "De Heilige Koran"
+    },
+    "ramadan": {
+      "desc": "Dagelijkse Dua en taken, laatste tien nachten en Eid",
+      "name": "Ramadan Kalender"
+    },
+    "recentlyUsed": "Onlangs gebruikt",
+    "reciters": {
+      "desc": "158 reciterers met hun soera's, live radio, volledige soera downloads offline",
+      "name": "Reciteerders, recitatie en radio"
+    },
+    "removeFromFavorites": "Uit favorieten verwijderen",
+    "salah": {
+      "desc": "Stap-voor-stap handleiding voor kinderen en nieuwe moslims",
+      "name": "Gebed leren"
+    },
+    "seerah": {
+      "desc": "Tijdlijn van het leven van de Profeet",
+      "name": "Profetische biografie"
+    },
+    "sitesDir": {
+      "desc": "18 Referentie-sites met sectie-uitleg",
+      "name": "[nl] Islamic Sites Directory"
+    },
+    "sitesdir": {
+      "desc": "18 referentielocaties met een toelichting op de secties van elke site",
+      "name": "[nl] Islamic Sites Directory"
+    },
+    "subtitle": "Juridische rekenmachines, dagelijkse hulpmiddelen en onderwijsmiddelen",
+    "tadabbur": {
+      "desc": "Schrijf je reflecties op koranteksten",
+      "name": "[nl] Tadabbur Journal"
+    },
+    "tasbeeh": {
+      "desc": "Aparte teller voor elke persoon in het verzamelen",
+      "name": "Groep Tasbih"
+    },
+    "title": "Hulpmiddelen en rekenmachines",
+    "visiting": {
+      "desc": "Bezoek aan de zieken, condoleances en felicitaties",
+      "name": "Bezoek & condoleance Etiquette"
+    },
+    "voiceAzkar": {
+      "desc": "Persoonlijke recorder voor uw stem herinneren Allah",
+      "name": "Neem je stem op met Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "Een persoonlijke stemrecorder terwijl jij je Allah herinnert",
+      "name": "Neem uw Adhkar op"
+    },
+    "wird": {
+      "desc": "Volg uw dagelijkse koranpagina's",
+      "name": "Dagelijkse koranlezer"
+    },
+    "zakat": {
+      "amountPerPerson": "Bedrag per persoon",
+      "calculate": "Bereken",
+      "cash": "Kasmiddelen",
+      "debtsOwe": "Schulden U Owe",
+      "debtsOwed": "Schulden aan U",
+      "desc": "Bereken uw Zakat en Nisab automatisch",
+      "fitr": "[nl] Zakat al-Fitr",
+      "gold": "Goud en zilver",
+      "goldPrice": "Goudprijs per gram (21K)",
+      "name": "[nl] Zakat Calculator",
+      "nisab": "[nl] Nisab",
+      "persons": "Aantal personen",
+      "result": "Resultaat",
+      "total": "Totaal",
+      "trade": "Handelsgoederen",
+      "zakatDue": "Datum"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

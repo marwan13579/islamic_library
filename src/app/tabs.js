@@ -55,13 +55,16 @@ export function homeTab() {
     ${today.length ? `<div class="note-box">🎉 ${today.map((event) => escapeHtml(event.title)).join(" · ")}</div>` : ""}
     <div style="background:var(--card);border:1px solid var(--gold-soft);border-radius:20px;padding:22px;text-align:center;margin-bottom:20px">
       <p style="margin:0 0 14px;font-family:Amiri,serif;font-size:1.1rem;color:var(--gold)">🤔 ماذا تريد أن تفعل؟</p>
-      <div class="ask-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">
+      <div class="ask-grid">
         ${[
-          ["📖","قراءة القرآن","quran"],["🤲","أذكار الصباح","athkar"],["🕰️","مواقيت الصلاة","prayer"],
-          ["📕","البحث عن حديث","hadith"],["🕌","تعلم الصلاة",""],["⚖️","تعلم الفقه",""],
-          ["🌟","قصة نبي",""],["🧮","حاسبة الزكاة","zakat"],["🧭","اتجاه القبلة",""],
-          ["📿","السبحة","athkar"],["🧒","قسم الأطفال",""],["📚","اختبار",""],["🧭","مسار تعلم","learning"],["✨","اكتشف جديدًا","discover"],
-        ].map(([em,label,tab])=>`<button class="btn ${tab?"primary":"ghost"}" style="width:100%;justify-content:center" data-goto="${tab||""}" onclick="${tab?`switchTab('${tab}')`:``}">${em} ${label}</button>`).join("")}
+          ["📖","قراءة القرآن","quran",""],["🤲","أذكار الصباح","athkar",""],["🕰️","مواقيت الصلاة","prayer",""],
+          ["📕","البحث عن حديث","hadith",""],["🕌","تعلم الصلاة","","../../24-ibadat.html"],["⚖️","تعلم الفقه","","../../src/site/noor.html#sections"],
+          ["🌟","قصة نبي","","../../8-qasas-anbiya.html"],["🧮","حاسبة الزكاة","zakat",""],["🧭","اتجاه القبلة","","../../22-qibla.html"],
+          ["📿","السبحة","athkar",""],["🧒","قسم الأطفال","","../../13-kids-adab.html"],["📚","الاختبارات","","../../41-quiz.html"],["🧭","مسار تعلم","learning",""],["✨","اكتشف جديدًا","","../../46-discover.html"],
+        ].map(([em,label,tab,href])=>href
+          ? `<a class="quick-action quick-action-link" href="${escapeHtml(href)}">${em}<span>${escapeHtml(label)}</span></a>`
+          : `<button type="button" class="quick-action" data-goto="${escapeHtml(tab)}">${em}<span>${escapeHtml(label)}</span></button>`
+        ).join("")}
       </div>
     </div>
     ${card("آية اليوم", `<p class="quran-text">${escapeHtml(verse.text)}</p><span class="ref">${escapeHtml(verse.ref)}</span>`)}
@@ -615,7 +618,7 @@ export function learningTab() {
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px">
       ${LEARNING_PATHS.map(path => {
         const progress = getPathOverallProgress(path.id);
-        return `<a href="../45-learning-paths.html#path-${path.id}" style="display:flex;flex-direction:column;gap:10px;padding:20px;background:var(--card);border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(0,0,0,.08)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        return `<a href="../../45-learning-paths.html#path-${path.id}" style="display:flex;flex-direction:column;gap:10px;padding:20px;background:var(--card);border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(0,0,0,.08)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
           <div class="top"><span class="icon">${path.icon}</span><span class="title">${path.title}</span></div>
           <p class="desc">${path.description}</p>
           <div class="progress"><div class="progress-bar" style="width:${progress}%"></div></div>
@@ -629,10 +632,11 @@ export function learningTab() {
 export { ATHAN_URLS, stripHtml, to12h, calculateZakat, calculateMetalZakat, calculateLivestockZakat, weekKey };
 
 export function encyclopediaTab() {
+  const appUrl = (route) => route.startsWith("http")
+    ? route
+    : `../../${route.replace(/^\.\.\//, "")}`;
   const cats = ENCYCLOPEDIA_CATEGORIES.map(cat => {
-    const url = cat.route.startsWith("http") || cat.route.startsWith("./") || cat.route.startsWith("../")
-      ? cat.route
-      : "../" + cat.route;
+    const url = appUrl(cat.route);
     return `<a href="${url}" style="display:flex;flex-direction:column;gap:8px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(0,0,0,.08)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
       <div style="display:flex;align-items:center;gap:10px"><span style="font-size:1.8rem">${cat.icon}</span><span style="font-family:Amiri,serif;font-size:1.15rem">${cat.title}</span></div>
       <p style="font-size:.82rem;color:var(--muted);margin:0">${cat.description}</p>
@@ -644,18 +648,18 @@ export function encyclopediaTab() {
       <p style="margin:0 0 14px;font-family:Amiri,serif;font-size:1.1rem;color:var(--gold)">🤔 ماذا تريد أن تفعل؟</p>
       <div class="ask-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px">
         ${[
-          ["📖","قراءة القرآن","../30-quran-full.html"],
-          ["🕌","تعلم الصلاة","../24-ibadat.html"],
-          ["🤲","أذكار الصباح","../25-azkar-shamila.html#sabah"],
-          ["📕","البحث عن حديث","../27-hadith.html"],
-          ["⚖️","تعلم الفقه","../src/site/noor.html#sections"],
-          ["🕌","قراءة السيرة","../9-seerah.html"],
-          ["🌟","قصة نبي","../8-qasas-anbiya.html"],
-          ["🧮","حاسبة الزكاة","../10-zakat.html"],
-          ["🧭","اتجاه القبلة","../22-qibla.html"],
-          ["📿","السبحة الإلكترونية","../15-tasbeeh-jamai.html"],
-          ["🧒","قسم الأطفال","../13-kids-adab.html"],
-          ["📚","الاختبارات","../41-quiz.html"],
+          ["📖","قراءة القرآن","../../30-quran-full.html"],
+          ["🕌","تعلم الصلاة","../../24-ibadat.html"],
+          ["🤲","أذكار الصباح","../../25-azkar-shamila.html#sabah"],
+          ["📕","البحث عن حديث","../../27-hadith.html"],
+          ["⚖️","تعلم الفقه","../../src/site/noor.html#sections"],
+          ["🕌","قراءة السيرة","../../9-seerah.html"],
+          ["🌟","قصة نبي","../../8-qasas-anbiya.html"],
+          ["🧮","حاسبة الزكاة","../../10-zakat.html"],
+          ["🧭","اتجاه القبلة","../../22-qibla.html"],
+          ["📿","السبحة الإلكترونية","../../15-tasbeeh-jamai.html"],
+          ["🧒","قسم الأطفال","../../13-kids-adab.html"],
+          ["📚","الاختبارات","../../41-quiz.html"],
         ].map(([em,label,href])=>`<a href="${href}" style="display:block;padding:10px 12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);font-size:.82rem;font-family:Cairo,sans-serif">${em} ${label}</a>`).join("")}
       </div>
     </div>

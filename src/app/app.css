@@ -110,6 +110,16 @@ canvas.card-canvas{max-width:100%;border-radius:14px;border:1px solid var(--bord
 }
 
 .ask-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.quick-action{
+  min-height:82px;padding:12px 10px;border-radius:16px;border:1px solid var(--border);
+  background:var(--card);color:var(--ink);font-family:Cairo,sans-serif;font-size:.82rem;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  text-align:center;text-decoration:none;cursor:pointer;transition:transform .15s ease,border-color .15s ease,background .15s ease;
+}
+.quick-action:hover,.quick-action:focus-visible{
+  transform:translateY(-2px);border-color:var(--gold);background:rgba(201,162,39,.10);outline:none;
+}
+.quick-action span{line-height:1.35}
 .encyclopedia-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:20px}
 .encyclopedia-grid a{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:18px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px;transition:transform .15s ease,box-shadow .15s ease}
 .encyclopedia-grid a:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.08)}

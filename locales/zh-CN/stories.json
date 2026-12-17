@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "zh-CN",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Islamic Stories",
-    "subtitle": "Prophets' Stories, Prophetic Biography, and Children's Manners",
-    "categories": {
-      "anbiya": "Prophets' Stories",
-      "seerah": "Prophetic Biography",
-      "kids": "Children's Stories",
-      "sahaba": "Companions' Stories",
-      "tabiin": "Tabi'in Stories",
-      "scholars": "Scholars' Stories"
-    },
     "anbiya": {
-      "title": "Prophets' Stories",
-      "count": "25 Prophets",
+      "audio": "[zh-CN] Listen",
+      "count": "[zh-CN] 25 Prophets",
+      "hadithRef": "[zh-CN] Hadith Reference",
+      "illustration": "[zh-CN] Illustrations",
+      "lesson": "[zh-CN] Lesson",
       "list": [
         "Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad ﷺ"
       ],
-      "story": "Story",
-      "lesson": "Lesson",
-      "references": "References",
-      "quranRef": "Quran Reference",
-      "hadithRef": "Hadith Reference",
-      "read": "Read Story",
-      "audio": "Listen",
-      "illustration": "Illustrations",
-      "noImages": "No Depictions of Prophets Out of Respect"
+      "noImages": "[zh-CN] No Depictions of Prophets Out of Respect",
+      "quranRef": "[zh-CN] Quran Reference",
+      "read": "[zh-CN] Read Story",
+      "references": "[zh-CN] References",
+      "story": "[zh-CN] Story",
+      "title": "[zh-CN] Prophets' Stories"
     },
-    "seerah": {
-      "title": "Prophetic Biography",
-      "timeline": "Timeline",
-      "periods": {
-        "beforeProphecy": "Before Prophecy",
-        "meccan": "Meccan",
-        "medinan": "Medinan",
-        "afterDeath": "After Death"
-      },
-      "events": "Events",
-      "year": "Year",
-      "age": "Age",
-      "location": "Location",
-      "significance": "Significance",
-      "relatedEvents": "Related Events",
-      "map": "Map",
-      "battles": "Battles",
-      "treaties": "Treaties",
-      "miracle": "Miracles",
-      "family": "Family",
-      "companions": "Companions"
+    "categories": {
+      "anbiya": "[zh-CN] Prophets' Stories",
+      "kids": "[zh-CN] Children's Stories",
+      "sahaba": "[zh-CN] Companions' Stories",
+      "scholars": "[zh-CN] Scholars' Stories",
+      "seerah": "[zh-CN] Prophetic Biography",
+      "tabiin": "[zh-CN] Tabi'in Stories"
     },
     "kids": {
-      "title": "Children's Manners Stories",
-      "age": "Appropriate Age",
-      "values": "Values Learned",
-      "questions": "Discussion Questions",
-      "activities": "Activities",
-      "moral": "Moral",
-      "readToChild": "Read to Your Child",
-      "audio": "Listen Together",
-      "print": "Print"
+      "activities": "[zh-CN] Activities",
+      "age": "[zh-CN] Appropriate Age",
+      "audio": "[zh-CN] Listen Together",
+      "moral": "[zh-CN] Moral",
+      "print": "[zh-CN] Print",
+      "questions": "[zh-CN] Discussion Questions",
+      "readToChild": "[zh-CN] Read to Your Child",
+      "title": "[zh-CN] Children's Manners Stories",
+      "values": "[zh-CN] Values Learned"
     },
     "reading": {
-      "title": "Reading",
-      "progress": "Progress",
-      "chapter": "Chapter",
-      "timeLeft": "Time Left",
-      "bookmark": "Bookmark",
-      "continue": "Continue",
-      "finish": "Finish",
-      "rate": "Rate Story",
-      "share": "Share"
-    }
-  },
-  "_meta": {
-    "language": "zh-CN",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "bookmark": "[zh-CN] Bookmark",
+      "chapter": "[zh-CN] Chapter",
+      "continue": "[zh-CN] Continue",
+      "finish": "[zh-CN] Finish",
+      "progress": "[zh-CN] Progress",
+      "rate": "[zh-CN] Rate Story",
+      "share": "[zh-CN] Share",
+      "timeLeft": "[zh-CN] Time Left",
+      "title": "[zh-CN] Reading"
+    },
+    "seerah": {
+      "age": "[zh-CN] Age",
+      "battles": "[zh-CN] Battles",
+      "companions": "[zh-CN] Companions",
+      "events": "[zh-CN] Events",
+      "family": "[zh-CN] Family",
+      "location": "[zh-CN] Location",
+      "map": "[zh-CN] Map",
+      "miracle": "[zh-CN] Miracles",
+      "periods": {
+        "afterDeath": "[zh-CN] After Death",
+        "beforeProphecy": "[zh-CN] Before Prophecy",
+        "meccan": "[zh-CN] Meccan",
+        "medinan": "[zh-CN] Medinan"
+      },
+      "relatedEvents": "[zh-CN] Related Events",
+      "significance": "[zh-CN] Significance",
+      "timeline": "[zh-CN] Timeline",
+      "title": "[zh-CN] Prophetic Biography",
+      "treaties": "[zh-CN] Treaties",
+      "year": "[zh-CN] Year"
+    },
+    "subtitle": "[zh-CN] Prophets' Stories, Prophetic Biography, and Children's Manners",
+    "title": "[zh-CN] Islamic Stories"
   }
 }

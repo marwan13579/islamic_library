@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "pt",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Histórias Islâmicas",
-    "subtitle": "Histórias dos Profetas, Biografia Profética e Maneiras Infantis",
-    "categories": {
-      "anbiya": "Histórias dos Profetas",
-      "seerah": "Biografia profética",
-      "kids": "Histórias Infantiis",
-      "sahaba": "Histórias dos Companheiros",
-      "tabiin": "Histórias Tabi'in",
-      "scholars": "Histórias dos Estudiosos"
-    },
     "anbiya": {
-      "title": "Histórias dos Profetas",
+      "audio": "Ouve.",
       "count": "25 Profetas",
+      "hadithRef": "Referência do Hadith",
+      "illustration": "Ilustrações",
+      "lesson": "Lição",
       "list": [
         "Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad  BAR   BAR "
       ],
-      "story": "História",
-      "lesson": "Lição",
-      "references": "Referências",
+      "noImages": "Nenhuma descrição dos profetas por respeito",
       "quranRef": "Referência do Alcorão",
-      "hadithRef": "Referência do Hadith",
       "read": "Ler a História",
-      "audio": "Ouve.",
-      "illustration": "Ilustrações",
-      "noImages": "Nenhuma descrição dos profetas por respeito"
+      "references": "Referências",
+      "story": "História",
+      "title": "Histórias dos Profetas"
     },
-    "seerah": {
-      "title": "Biografia profética",
-      "timeline": "Prazo",
-      "periods": {
-        "beforeProphecy": "Antes da Profecia",
-        "meccan": "Meccan",
-        "medinan": "Medinan",
-        "afterDeath": "Após a morte"
-      },
-      "events": "Eventos",
-      "year": "Ano",
-      "age": "Idade",
-      "location": "Localização",
-      "significance": "Significado",
-      "relatedEvents": "Eventos Relacionados",
-      "map": "Mapa",
-      "battles": "Batalhas",
-      "treaties": "Tratados",
-      "miracle": "Milagres",
-      "family": "Família",
-      "companions": "Companheiros"
+    "categories": {
+      "anbiya": "Histórias dos Profetas",
+      "kids": "Histórias Infantiis",
+      "sahaba": "Histórias dos Companheiros",
+      "scholars": "Histórias dos Estudiosos",
+      "seerah": "Biografia profética",
+      "tabiin": "Histórias Tabi'in"
     },
     "kids": {
-      "title": "Histórias de Maneiras Infantis",
-      "age": "Idade Apropriada",
-      "values": "Valores aprendidos",
-      "questions": "Questões de Discussão",
       "activities": "Actividades",
-      "moral": "Moral",
-      "readToChild": "Leia para seu filho",
+      "age": "Idade Apropriada",
       "audio": "Ouvir Juntos",
-      "print": "Imprimir"
+      "moral": "[pt] Moral",
+      "print": "Imprimir",
+      "questions": "Questões de Discussão",
+      "readToChild": "Leia para seu filho",
+      "title": "Histórias de Maneiras Infantis",
+      "values": "Valores aprendidos"
     },
     "reading": {
-      "title": "Leitura",
-      "progress": "Progresso",
-      "chapter": "Capítulo",
-      "timeLeft": "Tempo restante",
       "bookmark": "Favoritos",
+      "chapter": "Capítulo",
       "continue": "Continuar",
       "finish": "Terminar",
-      "rate": "Rate Story",
-      "share": "Partilha"
-    }
-  },
-  "_meta": {
-    "language": "pt",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "progress": "Progresso",
+      "rate": "[pt] Rate Story",
+      "share": "Partilha",
+      "timeLeft": "Tempo restante",
+      "title": "Leitura"
+    },
+    "seerah": {
+      "age": "Idade",
+      "battles": "Batalhas",
+      "companions": "Companheiros",
+      "events": "Eventos",
+      "family": "Família",
+      "location": "Localização",
+      "map": "Mapa",
+      "miracle": "Milagres",
+      "periods": {
+        "afterDeath": "Após a morte",
+        "beforeProphecy": "Antes da Profecia",
+        "meccan": "[pt] Meccan",
+        "medinan": "[pt] Medinan"
+      },
+      "relatedEvents": "Eventos Relacionados",
+      "significance": "Significado",
+      "timeline": "Prazo",
+      "title": "Biografia profética",
+      "treaties": "Tratados",
+      "year": "Ano"
+    },
+    "subtitle": "Histórias dos Profetas, Biografia Profética e Maneiras Infantis",
+    "title": "Histórias Islâmicas"
   }
 }

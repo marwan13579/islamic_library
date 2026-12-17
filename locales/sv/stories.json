@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "sv",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Islamiska berättelser",
-    "subtitle": "Profeters berättelser, profetisk biografi och barns manners",
-    "categories": {
-      "anbiya": "Profeters berättelser",
-      "seerah": "Profetisk biografi",
-      "kids": "Barnens berättelser",
-      "sahaba": "Företagens berättelser",
-      "tabiin": "Tabi'in berättelser",
-      "scholars": "Scholars berättelser"
-    },
     "anbiya": {
-      "title": "Profeters berättelser",
+      "audio": "Lyssna",
       "count": "25 profeter",
+      "hadithRef": "Hadith referens",
+      "illustration": "Illustrationer",
+      "lesson": "Lektion",
       "list": [
         "Adam Adam Adam Adam Adam Adam Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammed"
       ],
-      "story": "Berättelse",
-      "lesson": "Lektion",
-      "references": "Referenser",
+      "noImages": "Inga skildringar av profeter ur respekt",
       "quranRef": "Koranens referens",
-      "hadithRef": "Hadith referens",
       "read": "Läs berättelse",
-      "audio": "Lyssna",
-      "illustration": "Illustrationer",
-      "noImages": "Inga skildringar av profeter ur respekt"
+      "references": "Referenser",
+      "story": "Berättelse",
+      "title": "Profeters berättelser"
     },
-    "seerah": {
-      "title": "Profetisk biografi",
-      "timeline": "Tidslinje",
-      "periods": {
-        "beforeProphecy": "Före profetian",
-        "meccan": "Mecka",
-        "medinan": "Medinan",
-        "afterDeath": "Efter döden"
-      },
-      "events": "Händelser",
-      "year": "År",
-      "age": "Ålder",
-      "location": "Plats",
-      "significance": "Betydelsen",
-      "relatedEvents": "Relaterade händelser",
-      "map": "Karta",
-      "battles": "Slags",
-      "treaties": "Fördrag",
-      "miracle": "Mirakler",
-      "family": "Familj",
-      "companions": "Företag"
+    "categories": {
+      "anbiya": "Profeters berättelser",
+      "kids": "Barnens berättelser",
+      "sahaba": "Företagens berättelser",
+      "scholars": "Scholars berättelser",
+      "seerah": "Profetisk biografi",
+      "tabiin": "Tabi'in berättelser"
     },
     "kids": {
-      "title": "Barnens manners berättelser",
-      "age": "Lämplig ålder",
-      "values": "Värden inlärda",
-      "questions": "Diskussionsfrågor",
       "activities": "Verksamhet",
-      "moral": "Moral",
-      "readToChild": "Läs till ditt barn",
+      "age": "Lämplig ålder",
       "audio": "Lyssna tillsammans",
-      "print": "Print"
+      "moral": "[sv] Moral",
+      "print": "[sv] Print",
+      "questions": "Diskussionsfrågor",
+      "readToChild": "Läs till ditt barn",
+      "title": "Barnens manners berättelser",
+      "values": "Värden inlärda"
     },
     "reading": {
-      "title": "Läsa",
-      "progress": "Framsteg",
+      "bookmark": "[sv] Bookmark",
       "chapter": "Kapitel",
-      "timeLeft": "Time Left",
-      "bookmark": "Bookmark",
       "continue": "Fortsätt",
-      "finish": "Finish",
-      "rate": "Rate Story",
-      "share": "Dela"
-    }
-  },
-  "_meta": {
-    "language": "sv",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "finish": "[sv] Finish",
+      "progress": "Framsteg",
+      "rate": "[sv] Rate Story",
+      "share": "Dela",
+      "timeLeft": "[sv] Time Left",
+      "title": "Läsa"
+    },
+    "seerah": {
+      "age": "Ålder",
+      "battles": "Slags",
+      "companions": "Företag",
+      "events": "Händelser",
+      "family": "Familj",
+      "location": "Plats",
+      "map": "Karta",
+      "miracle": "Mirakler",
+      "periods": {
+        "afterDeath": "Efter döden",
+        "beforeProphecy": "Före profetian",
+        "meccan": "Mecka",
+        "medinan": "[sv] Medinan"
+      },
+      "relatedEvents": "Relaterade händelser",
+      "significance": "Betydelsen",
+      "timeline": "Tidslinje",
+      "title": "Profetisk biografi",
+      "treaties": "Fördrag",
+      "year": "År"
+    },
+    "subtitle": "Profeters berättelser, profetisk biografi och barns manners",
+    "title": "Islamiska berättelser"
   }
 }

@@ -683,7 +683,7 @@
       });
     }
     var frame = 0;
-    var limit = reducedMotion() ? 1 : 130;
+    var limit = reducedMotion() ? 1 : 100;
     function step() {
       frame++;
       ctx.clearRect(0, 0, w, h);
@@ -706,6 +706,7 @@
       }
     }
     if (typeof requestAnimationFrame !== "function") { canvas.remove(); return; }
+    GLOBAL.setTimeout(function () { canvas.remove(); }, 2600);
     requestAnimationFrame(step);
   }
 

@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "nl",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Islamitische verhalen",
-    "subtitle": "Profetenverhalen, profetische biografie en kindermanieren",
-    "categories": {
-      "anbiya": "Verhalen van profeten",
-      "seerah": "Profetische biografie",
-      "kids": "Kinderverhalen",
-      "sahaba": "Verhalen van metgezellen",
-      "tabiin": "Verhalen",
-      "scholars": "Verhalen van onderzoekers"
-    },
     "anbiya": {
-      "title": "Verhalen van profeten",
+      "audio": "Luister.",
       "count": "25 Profeten",
+      "hadithRef": "Hadith-referentie",
+      "illustration": "Illustraties",
+      "lesson": "Les",
       "list": [
         "Adam",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad"
       ],
-      "story": "Verhaal",
-      "lesson": "Les",
-      "references": "Referenties",
+      "noImages": "Geen afdrukken van Profeten uit respect",
       "quranRef": "Rubrieknummer",
-      "hadithRef": "Hadith-referentie",
       "read": "Verhaal lezen",
-      "audio": "Luister.",
-      "illustration": "Illustraties",
-      "noImages": "Geen afdrukken van Profeten uit respect"
+      "references": "Referenties",
+      "story": "Verhaal",
+      "title": "Verhalen van profeten"
     },
-    "seerah": {
-      "title": "Profetische biografie",
-      "timeline": "Tijdlijn",
-      "periods": {
-        "beforeProphecy": "Voor de profetie",
-        "meccan": "Mekka",
-        "medinan": "Medinan",
-        "afterDeath": "Na de dood"
-      },
-      "events": "Gebeurtenissen",
-      "year": "Jaar",
-      "age": "Leeftijd",
-      "location": "Locatie",
-      "significance": "Betekenis",
-      "relatedEvents": "Gerelateerde gebeurtenissen",
-      "map": "Kaart",
-      "battles": "Gevechten",
-      "treaties": "Verdragen",
-      "miracle": "Wonderen",
-      "family": "Gezin",
-      "companions": "Metgezellen"
+    "categories": {
+      "anbiya": "Verhalen van profeten",
+      "kids": "Kinderverhalen",
+      "sahaba": "Verhalen van metgezellen",
+      "scholars": "Verhalen van onderzoekers",
+      "seerah": "Profetische biografie",
+      "tabiin": "Verhalen"
     },
     "kids": {
-      "title": "Verhalen over kindermanieren",
-      "age": "Geschikte leeftijd",
-      "values": "Leerde waarden",
-      "questions": "Discussievragen",
       "activities": "Activiteiten",
-      "moral": "Moreel",
-      "readToChild": "Lees voor uw kind",
+      "age": "Geschikte leeftijd",
       "audio": "Luister samen",
-      "print": "Afdrukken"
+      "moral": "Moreel",
+      "print": "Afdrukken",
+      "questions": "Discussievragen",
+      "readToChild": "Lees voor uw kind",
+      "title": "Verhalen over kindermanieren",
+      "values": "Leerde waarden"
     },
     "reading": {
-      "title": "Lezen",
-      "progress": "Voortgang",
-      "chapter": "Hoofdstuk",
-      "timeLeft": "Links",
       "bookmark": "Bladwijzer",
+      "chapter": "Hoofdstuk",
       "continue": "Doorgaan",
       "finish": "Afmaken",
+      "progress": "Voortgang",
       "rate": "Verhaal beoordelen",
-      "share": "Delen"
-    }
-  },
-  "_meta": {
-    "language": "nl",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "share": "Delen",
+      "timeLeft": "Links",
+      "title": "Lezen"
+    },
+    "seerah": {
+      "age": "Leeftijd",
+      "battles": "Gevechten",
+      "companions": "Metgezellen",
+      "events": "Gebeurtenissen",
+      "family": "Gezin",
+      "location": "Locatie",
+      "map": "Kaart",
+      "miracle": "Wonderen",
+      "periods": {
+        "afterDeath": "Na de dood",
+        "beforeProphecy": "Voor de profetie",
+        "meccan": "Mekka",
+        "medinan": "[nl] Medinan"
+      },
+      "relatedEvents": "Gerelateerde gebeurtenissen",
+      "significance": "Betekenis",
+      "timeline": "Tijdlijn",
+      "title": "Profetische biografie",
+      "treaties": "Verdragen",
+      "year": "Jaar"
+    },
+    "subtitle": "Profetenverhalen, profetische biografie en kindermanieren",
+    "title": "Islamitische verhalen"
   }
 }

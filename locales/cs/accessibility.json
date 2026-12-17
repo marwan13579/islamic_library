@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "cs",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Dostupnost",
-    "subtitle": "Možnosti pro snadnější využití stránek pro každého",
-    "language": {
-      "title": "Name",
-      "desc": "Vybrat jazyk rozhraní"
+    "accessibilityMode": {
+      "desc": "Povolit všechny funkce přístupnosti",
+      "disabled": "Zakázáno",
+      "enabled": "Povoleno",
+      "title": "Režim přístupnosti"
+    },
+    "captions": {
+      "desc": "Podporovat titulky pro audio / video obsah",
+      "enabled": "Povoleno",
+      "languages": "Jazyky titulků",
+      "title": "& Přepisy",
+      "transcripts": "Úplné přepisy"
+    },
+    "colorBlind": {
+      "achromatopsia": "Achromatopsie (B / W)",
+      "desc": "Barevně-slepá bezpečná barevná schémata",
+      "deuteranopia": "Deuteranopia (zelená)",
+      "protanopia": "Protanopia (červená)",
+      "title": "Barevná podpora pro nevidomé",
+      "tritanopia": "Tritanopia (modrá)"
+    },
+    "contrast": {
+      "desc": "Režim kontrastu barev",
+      "modes": {
+        "high": "Vysoká",
+        "inverted": "Převrácené",
+        "maximum": "Maximální",
+        "normal": "Normální"
+      },
+      "title": "Contrast"
+    },
+    "dyslexia": {
+      "desc": "Písma a nástroje pro dyslexii",
+      "font": "Písmo Dyslexie",
+      "highlight": "Zvýraznění čáry",
+      "ruler": "[cs] Reading Ruler",
+      "spacing": "Vylepšený prostor",
+      "title": "Podpora dyslexie"
     },
     "fontSize": {
-      "title": "Velikost písma",
       "desc": "Nastavit velikost písma",
       "levels": {
-        "normal": "Normální",
-        "large": "Velké",
         "extraLarge": "Extra velké",
-        "huge": "Obrovský."
-      }
+        "huge": "Obrovský.",
+        "large": "Velké",
+        "normal": "Normální"
+      },
+      "title": "Velikost písma"
     },
-    "lineHeight": {
-      "title": "Výška čáry",
-      "desc": "Prostor mezi řádky",
-      "levels": {
-        "normal": "Normální",
-        "relaxed": "Uvolněno",
-        "loose": "Uvolnit"
-      }
+    "keyboardNavigation": {
+      "desc": "Zpřístupnit klávesnici všech prvků",
+      "focusOrder": "Pořadí logického zaměření",
+      "focusVisible": "Viditelné zaměření",
+      "noKeyboardTraps": "Žádné pasti na klávesy",
+      "tabIndex": "[cs] Tab Index",
+      "title": "Name"
+    },
+    "keyboardShortcuts": {
+      "desc": "Zobrazit a naučit se zkratky",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: Snížit font",
+        "increaseFont": "Ctrl + +: Zvyšte font",
+        "openLanguage": "Alt + L: Otevřené jazyky",
+        "openSettings": "Alt + S: Otevřít nastavení",
+        "resetFont": "[cs] Ctrl + 0: Reset font",
+        "skipToContent": "Alt + 1: Přeskočit na obsah",
+        "skipToNav": "Alt + 2: Přeskočit na navigaci",
+        "skipToSearch": "Alt + 3: Přeskočit k vyhledávání",
+        "toggleContrast": "Alt + C: Přepnout kontrast",
+        "toggleMenu": "Alt + M: Přepnout menu",
+        "toggleMotion": "Alt + R: Přepnout snížení pohybu",
+        "toggleSimple": "Alt + P: Přepnout jednoduchý režim",
+        "toggleTheme": "Alt + T: Přepnout téma"
+      },
+      "showHelp": "Zobrazit nápovědu",
+      "title": "Name"
+    },
+    "language": {
+      "desc": "Vybrat jazyk rozhraní",
+      "title": "Name"
     },
     "letterSpacing": {
-      "title": "Psací prostor",
       "desc": "Prostor mezi písmeny",
       "levels": {
         "normal": "Normální",
         "wide": "Široký",
         "wider": "Větší"
-      }
+      },
+      "title": "Psací prostor"
     },
-    "contrast": {
-      "title": "Contrast",
-      "desc": "Režim kontrastu barev",
-      "modes": {
+    "lineHeight": {
+      "desc": "Prostor mezi řádky",
+      "levels": {
+        "loose": "Uvolnit",
         "normal": "Normální",
-        "high": "Vysoká",
-        "maximum": "Maximální",
-        "inverted": "Převrácené"
-      }
-    },
-    "accessibilityMode": {
-      "title": "Režim přístupnosti",
-      "desc": "Povolit všechny funkce přístupnosti",
-      "enabled": "Povoleno",
-      "disabled": "Zakázáno"
-    },
-    "reduceMotion": {
-      "title": "Snižte pohyb",
-      "desc": "Zastavit nepodstatné animace",
-      "respectSystem": "Nastavení systému respektu"
-    },
-    "readingMode": {
-      "title": "Name",
-      "desc": "Optimalizovaná písma a barvy pro rozšířené čtení",
-      "sepia": "Sepia (papír)",
-      "dark": "Tmavé",
-      "light": "Světlo"
-    },
-    "simpleMode": {
-      "title": "Zjednodušený režim",
-      "desc": "Zjednodušené rozhraní s menším rozptýlením"
-    },
-    "keyboardShortcuts": {
-      "title": "Name",
-      "desc": "Zobrazit a naučit se zkratky",
-      "showHelp": "Zobrazit nápovědu",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Přeskočit na obsah",
-        "skipToNav": "Alt + 2: Přeskočit na navigaci",
-        "skipToSearch": "Alt + 3: Přeskočit k vyhledávání",
-        "toggleMenu": "Alt + M: Přepnout menu",
-        "toggleTheme": "Alt + T: Přepnout téma",
-        "openSettings": "Alt + S: Otevřít nastavení",
-        "openLanguage": "Alt + L: Otevřené jazyky",
-        "increaseFont": "Ctrl + +: Zvyšte font",
-        "decreaseFont": "Ctrl + -: Snížit font",
-        "resetFont": "Ctrl + 0: Reset font",
-        "toggleContrast": "Alt + C: Přepnout kontrast",
-        "toggleMotion": "Alt + R: Přepnout snížení pohybu",
-        "toggleSimple": "Alt + P: Přepnout jednoduchý režim"
-      }
-    },
-    "screenReader": {
-      "title": "Name",
-      "desc": "Zlepšit kompatibilitu s NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Oznámení o stavu",
-      "liveRegions": "Živé regiony",
-      "labels": "Štítky",
-      "descriptions": "Popis"
-    },
-    "keyboardNavigation": {
-      "title": "Name",
-      "desc": "Zpřístupnit klávesnici všech prvků",
-      "focusVisible": "Viditelné zaměření",
-      "focusOrder": "Pořadí logického zaměření",
-      "noKeyboardTraps": "Žádné pasti na klávesy",
-      "tabIndex": "Tab Index"
-    },
-    "captions": {
-      "title": "& Přepisy",
-      "desc": "Podporovat titulky pro audio / video obsah",
-      "enabled": "Povoleno",
-      "languages": "Jazyky titulků",
-      "transcripts": "Úplné přepisy"
-    },
-    "colorBlind": {
-      "title": "Barevná podpora pro nevidomé",
-      "desc": "Barevně-slepá bezpečná barevná schémata",
-      "protanopia": "Protanopia (červená)",
-      "deuteranopia": "Deuteranopia (zelená)",
-      "tritanopia": "Tritanopia (modrá)",
-      "achromatopsia": "Achromatopsie (B / W)"
-    },
-    "dyslexia": {
-      "title": "Podpora dyslexie",
-      "desc": "Písma a nástroje pro dyslexii",
-      "font": "Písmo Dyslexie",
-      "ruler": "Reading Ruler",
-      "spacing": "Vylepšený prostor",
-      "highlight": "Zvýraznění čáry"
+        "relaxed": "Uvolněno"
+      },
+      "title": "Výška čáry"
     },
     "persistence": {
-      "title": "Uložit hodnoty",
-      "desc": "Uložit lokální nastavení přístupnosti",
       "autoSave": "Automaticky uložit",
-      "sync": "Name"
+      "desc": "Uložit lokální nastavení přístupnosti",
+      "sync": "Name",
+      "title": "Uložit hodnoty"
+    },
+    "readingMode": {
+      "dark": "Tmavé",
+      "desc": "Optimalizovaná písma a barvy pro rozšířené čtení",
+      "light": "Světlo",
+      "sepia": "Sepia (papír)",
+      "title": "Name"
+    },
+    "reduceMotion": {
+      "desc": "Zastavit nepodstatné animace",
+      "respectSystem": "Nastavení systému respektu",
+      "title": "Snižte pohyb"
     },
     "reset": {
-      "title": "Name",
-      "desc": "Obnovit všechna nastavení přístupnosti pro závady",
+      "button": "Obnovit",
       "confirm": "Potvrdit obnovení",
-      "button": "Obnovit"
-    }
-  },
-  "_meta": {
-    "language": "cs",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Obnovit všechna nastavení přístupnosti pro závady",
+      "title": "Name"
+    },
+    "screenReader": {
+      "announcements": "Oznámení o stavu",
+      "desc": "Zlepšit kompatibilitu s NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Popis",
+      "labels": "Štítky",
+      "liveRegions": "Živé regiony",
+      "title": "Name"
+    },
+    "simpleMode": {
+      "desc": "Zjednodušené rozhraní s menším rozptýlením",
+      "title": "Zjednodušený režim"
+    },
+    "subtitle": "Možnosti pro snadnější využití stránek pro každého",
+    "title": "Dostupnost"
   }
 }

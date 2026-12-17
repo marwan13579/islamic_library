@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "المكتبة الإسلامية — نور الهدى وبوابة النور",
-  "short_name": "المكتبة",
+  "name": "المكتبة الإسلامية | Islamic Library",
+  "short_name": "المكتبة الإسلامية",
   "description": "مصحف، أذكار، مواقيت صلاة، زكاة، دروس فقهية على منهج سلف الأمة، وأدوات إسلامية — يعمل بدون إنترنت.",
   "lang": "ar",
   "dir": "rtl",
@@ -13,7 +13,14 @@
   "background_color": "#F6EFDF",
   "theme_color": "#0b3d2c",
   "categories": ["education", "lifestyle", "books", "utilities"],
-  "prefer_related_applications": false,
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "android",
+      "id": "com.sakina.launcher",
+      "url": "./sakina-launcher.apk"
+    }
+  ],
   "periodicsync": { "min_interval": "2h" },
   "icons": [
     { "src": "./icons/favicon-16.png", "sizes": "16x16", "type": "image/png" },

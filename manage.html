@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script src="storage-fallback.js"></script>
+<script src="i18n-boot.js" defer></script>
+<link rel="stylesheet" href="engage.css">
+<script src="engage.js" defer></script>
+<script src="notify-boot.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إدارة تجربتي الإسلامية — المكتبة الإسلامية</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="tools.css">
+<script src="noor-companion.js" defer></script>
+<style>
+  :root{
+    --paper:#F6EFDF; --paper-2:#EFE5CF; --ink:#13322C; --ink-soft:#3D5B53;
+    --gold:#9C7420; --gold-soft:#C9A24B; --line:rgba(19,50,44,.14); --card:#FFFAF0; --green:#2F6B4F; --green-soft:#DCEAE0;
+    box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  }
+  :root:not([data-theme="light"]){ @media (prefers-color-scheme: dark){
+    --paper:#0C201C; --paper-2:#102A25; --ink:#EFE3C9; --ink-soft:#A9BDB4;
+    --gold:#D3AE62; --gold-soft:#8C6F2E; --line:rgba(239,227,201,.16); --card:#122E28; --green:#5FA787; --green-soft:#173A30;
+  }}
+  :root[data-theme="dark"]{
+    --paper:#0C201C; --paper-2:#102A25; --ink:#EFE3C9; --ink-soft:#A9BDB4;
+    --gold:#D3AE62; --gold-soft:#8C6F2E; --line:rgba(239,227,201,.16); --card:#122E28; --green:#5FA787; --green-soft:#173A30;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Cairo",system-ui,sans-serif;line-height:1.7}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px 80px}
+  header{text-align:center;padding:36px 16px 18px;border-bottom:1px solid var(--line)}
+  header h1{font-family:"Amiri",serif;font-size:clamp(2rem,7vw,2.8rem);margin:0}
+  header p{color:var(--ink-soft);font-size:.88rem;max-width:44ch;margin:.4rem auto 0}
+  nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);background:var(--paper);border-bottom:1px solid var(--line);
+    display:flex;gap:4px;overflow-x:auto;padding:8px 12px;z-index:5;scrollbar-width:none}
+  nav.tabs::-webkit-scrollbar{display:none}
+  .tab{font-family:"Cairo";font-weight:600;font-size:.85rem;background:none;border:0;color:var(--ink-soft);
+    padding:9px 15px;border-radius:999px;cursor:pointer;white-space:nowrap}
+  .tab[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+  section[hidden]{display:none}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:16px 0}
+  .card h2{font-family:"Amiri",serif;font-size:1.15rem;margin:0 0 12px;color:var(--gold)}
+  .card p{font-size:.85rem;color:var(--ink-soft);margin:0 0 14px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+  .chip{font-family:"Cairo";font-weight:600;font-size:.82rem;background:var(--paper-2);border:1px solid var(--line);
+    color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .switch{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .switch:last-child{border-bottom:0}
+  .switch label{font-size:.9rem;color:var(--ink);cursor:pointer;flex:1}
+  .switch small{color:var(--ink-soft);font-size:.78rem}
+  input[type="checkbox"]{width:20px;height:20px;accent-color:var(--gold)}
+  select,input[type="text"]{padding:10px 12px;border-radius:10px;border:1px solid var(--line);
+    background:var(--paper);color:var(--ink);font-family:"Cairo";font-size:.9rem;flex:1;min-width:140px}
+  .btn{font-family:"Cairo";font-weight:700;background:var(--ink);color:var(--paper);border:0;
+    padding:10px 20px;border-radius:999px;cursor:pointer;font-size:.88rem}
+  .btn.gold{background:var(--gold);color:#2b1e05}
+  .btn.outline{background:transparent;border:1px solid var(--line);color:var(--ink)}
+  .btn.danger{background:var(--green-soft);color:#1a3a2e}
+  .btn:disabled{opacity:.6;cursor:not-allowed}
+  .note{font-size:.8rem;color:var(--ink-soft);background:var(--paper-2);border-radius:10px;padding:12px 14px;margin:12px 0}
+  .status-ok{color:var(--green);font-weight:700;font-size:.85rem}
+  .status-warn{color:#b45309;font-weight:700;font-size:.85rem}
+  .status-off{color:var(--ink-soft);font-weight:700;font-size:.85rem}
+  .devid{font-family:monospace;font-size:.75rem;background:var(--paper-2);padding:6px 10px;border-radius:8px;color:var(--ink-soft);word-break:break-all}
+  .fileinput{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-size:.85rem}
+  footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);text-align:center;font-size:.85rem;color:var(--ink-soft)}
+  .hidden{display:none}
+  .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--paper);
+    padding:12px 20px;border-radius:10px;font-size:.88rem;opacity:0;transition:opacity .3s;z-index:50;pointer-events:none}
+  .toast.show{opacity:1}
+</style>
+<style>
+html{-webkit-text-size-adjust:100%} *{-webkit-tap-highlight-color:transparent}
+button,a,[role="button"],input[type="button"],input[type="submit"]{touch-action:manipulation}
+input,select,textarea{font-size:16px!important}
+button,.tab,.chip,.btn,.setbtn,.sortbtn{min-height:38px}
+@media (min-width:600px){ input,select,textarea{font-size:.92rem!important} }
+@media (min-width:900px){ .wrap{padding-left:32px;padding-right:32px} body{font-size:1.02rem} }
+</style>
+</head>
+<body>
+<header>
+  <a class="btn outline back-link" href="index.html" style="margin-bottom:12px;display:inline-block;text-decoration:none">← المكتبة الإسلامية</a>
+  <h1>⚙️ إدارة تجربتي الإسلامية</h1>
+  <p>إعداداتك تطبق على الموقع وتطبيق سكينة معًا عند تفعيل المزامنة. بياناتك تبقى على جهازك ولا تُsend إلى أي طرف ثالث.</p>
+</header>
+
+<div class="wrap">
+  <nav class="tabs" id="manageTabs" aria-label="أقسام الإدارة">
+    <button class="tab" aria-selected="true" data-section="general">العامة والمظهر</button>
+    <button class="tab" data-section="prayer">مواقيت الصلاة</button>
+    <button class="tab" data-section="azkar">الأذكار والورد</button>
+    <button class="tab" data-section="sync">المزامنة والأجهزة</button>
+    <button class="tab" data-section="about">عن التطبيق</button>
+  </nav>
+
+  <!-- section: general -->
+  <section id="sec-general">
+    <div class="card">
+      <h2>المظهر واللغة</h2>
+      <div class="switch">
+        <div>        <label for="toggleTheme">الوضع الليلي</label><small>ت 적용ه على الموقع والتطبيق</small></div>
+        <input type="checkbox" id="toggleTheme">
+      </div>
+      <div class="row">
+        <span style="font-size:.9rem;color:var(--ink-soft);flex-shrink:0">اللغة:</span>
+        <select id="selectLang" aria-label="اللغة">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="ur">اردو</option>
+          <option value="id">Bahasa Indonesia</option>
+          <option value="tr">Türkçe</option>
+        </select>
+      </div>
+      <p class="note">تغيير اللغة يُطبق على الواجهات التي تدعمه في المشروعين.</p>
+    </div>
+
+    <div class="card">
+      <h2>المفضلة</h2>
+      <div class="row" style="justify-content:space-between;align-items:center">
+        <span style="flex:1">عدد العناصر المفضّلة المحفوظة محليًا</span>
+        <span id="favCount" class="status-off">—</span>
+      </div>
+      <div class="row">
+        <button class="btn gold" id="btnExportFav">تصدير المفضلة (JSON)</button>
+        <button class="btn" id="btnImportFav">استيراد المفضلة</button>
+        <input type="file" id="fileImportFav" accept=".json,application/json" class="hidden">
+      </div>
+      <p class="note">يمكن استيراد نفس الملف في تطبيق سكينة لنقل المفضلة بين الجهازين.</p>
+    </div>
+  </section>
+
+  <!-- section: prayer -->
+  <section id="sec-prayer" hidden>
+    <div class="card">
+      <h2>إعدادات الصلاة</h2>
+      <div class="row">
+        <span style="font-size:.9rem;color:var(--ink-soft);flex-shrink:0">المدينة:</span>
+        <select id="selectCity">
+          <option value="cairo">القاهرة</option>
+          <option value="makkah">مكة المكرمة</option>
+          <option value="madinah">المدينة المنورة</option>
+          <option value="riyadh">الرياض</option>
+          <option value="dubai">دبي</option>
+          <option value="amman">عمّان</option>
+          <option value="jerusalem">القدس</option>
+          <option value="baghdad">بغداد</option>
+          <option value="khartoum">الخرطوم</option>
+          <option value="tunis">تونس</option>
+          <option value="algiers">الجزائر</option>
+          <option value="istanbul">إسطنبول</option>
+          <option value="jakarta">جاكرتا</option>
+          <option value="london">لندن</option>
+        </select>
+      </div>
+      <div class="row">
+        <span style="font-size:.9rem;color:var(--ink-soft);flex-shrink:0">طريقة الحساب:</span>
+        <select id="selectMethod">
+          <option value="egypt">الهيئة المصرية العامة للمساحة</option>
+          <option value="mwl">رابطة العالم الإسلامي</option>
+          <option value="ummq">أم القرى</option>
+          <option value="isna">أمريكا الشمالية ISNA</option>
+        </select>
+      </div>
+      <div class="switch">
+        <div><label>إشعارات الصلاة</label><small>تنبيه عند دخول وقت كل صلاة</small></div>
+        <input type="checkbox" id="togglePrayerNotif" checked>
+      </div>
+      <div class="switch">
+        <div><label>تشغيل صوت الأذان</label><small>يفعّل فقط في تطبيق سكينة</small></div>
+        <input type="checkbox" id="toggleAdhanSound" checked>
+      </div>
+      <div class="row">
+        <span style="font-size:.9rem;color:var(--ink-soft);flex-shrink:0">تنبيه قبل الأذان (دقائق):</span>
+        <select id="selectPreAdhan">
+          <option value="0">بدون</option>
+          <option value="5">5 دقائق</option>
+          <option value="10">10 دقائق</option>
+          <option value="15">15 دقيقة</option>
+        </select>
+      </div>
+      <p class="note">تُشارَك إعدادات المدينة والطريقة والإشعارات مع تطبيق سكينة عند تفعيل المزامنة.</p>
+    </div>
+  </section>
+
+  <!-- section: azkar -->
+  <section id="sec-azkar" hidden>
+    <div class="card">
+      <h2>الأذكار والورد اليومي</h2>
+      <div class="switch">
+        <div><label>تذكير بأذكار الصباح والمساء</label><small>بعد الفجر بـ 20 دقيقة، وبعد العصر بـ 20 دقيقة</small></div>
+        <input type="checkbox" id="toggleAzkarReminder" checked>
+      </div>
+      <div class="row">
+        <span style="font-size:.9rem;color:var(--ink-soft);flex-shrink:0">هدف الورد اليومي (آيات):</span>
+        <input type="number" id="wardTarget" value="1" min="1" style="width:80px">
+      </div>
+      <p class="note">تقدم الورد والأذكار يُحفظ محليًا ويُمزامن مع التطبيق عند تفعيل المزامنة.</p>
+    </div>
+  </section>
+
+  <!-- section: sync -->
+  <section id="sec-sync" hidden>
+    <div class="card">
+      <h2>مزامنة البيانات</h2>
+      <div class="switch">
+        <div><label>تفعيل المزامنة بين الموقع والتطبيق</label><small>اختياري — لا يتطلب حسابًا ولا بريدًا إلكترونيًا</small></div>
+        <input type="checkbox" id="toggleSync">
+      </div>
+      <div class="row" style="justify-content:space-between">
+        <span>حالة المزامنة:</span>
+        <span id="syncStatus" class="status-off">غير مفعّلة</span>
+      </div>
+      <div class="row" style="justify-content:space-between">
+        <span>آخر مزامنة ناجحة:</span>
+        <span id="lastSyncAt" class="status-off">—</span>
+      </div>
+      <div class="row">
+        <button class="btn gold" id="btnSyncNow">مزامنة الآن</button>
+        <button class="btn" id="btnExportAll">تصدير جميع البيانات (نسخة احتياطية)</button>
+        <button class="btn" id="btnImportAll">استعادة من نسخة احتياطية</button>
+        <input type="file" id="fileImportAll" accept=".json,application/json" class="hidden">
+      </div>
+      <div class="row" style="margin-top:10px">
+        <span style="font-size:.8rem;color:var(--ink-soft);flex-shrink:0">معرف الجهاز:</span>
+        <span class="devid" id="deviceId">—</span>
+      </div>
+      <p class="note">لا تُرسل أي بيانات شخصية. المزامنة تُنقل فقط الإعدادات والمفضلة وتقدم القراءة بين الجهاز والموقع.</p>
+    </div>
+  </section>
+
+  <!-- section: about -->
+  <section id="sec-about" hidden>
+    <div class="card">
+      <h2>عن تطبيق سكينة (الإسلامي لانشر)</h2>
+      <p>تطبيق سكينة هو بوابة الوصول السريع للخدمات الإسلامية من هاتفك. يعمل كشاشة رئيسية للهاتف ويحتوي على المصحف، الأذكار، مواقيت الصلاة، القبلة، الإذاعات، والتقويم الهجري.</p>
+      <div class="row">
+        <a class="btn gold" id="btnDownloadApp">تحميل تطبيق سكينة (APK)</a>
+        <button class="btn" id="btnOpenApp">افتح في التطبيق إذا كان مثبتًا</button>
+      </div>
+      <p class="note">إذا لم يكن التطبيق مثبتًا، سيُفتح رابط التحميل. بعد التثبيت، اجعله الشاشة الرئيسية الافتراضية من إعدادات الهاتف.</p>
+    </div>
+
+    <div class="card">
+      <h2>خصوصية البيانات</h2>
+      <ul style="font-size:.85rem;color:var(--ink-soft);margin:0;padding-right:20px;line-height:1.8">
+        <li>جميع بياناتك تُحفظ على جهازك فقط (localStorage).</li>
+        <li>المزامنة اختيارية وتُستخدم HTTPS فقط عند تفعيلها.</li>
+        <li>لا يُطلب بريد إلكتروني ولا كلمة مرور ولا أي هوية شخصية.</li>
+        <li>لا تُرسل الموقع الجغرافي إلا بموافقتك الصريحة ولحساب مواقيت الصلاة فقط.</li>
+        <li>يمكنك حذف جميع البيانات من خلال مسح بيانات المتصفح أو استخدام خيار الاستعادة.</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<div class="toast" id="manageToast" role="status" aria-live="polite"></div>
+
+<footer>اللهم اجعل هذا العمل خالصًا لوجهك، وانفع به كل من يقرأه وينشره — آمين</footer>
+
+<script type="module">
+  import { read, write, KEYS } from './src/lib/storage.js';
+  import {
+    readSharedConfig, writeSharedConfig, applySharedConfigToSite, collectSharedConfigFromSite,
+    getDeviceId, SCHEMA_VERSION,
+  } from './src/lib/shared-config.js';
+  import {
+    setSyncEndpoint, setSyncEnabled, isSyncEnabled, sync, previewSharedData,
+    importSyncFile, exportSyncFile,
+  } from './src/lib/sync.js';
+  import { shareContentLink } from './src/lib/deep-links.js';
+  import {
+    shareDhikr, shareDua, shareBookOrArticle, sharePrayerTimes,
+    shareQibla, shareHijri,
+  } from './src/lib/share-integration.js';
+  import { brandedTitle } from './src/lib/brand.js';
+
+  const $ = (id) => document.getElementById(id);
+  document.title = brandedTitle('إدارة تجربة المكتبة الإسلامية');
+  window.IslamicLibraryShare = {
+    dhikr: shareDhikr,
+    dua: shareDua,
+    bookOrArticle: shareBookOrArticle,
+    prayerTimes: sharePrayerTimes,
+    qibla: shareQibla,
+    hijri: shareHijri,
+  };
+
+  /* --- حالة المزامنة --- */
+  setSyncEnabled(readSharedConfig().syncEnabled === true);
+  setSyncEndpoint('/api/sync');
+
+  /* --- تحميل الإعدادات الحالية --- */
+  function load() {
+    const cfg = readSharedConfig();
+    $('toggleTheme').checked = cfg.theme === 'dark' || cfg.darkMode;
+    $('selectLang').value = cfg.language || 'ar';
+    $('selectCity').value = cfg.prayerCity || 'cairo';
+    $('selectMethod').value = cfg.prayerMethod || 'egypt';
+    $('togglePrayerNotif').checked = cfg.notificationsEnabled !== false;
+    $('toggleAdhanSound').checked = cfg.adhanSound !== false;
+    $('selectPreAdhan').value = String(cfg.notifBefore || 0);
+    $('toggleAzkarReminder').checked = cfg.azkarReminders !== false;
+    $('wardTarget').value = '';
+    $('toggleSync').checked = isSyncEnabled();
+    $('deviceId').textContent = getDeviceId();
+    $('syncStatus').textContent = isSyncEnabled() ? 'مفعّلة (اختيارية)' : 'غير مفعّلة';
+    $('syncStatus').className = isSyncEnabled() ? 'status-ok' : 'status-off';
+    const ls = read(KEYS.quranWard, null);
+    if (ls) $('wardTarget').value = ls.target || 1;
+    $('lastSyncAt').textContent = cfg.lastSyncAt ? new Date(cfg.lastSyncAt).toLocaleString('ar-SA') : '—';
+    $('lastSyncAt').className = cfg.lastSyncAt ? 'status-ok' : 'status-off';
+
+    const favs = read(KEYS.bookmarks, {});
+    const qf = read(KEYS.quranBookmarks, []);
+    $('favCount').textContent = `${Object.keys(favs).length + qf.length} عنصر`;
+  }
+
+  /* --- aplicação --- */
+  function apply() {
+    const cfg = {
+      schemaVersion: SCHEMA_VERSION,
+      deviceId: getDeviceId(),
+      theme: $('toggleTheme').checked ? 'dark' : 'light',
+      language: $('selectLang').value,
+      prayerCity: $('selectCity').value,
+      prayerMethod: $('selectMethod').value,
+      notificationsEnabled: $('togglePrayerNotif').checked,
+      notifBefore: Number($('selectPreAdhan').value),
+      azkarReminders: $('toggleAzkarReminder').checked,
+      adhanSound: $('toggleAdhanSound').checked,
+      hijriOffset: 0,
+      darkMode: $('toggleTheme').checked,
+      fontSize: 18,
+      lastSyncAt: readSharedConfig().lastSyncAt,
+      updatedAt: Date.now(),
+    };
+    writeSharedConfig(cfg);
+    applySharedConfigToSite(cfg);
+    write(KEYS.quranWard, { target: Number($('wardTarget').value) || 1, done: 0 });
+    showToast('تم حفظ الإعدادات');
+  }
+
+  /* --- تنقل الأقسام --- */
+  const tabs = $('manageTabs').querySelectorAll('.tab');
+  const sections = document.querySelectorAll('section[id^="sec-"]');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
+      tab.setAttribute('aria-selected', 'true');
+      sections.forEach(s => s.hidden = true);
+      const id = 'sec-' + tab.dataset.section;
+      $(id).hidden = false;
+    });
+  });
+
+  /* --- أزرار الحفظ --- */
+  $('toggleTheme').addEventListener('change', apply);
+  $('selectLang').addEventListener('change', apply);
+  $('selectCity').addEventListener('change', apply);
+  $('selectMethod').addEventListener('change', apply);
+  $('togglePrayerNotif').addEventListener('change', apply);
+  $('toggleAdhanSound').addEventListener('change', apply);
+  $('selectPreAdhan').addEventListener('change', apply);
+  $('toggleAzkarReminder').addEventListener('change', apply);
+  $('wardTarget').addEventListener('change', apply);
+
+  /* --- المزامنة --- */
+  $('toggleSync').addEventListener('change', (e) => {
+    setSyncEnabled(e.target.checked);
+    $('syncStatus').textContent = e.target.checked ? 'مفعّلة (اختيارية)' : 'غير مفعّلة';
+    $('syncStatus').className = e.target.checked ? 'status-ok' : 'status-off';
+    if (e.target.checked) syncNow();
+  });
+
+  async function syncNow() {
+    const btn = $('btnSyncNow');
+    const old = btn.textContent;
+    btn.textContent = 'جارٍ المزامنة…';
+    btn.disabled = true;
+    try {
+      const res = await sync();
+      if (res.ok) {
+        load();
+        showToast(res.downloaded > 0 ? `تم المزامنة — تم استلام ${res.downloaded} تحديث` : 'المزامنة مكتملة — البيانات محدثة');
+      } else {
+        showToast(res.reason || 'تعذّر المزامنة — تأكد من اتصالك بالإنترنت');
+      }
+    } catch (err) {
+      showToast('تعذّر المزامنة');
+    } finally {
+      btn.textContent = old;
+      btn.disabled = false;
+    }
+  }
+  $('btnSyncNow').addEventListener('click', syncNow);
+
+  /* --- تصدير واستيراد --- */
+  $('btnExportAll').addEventListener('click', () => {
+    const json = exportSyncFile();
+    const blob = new Blob([json], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `islamic-experience-backup-${new Date().toISOString().slice(0,10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast('تم تصدير النسخة الاحتياطية');
+  });
+
+  $('btnImportAll').addEventListener('click', () => $('fileImportAll').click());
+  $('fileImportAll').addEventListener('change', async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const text = await file.text();
+    const res = importSyncFile(text);
+    if (res.ok) {
+      load();
+      applySharedConfigToSite(readSharedConfig());
+      showToast(`تم الاستيراد — ${res.applied.length} عنصر`);
+    } else {
+      showToast('الملف غير صالح للاستيراد');
+    }
+  });
+
+  $('btnExportFav').addEventListener('click', () => {
+    const data = { bookmarks: read(KEYS.bookmarks, {}), quranBookmarks: read(KEYS.quranBookmarks, []) };
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `favorites-backup-${new Date().toISOString().slice(0,10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+
+  $('btnImportFav').addEventListener('click', () => $('fileImportFav').click());
+  $('fileImportFav').addEventListener('change', async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const text = await file.text();
+    try {
+      const data = JSON.parse(text);
+      if (data.bookmarks) write(KEYS.bookmarks, data.bookmarks);
+      if (data.quranBookmarks) write(KEYS.quranBookmarks, data.quranBookmarks);
+      load();
+      showToast('تم استيراد المفضلة');
+    } catch {
+      showToast('الملف غير صالح');
+    }
+  });
+
+  /* --- رابط التطبيق --- */
+  const apkUrl = './sakina-launcher.apk';
+  $('btnDownloadApp').href = apkUrl;
+  $('btnOpenApp').addEventListener('click', () => {
+    // محاولة فتح الرابط في التطبيق عبر intent، مع fallback للموقع
+    location.href = 'intent://islamic-library-green.vercel.app/#Intent;scheme=https;package=com.sakina.launcher;S.browser_fallback_url=https://islamic-library-green.vercel.app/manage.html;end';
+  });
+
+  function showToast(msg) {
+    const t = $('manageToast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2500);
+  }
+
+  load();
+</script>
+</body>
+</html>

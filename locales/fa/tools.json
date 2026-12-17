@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "ابزار و ماشین آلات",
-    "subtitle": "ماشین آلات حقوقی، ابزار روزانه و منابع آموزشی",
-    "categories": {
-      "calc": "ماشین آلات",
-      "learn": "یادگیری یادگیری",
-      "dhikr": "Dhikr",
-      "quran": "قرآن",
-      "stories": "داستان های Stories",
-      "utils": "خدمات"
-    },
-    "actions": {
-      "open": "Open Open",
-      "use": "استفاده از",
-      "calculate": "Calculate",
-      "start": "شروع کار",
-      "continue": "ادامه ادامه ادامه",
-      "reset": "تنظیم مجدد",
-      "save": "Save Save",
-      "export": "صادرات صادرات",
-      "import": "واردات واردات",
-      "share": "Share Share",
-      "download": "Download",
-      "print": "Print"
-    },
-    "favorites": "محبوب ترین",
-    "addToFavorites": "اضافه کردن به محبوب",
-    "removeFromFavorites": "حذف از مورد علاقه",
-    "notes": "یادداشت ها",
-    "addNote": "Add Note",
-    "recentlyUsed": "به تازگی استفاده شده",
-    "defaultSort": "پیش فرض",
-    "zakat": {
-      "name": "ماشین آلات",
-      "desc": "زکات و Nisab خود را به طور خودکار محاسبه کنید",
-      "goldPrice": "قیمت طلا در هر گرم (21K)",
-      "cash": "Cash Cash",
-      "gold": "طلا و نقره",
-      "trade": "کالاهای تجاری",
-      "debtsOwed": "بدهی هایی که به شما داده شده",
-      "debtsOwe": "بدهی های شما Owe",
-      "nisab": "Nisab",
-      "zakatDue": "زکریا به دلیل",
-      "calculate": "Calculate",
-      "result": "نتیجه",
-      "fitr": "دانلود زیرنویس فارسی فیلم Zachat Al-Fitr",
-      "persons": "تعداد افراد",
-      "amountPerPerson": "مبلغ هر شخص",
-      "total": "مجموع"
-    },
-    "mawarith": {
-      "name": "Inheritance Calculator",
-      "desc": "اشتراک گذاری در موارد مشترک",
-      "estate": "ارزش املاک",
-      "wives": "همسران",
-      "sons": "پسران",
-      "daughters": "دختران",
-      "father": "پدر",
-      "mother": "مادر مادر",
-      "grandfather": "پدربزرگ پدربزرگ",
-      "grandmother": "مادربزرگ",
-      "brothers": "برادران",
-      "sisters": "خواهران",
-      "paternalUncles": "عموهای میهنی",
-      "maternalUncles": "عموهای ماتریال",
-      "calculate": "Calculate",
-      "shares": "سهام",
-      "details": "جزئیات جزئیات"
-    },
-    "qibla": {
-      "name": "راهنمایی Qibla",
-      "desc": "شکل Qibla از موقعیت مکانی شما، Compass Live اصلاح شده در شمال مغناطیسی",
-      "angle": "زاویه",
-      "direction": "جهت هدایت",
-      "compass": "Compass Compass",
-      "liveCompass": "Live Compass",
-      "calibrate": "کالیبر",
-      "accuracy": "دقت دقیق"
-    },
-    "prayerTimes": {
-      "name": "نماز",
-      "desc": "هشدار به Isha، شمارش معکوس، روش های محاسباتی چندگانه و Madhabs"
-    },
-    "hijri": {
-      "name": "تقویم Hijri",
-      "desc": "Hijri ↔ Gregorian Conversion، Events و Fasting"
-    },
-    "qada": {
-      "name": "دانلود آهنگ Missed Fasts",
-      "desc": "دانلود آهنگ Missed Days and Track Them Up"
-    },
-    "hajj": {
-      "name": "راهنمای حج و تهران",
-      "desc": "گام های تکراری و نکات عملی"
-    },
-    "mustajab": {
-      "name": "پاسخ دادن به زمان نماز",
-      "desc": "زمانی که Dua پاسخ داده می شود و Khatm Dua"
-    },
-    "asma": {
-      "name": "نام خدا",
-      "desc": "99 نام با معانی"
-    },
-    "munasabat": {
-      "name": "Occasion Dhikr",
-      "desc": "سفر، بیماری، استرس، خانه، غذا"
-    },
-    "ramadan": {
-      "name": "تقویم رمضان",
-      "desc": "Daily Dua و Tasks، Last 10 Night و Eid"
-    },
-    "anbiya": {
-      "name": "داستان های پیامبر",
-      "desc": "25 پیامبر با داستان ها و درس هایشان"
-    },
-    "seerah": {
-      "name": "زندگی نامه پیامبر",
-      "desc": "زمان زندگی پیامبر (ص)"
-    },
-    "ibadat": {
-      "name": "راهنمای هدایت",
-      "desc": "وودو، نماز و سنت، روزه، و زکریا"
-    },
-    "salah": {
-      "name": "آموزش نماز",
-      "desc": "راهنمای گام به گام برای کودکان و مسلمانان جدید"
-    },
-    "kidsAdab": {
-      "name": "داستان های کودکان Manners",
-      "desc": "هفت داستان کوتاه درباره اخلاق زیبا"
-    },
-    "voiceAzkar": {
-      "name": "ضبط صدای خود را با Dhikr",
-      "desc": "ضبط شخصی برای صدای شما به یاد آوردن خدا"
-    },
-    "tadabbur": {
-      "name": "Tadabbur Journal",
-      "desc": "آیات قرآن را بخوانید"
-    },
-    "wird": {
-      "name": "دانلود آهنگ Daily Reading",
-      "desc": "پیگیری صفحات روزانه قرآن"
-    },
-    "tasbeeh": {
-      "name": "گروه Tasbih",
-      "desc": "• مخالفت جداگانه برای هر فرد در جمع"
-    },
-    "noorCompanion": {
-      "name": "بازیگران نور",
-      "desc": "ایمان به شما یادآوری می کند"
-    },
-    "cardMaker": {
-      "name": "دانلود بازی Daawa Card Maker",
-      "desc": "هر گونه نشانه، کتاب یا کتاب را به یک کارت تصویر مشترک تبدیل کنید."
-    },
-    "groupKhatma": {
-      "name": "گروه Khatma",
-      "desc": "توزیع قطعات در میان شرکت کنندگان و پیگیری Completion"
-    },
-    "sitesDir": {
-      "name": "سایت های اسلامی",
-      "desc": "18 سایت مرجع با توضیح بخش"
-    },
-    "reciters": {
-      "name": "Reciters، Recitation و Radio",
-      "desc": "158پس از آنها، رادیو زنده، کامل از راه دور"
-    },
-    "islamicVideos": {
-      "name": "کتابخانه ویدئو اسلامی",
-      "desc": "کانال های YouTube تایید شده توسط سن، زبان، Field"
-    },
-    "quiz": {
-      "name": "Quizzes",
-      "desc": "5820 سوال در Tafsir, Faff, Aqidah, با اصلاح فوری"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "پنج نماز در شهر، هشدار و Adhan Sound در زمان نماز"
-    },
-    "noor": {
-      "name": "نور القاعده - برنامه درسی آموزشی",
-      "desc": "18 بخش: شکل های برنامه درسی و Salaf، درس ها، Seerah، پیامبران، نام ها، Dhikr، Quizzes و گواهینامه ها، کودکان Corner"
-    },
-    "noorApp": {
-      "name": "پورتال نور - App",
-      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zachat, Cards - Works Offline"
-    },
-    "quizBank": {
-      "name": "آزمون ها و گواهینامه ها",
-      "desc": "سه نوع پرسش، چالش هفتگی، گواهی نامه تکمیل"
-    },
-    "noorapp": {
-      "name": "دروازه نور – App",
-      "desc": "Mushaf، adhkar، زمان دعا، رادیو، zakat و کارت - به صورت آفلاین کار می کند"
-    },
-    "quizbank": {
-      "name": "آزمون ها و گواهینامه ها",
-      "desc": "بانک پرسش در سه نوع، یک چالش هفتگی و گواهینامه های تکمیل بر روی بوم"
-    },
-    "groupkhatma": {
-      "name": "گروه Khatmah",
-      "desc": "توزیع قطعات در میان شرکت کنندگان و پیگیری پیشرفت و تعهد"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "هر گونه آیه ای را به نام قرآن یا حدیثی به یک کارت تصویری قابل دانلود تبدیل کنید."
-    },
-    "quranfull": {
-      "name": "قرآن مقدس",
-      "desc": "کامل Mushaf - بخش ها، جستجو، ارجاع، ترجمه و tafsir"
-    },
-    "dailysystem": {
-      "name": "نظام زندگی مسلمانان",
-      "desc": "روز شما به نماز، نماز، نماز و قرآن در هر نماز"
-    },
-    "adhkar": {
-      "name": "Adhkar",
-      "desc": "12 بخش: صبح، شب، خواب، پس از نماز، ودو، دور و بیشتر"
-    },
-    "dhikrkit": {
-      "name": "نور Dhikr",
-      "desc": "Adhkar، du'as و روایات در یک مکان، با یک تازبه و یک لینک مشترک"
-    },
-    "mushaf": {
-      "name": "My Mushaf",
-      "desc": "ترجمه کامل قرآن"
-    },
-    "hadithcol": {
-      "name": "بازی The Nobletale",
-      "desc": "انتخاب از شش کتاب، مستند با راویان و کلاس"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'in Al-Nawawi",
-      "desc": "42 روایت جمع آوری شده با توضیح مختصر"
-    },
-    "kidsadab": {
-      "name": "داستان های Adab برای کودکان",
-      "desc": "هفت داستان کوتاه درباره اخلاق خوب"
-    },
-    "gtasbeeh": {
-      "name": "گروه Tasbeeh",
-      "desc": "یک شمارنده جداگانه برای هر فرد در گردهمایی"
-    },
-    "noorcompanion": {
-      "name": "بازیگران نور",
-      "desc": "یادآوری ایمان آرام که پیکربندی می کنید: فاصله، نوع محتوا و حالت آرام"
-    },
-    "visiting": {
-      "name": "بازدید و کاندوم",
-      "desc": "بازدید از بیمار، همدردی و تبریک"
-    },
-    "voiceazkar": {
-      "name": "دانلود آهنگ Your Adhkar",
-      "desc": "ضبط صدای شخصی در حالی که شما به یاد خدا"
-    },
-    "prayertimes": {
-      "name": "نماز",
-      "desc": "هشدار به Isha، شمارش معکوس، روش های محاسباتی متعدد و مدارس"
-    },
-    "sitesdir": {
-      "name": "سایت های اسلامی",
-      "desc": "18 سایت مرجع با توضیح بخش های هر سایت"
-    },
-    "libfatwa": {
-      "name": "Fatwas",
-      "desc": "چربی مستند در عبادت، معاملات، تقلب و آداب و رسوم طبقه بندی شده است."
-    },
-    "libtafsir": {
-      "name": "دانلود زیرنویس فارسی فیلم Tafsir Al-Muyassar",
-      "desc": "هر آیه ای از قرآن با معنای آن، 114 سوره"
-    },
-    "libsiraj": {
-      "name": "امام حسین علیه السّلام",
-      "desc": "معنی کلمات نادر قرآن - 6111 اصطلاح در 114 سوره با متن آیه و جستجوی کلمه"
-    },
-    "libhisn": {
-      "name": "ملکه مسلمان",
-      "desc": "صبح، شب، خواب و غذا adhkar - 132 فصل با صدا"
-    },
-    "libkhutbah": {
-      "name": "Khutbahs",
-      "desc": "Khutbahs و درس در aqeedah، تصفیه و اخلاق"
-    },
-    "libtarikh": {
-      "name": "تاریخ اسلامی",
-      "desc": "حوادث از حزب الله تا پایان دولت عثمانی"
-    },
-    "islamicvideos": {
-      "name": "کتابخانه ویدئو اسلامی",
-      "desc": "یاد بگیرید، تماشا و سود - کانال های YouTube مستند شده توسط سن، زبان و زمینه طبقه بندی شده"
-    },
-    "libquiz": {
-      "name": "Quizzes",
-      "desc": "5820 پرسش در قرآن و روایات، با اصلاح فوری"
-    },
-    "b0": {
-      "name": "دانلود رایگان بازی Britney Speartail",
-      "desc": "انتقال صوتی – فایل خود را در Drive"
-    },
-    "b1": {
-      "name": "دانلود زیرنویس فارسی فیلم The Glory",
-      "desc": "دانلود زیرنویس فارسی فیلم Ben Kathir – Your file on Drive"
-    },
-    "b2": {
-      "name": "بایگانی برچسب ها: مسعود علیزاده",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b3": {
-      "name": "دانلود زیرنویس فارسی فیلم AAIL",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b4": {
-      "name": "دانلود موسیقی متن بازی The Punch",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b5": {
-      "name": "دانلود موسیقی متن بازی The Punch",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b6": {
-      "name": "دانلود زیرنویس فارسی بازی The Punch",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b7": {
-      "name": "دانلود موسیقی متن بازی The Punch",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b8": {
-      "name": "دانلود بازی Britney Punch",
-      "desc": "بایگانی برچسب ها: Your file on Drive"
-    },
-    "b9": {
-      "name": "دانلود زیرنویس فارسی",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b10": {
-      "name": "دانلود موسیقی متن فیلم Britney Punch",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b11": {
-      "name": "دانلود رایگان بازی اکشن بازی Punch Punch",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b12": {
-      "name": "دانلود زیرنویس فارسی بازی Britney Punch",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b13": {
-      "name": "دانلود موسیقی متن فیلم Britney Spearlight",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b14": {
-      "name": "دانلود بازی موبایل Britney Punch",
-      "desc": "عبدالعلی زایددان - فایل خود را بر روی درایو"
-    },
-    "b15": {
-      "name": "دانلود بازی موبایل Britney Crush",
-      "desc": "راهنمای شما برای درک و بازتاب در قرآن"
-    },
-    "b16": {
-      "name": "دانلود زیرنویس فارسی فیلم The Glory",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b17": {
-      "name": "دانلود زیرنویس فارسی بازی کامپیوتر",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b18": {
-      "name": "دانلود زیرنویس فارسی فیلم Britney Spear",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b19": {
-      "name": "دانلود زیرنویس فارسی فیلم The Punch Punch",
-      "desc": "دکتر مصطفی محمود - فایل خود را بر روی درایو"
-    },
-    "b20": {
-      "name": "دانلود رایگان بازی کامپیوتر بازی کامپیوتر",
-      "desc": "فایل خود را بر روی Drive"
-    },
-    "b21": {
-      "name": "دانلود رایگان بازی کامپیوتر Leave-tail ε",
-      "desc": "آنها دوره تاریخ را تغییر دادند - فایل خود را در Drive"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "[fa] Calculate",
+      "continue": "ادامه ادامه ادامه",
+      "download": "[fa] Download",
+      "export": "صادرات صادرات",
+      "import": "واردات واردات",
+      "open": "Open Open",
+      "print": "[fa] Print",
+      "reset": "تنظیم مجدد",
+      "save": "Save Save",
+      "share": "Share Share",
+      "start": "شروع کار",
+      "use": "استفاده از"
+    },
+    "addNote": "[fa] Add Note",
+    "addToFavorites": "اضافه کردن به محبوب",
+    "adhkar": {
+      "desc": "12 بخش: صبح، شب، خواب، پس از نماز، ودو، دور و بیشتر",
+      "name": "Adhkar"
+    },
+    "anbiya": {
+      "desc": "25 پیامبر با داستان ها و درس هایشان",
+      "name": "داستان های پیامبر"
+    },
+    "arbaeen": {
+      "desc": "42 روایت جمع آوری شده با توضیح مختصر",
+      "name": "Al-Arba'in Al-Nawawi"
+    },
+    "asma": {
+      "desc": "99 نام با معانی",
+      "name": "نام خدا"
+    },
+    "athan": {
+      "desc": "پنج نماز در شهر، هشدار و Adhan Sound در زمان نماز",
+      "name": "[fa] Adhan Times"
+    },
+    "b0": {
+      "desc": "انتقال صوتی – فایل خود را در Drive",
+      "name": "دانلود رایگان بازی Britney Speartail"
+    },
+    "b1": {
+      "desc": "دانلود زیرنویس فارسی فیلم Ben Kathir – Your file on Drive",
+      "name": "دانلود زیرنویس فارسی فیلم The Glory"
+    },
+    "b10": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود موسیقی متن فیلم Britney Punch"
+    },
+    "b11": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود رایگان بازی اکشن بازی Punch Punch"
+    },
+    "b12": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود زیرنویس فارسی بازی Britney Punch"
+    },
+    "b13": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود موسیقی متن فیلم Britney Spearlight"
+    },
+    "b14": {
+      "desc": "عبدالعلی زایددان - فایل خود را بر روی درایو",
+      "name": "دانلود بازی موبایل Britney Punch"
+    },
+    "b15": {
+      "desc": "راهنمای شما برای درک و بازتاب در قرآن",
+      "name": "دانلود بازی موبایل Britney Crush"
+    },
+    "b16": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود زیرنویس فارسی فیلم The Glory"
+    },
+    "b17": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود زیرنویس فارسی بازی کامپیوتر"
+    },
+    "b18": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود زیرنویس فارسی فیلم Britney Spear"
+    },
+    "b19": {
+      "desc": "دکتر مصطفی محمود - فایل خود را بر روی درایو",
+      "name": "دانلود زیرنویس فارسی فیلم The Punch Punch"
+    },
+    "b2": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "بایگانی برچسب ها: مسعود علیزاده"
+    },
+    "b20": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود رایگان بازی کامپیوتر بازی کامپیوتر"
+    },
+    "b21": {
+      "desc": "آنها دوره تاریخ را تغییر دادند - فایل خود را در Drive",
+      "name": "دانلود رایگان بازی کامپیوتر Leave-tail ε"
+    },
+    "b3": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود زیرنویس فارسی فیلم AAIL"
+    },
+    "b4": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود موسیقی متن بازی The Punch"
+    },
+    "b5": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود موسیقی متن بازی The Punch"
+    },
+    "b6": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود زیرنویس فارسی بازی The Punch"
+    },
+    "b7": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود موسیقی متن بازی The Punch"
+    },
+    "b8": {
+      "desc": "بایگانی برچسب ها: Your file on Drive",
+      "name": "دانلود بازی Britney Punch"
+    },
+    "b9": {
+      "desc": "فایل خود را بر روی Drive",
+      "name": "دانلود زیرنویس فارسی"
+    },
+    "cardMaker": {
+      "desc": "هر گونه نشانه، کتاب یا کتاب را به یک کارت تصویر مشترک تبدیل کنید.",
+      "name": "دانلود بازی Daawa Card Maker"
+    },
+    "cardmaker": {
+      "desc": "هر گونه آیه ای را به نام قرآن یا حدیثی به یک کارت تصویری قابل دانلود تبدیل کنید.",
+      "name": "[fa] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "ماشین آلات",
+      "dhikr": "[fa] Dhikr",
+      "learn": "یادگیری یادگیری",
+      "quran": "قرآن",
+      "stories": "داستان های Stories",
+      "utils": "خدمات"
+    },
+    "dailysystem": {
+      "desc": "روز شما به نماز، نماز، نماز و قرآن در هر نماز",
+      "name": "نظام زندگی مسلمانان"
+    },
+    "defaultSort": "پیش فرض",
+    "dhikrkit": {
+      "desc": "Adhkar، du'as و روایات در یک مکان، با یک تازبه و یک لینک مشترک",
+      "name": "نور Dhikr"
+    },
+    "favorites": "محبوب ترین",
+    "groupKhatma": {
+      "desc": "توزیع قطعات در میان شرکت کنندگان و پیگیری Completion",
+      "name": "گروه Khatma"
+    },
+    "groupkhatma": {
+      "desc": "توزیع قطعات در میان شرکت کنندگان و پیگیری پیشرفت و تعهد",
+      "name": "گروه Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "یک شمارنده جداگانه برای هر فرد در گردهمایی",
+      "name": "گروه Tasbeeh"
+    },
+    "hadithcol": {
+      "desc": "انتخاب از شش کتاب، مستند با راویان و کلاس",
+      "name": "بازی The Nobletale"
+    },
+    "hajj": {
+      "desc": "گام های تکراری و نکات عملی",
+      "name": "راهنمای حج و تهران"
+    },
+    "hijri": {
+      "desc": "Hijri ↔ Gregorian Conversion، Events و Fasting",
+      "name": "تقویم Hijri"
+    },
+    "ibadat": {
+      "desc": "وودو، نماز و سنت، روزه، و زکریا",
+      "name": "راهنمای هدایت"
+    },
+    "islamicVideos": {
+      "desc": "کانال های YouTube تایید شده توسط سن، زبان، Field",
+      "name": "کتابخانه ویدئو اسلامی"
+    },
+    "islamicvideos": {
+      "desc": "یاد بگیرید، تماشا و سود - کانال های YouTube مستند شده توسط سن، زبان و زمینه طبقه بندی شده",
+      "name": "کتابخانه ویدئو اسلامی"
+    },
+    "kidsAdab": {
+      "desc": "هفت داستان کوتاه درباره اخلاق زیبا",
+      "name": "داستان های کودکان Manners"
+    },
+    "kidsadab": {
+      "desc": "هفت داستان کوتاه درباره اخلاق خوب",
+      "name": "داستان های Adab برای کودکان"
+    },
+    "libfatwa": {
+      "desc": "چربی مستند در عبادت، معاملات، تقلب و آداب و رسوم طبقه بندی شده است.",
+      "name": "[fa] Fatwas"
+    },
+    "libhisn": {
+      "desc": "صبح، شب، خواب و غذا adhkar - 132 فصل با صدا",
+      "name": "ملکه مسلمان"
+    },
+    "libkhutbah": {
+      "desc": "Khutbahs و درس در aqeedah، تصفیه و اخلاق",
+      "name": "[fa] Khutbahs"
+    },
+    "libquiz": {
+      "desc": "5820 پرسش در قرآن و روایات، با اصلاح فوری",
+      "name": "[fa] Quizzes"
+    },
+    "libsiraj": {
+      "desc": "معنی کلمات نادر قرآن - 6111 اصطلاح در 114 سوره با متن آیه و جستجوی کلمه",
+      "name": "امام حسین علیه السّلام"
+    },
+    "libtafsir": {
+      "desc": "هر آیه ای از قرآن با معنای آن، 114 سوره",
+      "name": "دانلود زیرنویس فارسی فیلم Tafsir Al-Muyassar"
+    },
+    "libtarikh": {
+      "desc": "حوادث از حزب الله تا پایان دولت عثمانی",
+      "name": "تاریخ اسلامی"
+    },
+    "mawarith": {
+      "brothers": "برادران",
+      "calculate": "[fa] Calculate",
+      "daughters": "دختران",
+      "desc": "اشتراک گذاری در موارد مشترک",
+      "details": "جزئیات جزئیات",
+      "estate": "ارزش املاک",
+      "father": "پدر",
+      "grandfather": "پدربزرگ پدربزرگ",
+      "grandmother": "مادربزرگ",
+      "maternalUncles": "عموهای ماتریال",
+      "mother": "مادر مادر",
+      "name": "[fa] Inheritance Calculator",
+      "paternalUncles": "عموهای میهنی",
+      "shares": "سهام",
+      "sisters": "خواهران",
+      "sons": "پسران",
+      "wives": "همسران"
+    },
+    "munasabat": {
+      "desc": "سفر، بیماری، استرس، خانه، غذا",
+      "name": "[fa] Occasion Dhikr"
+    },
+    "mushaf": {
+      "desc": "ترجمه کامل قرآن",
+      "name": "[fa] My Mushaf"
+    },
+    "mustajab": {
+      "desc": "زمانی که Dua پاسخ داده می شود و Khatm Dua",
+      "name": "پاسخ دادن به زمان نماز"
+    },
+    "noor": {
+      "desc": "18 بخش: شکل های برنامه درسی و Salaf، درس ها، Seerah، پیامبران، نام ها، Dhikr، Quizzes و گواهینامه ها، کودکان Corner",
+      "name": "نور القاعده - برنامه درسی آموزشی"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zachat, Cards - Works Offline",
+      "name": "پورتال نور - App"
+    },
+    "noorCompanion": {
+      "desc": "ایمان به شما یادآوری می کند",
+      "name": "بازیگران نور"
+    },
+    "noorapp": {
+      "desc": "Mushaf، adhkar، زمان دعا، رادیو، zakat و کارت - به صورت آفلاین کار می کند",
+      "name": "دروازه نور – App"
+    },
+    "noorcompanion": {
+      "desc": "یادآوری ایمان آرام که پیکربندی می کنید: فاصله، نوع محتوا و حالت آرام",
+      "name": "بازیگران نور"
+    },
+    "notes": "یادداشت ها",
+    "prayerTimes": {
+      "desc": "هشدار به Isha، شمارش معکوس، روش های محاسباتی چندگانه و Madhabs",
+      "name": "نماز"
+    },
+    "prayertimes": {
+      "desc": "هشدار به Isha، شمارش معکوس، روش های محاسباتی متعدد و مدارس",
+      "name": "نماز"
+    },
+    "qada": {
+      "desc": "دانلود آهنگ Missed Days and Track Them Up",
+      "name": "دانلود آهنگ Missed Fasts"
+    },
+    "qibla": {
+      "accuracy": "دقت دقیق",
+      "angle": "زاویه",
+      "calibrate": "کالیبر",
+      "compass": "Compass Compass",
+      "desc": "شکل Qibla از موقعیت مکانی شما، Compass Live اصلاح شده در شمال مغناطیسی",
+      "direction": "جهت هدایت",
+      "liveCompass": "[fa] Live Compass",
+      "name": "راهنمایی Qibla"
+    },
+    "quiz": {
+      "desc": "5820 سوال در Tafsir, Faff, Aqidah, با اصلاح فوری",
+      "name": "[fa] Quizzes"
+    },
+    "quizBank": {
+      "desc": "سه نوع پرسش، چالش هفتگی، گواهی نامه تکمیل",
+      "name": "آزمون ها و گواهینامه ها"
+    },
+    "quizbank": {
+      "desc": "بانک پرسش در سه نوع، یک چالش هفتگی و گواهینامه های تکمیل بر روی بوم",
+      "name": "آزمون ها و گواهینامه ها"
+    },
+    "quranfull": {
+      "desc": "کامل Mushaf - بخش ها، جستجو، ارجاع، ترجمه و tafsir",
+      "name": "قرآن مقدس"
+    },
+    "ramadan": {
+      "desc": "Daily Dua و Tasks، Last 10 Night و Eid",
+      "name": "تقویم رمضان"
+    },
+    "recentlyUsed": "به تازگی استفاده شده",
+    "reciters": {
+      "desc": "158پس از آنها، رادیو زنده، کامل از راه دور",
+      "name": "Reciters، Recitation و Radio"
+    },
+    "removeFromFavorites": "حذف از مورد علاقه",
+    "salah": {
+      "desc": "راهنمای گام به گام برای کودکان و مسلمانان جدید",
+      "name": "آموزش نماز"
+    },
+    "seerah": {
+      "desc": "زمان زندگی پیامبر (ص)",
+      "name": "زندگی نامه پیامبر"
+    },
+    "sitesDir": {
+      "desc": "18 سایت مرجع با توضیح بخش",
+      "name": "سایت های اسلامی"
+    },
+    "sitesdir": {
+      "desc": "18 سایت مرجع با توضیح بخش های هر سایت",
+      "name": "سایت های اسلامی"
+    },
+    "subtitle": "ماشین آلات حقوقی، ابزار روزانه و منابع آموزشی",
+    "tadabbur": {
+      "desc": "آیات قرآن را بخوانید",
+      "name": "[fa] Tadabbur Journal"
+    },
+    "tasbeeh": {
+      "desc": "• مخالفت جداگانه برای هر فرد در جمع",
+      "name": "گروه Tasbih"
+    },
+    "title": "ابزار و ماشین آلات",
+    "visiting": {
+      "desc": "بازدید از بیمار، همدردی و تبریک",
+      "name": "بازدید و کاندوم"
+    },
+    "voiceAzkar": {
+      "desc": "ضبط شخصی برای صدای شما به یاد آوردن خدا",
+      "name": "ضبط صدای خود را با Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "ضبط صدای شخصی در حالی که شما به یاد خدا",
+      "name": "دانلود آهنگ Your Adhkar"
+    },
+    "wird": {
+      "desc": "پیگیری صفحات روزانه قرآن",
+      "name": "دانلود آهنگ Daily Reading"
+    },
+    "zakat": {
+      "amountPerPerson": "مبلغ هر شخص",
+      "calculate": "[fa] Calculate",
+      "cash": "Cash Cash",
+      "debtsOwe": "بدهی های شما Owe",
+      "debtsOwed": "بدهی هایی که به شما داده شده",
+      "desc": "زکات و Nisab خود را به طور خودکار محاسبه کنید",
+      "fitr": "دانلود زیرنویس فارسی فیلم Zachat Al-Fitr",
+      "gold": "طلا و نقره",
+      "goldPrice": "قیمت طلا در هر گرم (21K)",
+      "name": "ماشین آلات",
+      "nisab": "[fa] Nisab",
+      "persons": "تعداد افراد",
+      "result": "نتیجه",
+      "total": "مجموع",
+      "trade": "کالاهای تجاری",
+      "zakatDue": "زکریا به دلیل"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

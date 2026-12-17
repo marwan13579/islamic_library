@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "nl",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Toegankelijkheid",
-    "subtitle": "Opties om de site makkelijker te gebruiken voor iedereen",
-    "language": {
-      "title": "Taal",
-      "desc": "Kies interfacetaal"
+    "accessibilityMode": {
+      "desc": "Alle toegankelijkheidskenmerken inschakelen",
+      "disabled": "Uitgeschakeld",
+      "enabled": "Ingeschakeld",
+      "title": "Bereikbaarheidsmodus"
+    },
+    "captions": {
+      "desc": "Ondersteuningstitels voor audio/video-inhoud",
+      "enabled": "Ingeschakeld",
+      "languages": "Bijschrift Talen",
+      "title": "Vertaling:",
+      "transcripts": "Volledige Transcripts"
+    },
+    "colorBlind": {
+      "achromatopsia": "[nl] Achromatopsia (B/W)",
+      "desc": "Kleurblinde veilige kleurenschema's",
+      "deuteranopia": "Deuteranopia (groen)",
+      "protanopia": "Protanopie (rood)",
+      "title": "Kleurblind ondersteuning",
+      "tritanopia": "Tritanopie (blauw)"
+    },
+    "contrast": {
+      "desc": "Kleurcontrastmodi",
+      "modes": {
+        "high": "Hoog",
+        "inverted": "Omgekeerd",
+        "maximum": "[nl] Maximum",
+        "normal": "Normaal"
+      },
+      "title": "Contrast"
+    },
+    "dyslexia": {
+      "desc": "Lettertypen en gereedschappen voor dyslexie",
+      "font": "Dyslexie Lettertype",
+      "highlight": "Lijn markeren",
+      "ruler": "Leider lezen",
+      "spacing": "Verbeterde afstand",
+      "title": "Dyslexie Ondersteuning"
     },
     "fontSize": {
-      "title": "Lettergrootte",
       "desc": "Lettergrootte aanpassen",
       "levels": {
-        "normal": "Normaal",
-        "large": "Groot",
         "extraLarge": "Extra groot",
-        "huge": "Groot"
-      }
+        "huge": "Groot",
+        "large": "Groot",
+        "normal": "Normaal"
+      },
+      "title": "Lettergrootte"
     },
-    "lineHeight": {
-      "title": "Lijnhoogte",
-      "desc": "Ruimte tussen lijnen",
-      "levels": {
-        "normal": "Normaal",
-        "relaxed": "Ontspannen",
-        "loose": "Los"
-      }
+    "keyboardNavigation": {
+      "desc": "Alle elementen toetsenbord toegankelijk maken",
+      "focusOrder": "Logische focusvolgorde",
+      "focusVisible": "Zichtbare focus",
+      "noKeyboardTraps": "Geen toetsenbordtraps",
+      "tabIndex": "[nl] Tab Index",
+      "title": "Toetsenbordnavigatie"
+    },
+    "keyboardShortcuts": {
+      "desc": "Sneltoetsen bekijken en leren",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: Lettertype verkleinen",
+        "increaseFont": "Ctrl + +: Lettertype vergroten",
+        "openLanguage": "Alt + L: Open talen",
+        "openSettings": "Alt + S: Open instellingen",
+        "resetFont": "Ctrl + 0: Lettertype resetten",
+        "skipToContent": "Alt + 1: Ga naar inhoud",
+        "skipToNav": "Alt + 2: Ga naar navigatie",
+        "skipToSearch": "Alt + 3: Ga naar zoeken",
+        "toggleContrast": "Alt + C: Schakel contrast in",
+        "toggleMenu": "Alt + M: menu aan/uit",
+        "toggleMotion": "Alt + R: Schakel de beweging terug",
+        "toggleSimple": "Alt + P: eenvoudige modus aan/uit",
+        "toggleTheme": "Alt + T: Thema aan/uit"
+      },
+      "showHelp": "Hulp tonen",
+      "title": "Sneltoetsen"
+    },
+    "language": {
+      "desc": "Kies interfacetaal",
+      "title": "Taal"
     },
     "letterSpacing": {
-      "title": "Letterafstand",
       "desc": "Ruimte tussen letters",
       "levels": {
         "normal": "Normaal",
         "wide": "Breed",
         "wider": "Breder"
-      }
+      },
+      "title": "Letterafstand"
     },
-    "contrast": {
-      "title": "Contrast",
-      "desc": "Kleurcontrastmodi",
-      "modes": {
+    "lineHeight": {
+      "desc": "Ruimte tussen lijnen",
+      "levels": {
+        "loose": "Los",
         "normal": "Normaal",
-        "high": "Hoog",
-        "maximum": "Maximum",
-        "inverted": "Omgekeerd"
-      }
-    },
-    "accessibilityMode": {
-      "title": "Bereikbaarheidsmodus",
-      "desc": "Alle toegankelijkheidskenmerken inschakelen",
-      "enabled": "Ingeschakeld",
-      "disabled": "Uitgeschakeld"
-    },
-    "reduceMotion": {
-      "title": "Verminder beweging",
-      "desc": "Niet-essentiële animaties stoppen",
-      "respectSystem": "Respectsysteeminstellingen"
-    },
-    "readingMode": {
-      "title": "Leesmodus",
-      "desc": "Geoptimaliseerde lettertypen en kleuren voor uitgebreid lezen",
-      "sepia": "Sepia (Paper)",
-      "dark": "Donker",
-      "light": "Licht"
-    },
-    "simpleMode": {
-      "title": "Eenvoudige modus",
-      "desc": "Vereenvoudigde interface met minder afleiding"
-    },
-    "keyboardShortcuts": {
-      "title": "Sneltoetsen",
-      "desc": "Sneltoetsen bekijken en leren",
-      "showHelp": "Hulp tonen",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Ga naar inhoud",
-        "skipToNav": "Alt + 2: Ga naar navigatie",
-        "skipToSearch": "Alt + 3: Ga naar zoeken",
-        "toggleMenu": "Alt + M: menu aan/uit",
-        "toggleTheme": "Alt + T: Thema aan/uit",
-        "openSettings": "Alt + S: Open instellingen",
-        "openLanguage": "Alt + L: Open talen",
-        "increaseFont": "Ctrl + +: Lettertype vergroten",
-        "decreaseFont": "Ctrl + -: Lettertype verkleinen",
-        "resetFont": "Ctrl + 0: Lettertype resetten",
-        "toggleContrast": "Alt + C: Schakel contrast in",
-        "toggleMotion": "Alt + R: Schakel de beweging terug",
-        "toggleSimple": "Alt + P: eenvoudige modus aan/uit"
-      }
-    },
-    "screenReader": {
-      "title": "Ondersteuning voor schermlezer",
-      "desc": "Verbeter compatibiliteit met NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Statusmeldingen",
-      "liveRegions": "Levende regio's",
-      "labels": "Etiketten",
-      "descriptions": "Omschrijving"
-    },
-    "keyboardNavigation": {
-      "title": "Toetsenbordnavigatie",
-      "desc": "Alle elementen toetsenbord toegankelijk maken",
-      "focusVisible": "Zichtbare focus",
-      "focusOrder": "Logische focusvolgorde",
-      "noKeyboardTraps": "Geen toetsenbordtraps",
-      "tabIndex": "Tab Index"
-    },
-    "captions": {
-      "title": "Vertaling:",
-      "desc": "Ondersteuningstitels voor audio/video-inhoud",
-      "enabled": "Ingeschakeld",
-      "languages": "Bijschrift Talen",
-      "transcripts": "Volledige Transcripts"
-    },
-    "colorBlind": {
-      "title": "Kleurblind ondersteuning",
-      "desc": "Kleurblinde veilige kleurenschema's",
-      "protanopia": "Protanopie (rood)",
-      "deuteranopia": "Deuteranopia (groen)",
-      "tritanopia": "Tritanopie (blauw)",
-      "achromatopsia": "Achromatopsia (B/W)"
-    },
-    "dyslexia": {
-      "title": "Dyslexie Ondersteuning",
-      "desc": "Lettertypen en gereedschappen voor dyslexie",
-      "font": "Dyslexie Lettertype",
-      "ruler": "Leider lezen",
-      "spacing": "Verbeterde afstand",
-      "highlight": "Lijn markeren"
+        "relaxed": "Ontspannen"
+      },
+      "title": "Lijnhoogte"
     },
     "persistence": {
-      "title": "Voorkeuren opslaan",
-      "desc": "Toegankelijkheidsinstellingen lokaal opslaan",
       "autoSave": "Automatisch opslaan",
-      "sync": "Synchroniseren over apparaten"
+      "desc": "Toegankelijkheidsinstellingen lokaal opslaan",
+      "sync": "Synchroniseren over apparaten",
+      "title": "Voorkeuren opslaan"
+    },
+    "readingMode": {
+      "dark": "Donker",
+      "desc": "Geoptimaliseerde lettertypen en kleuren voor uitgebreid lezen",
+      "light": "Licht",
+      "sepia": "[nl] Sepia (Paper)",
+      "title": "Leesmodus"
+    },
+    "reduceMotion": {
+      "desc": "Niet-essentiële animaties stoppen",
+      "respectSystem": "Respectsysteeminstellingen",
+      "title": "Verminder beweging"
     },
     "reset": {
-      "title": "Reset",
-      "desc": "Alle toegankelijkheidsinstellingen terugzetten naar standaardinstellingen",
+      "button": "[nl] Reset",
       "confirm": "Reset bevestigen",
-      "button": "Reset"
-    }
-  },
-  "_meta": {
-    "language": "nl",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Alle toegankelijkheidsinstellingen terugzetten naar standaardinstellingen",
+      "title": "Reset"
+    },
+    "screenReader": {
+      "announcements": "Statusmeldingen",
+      "desc": "Verbeter compatibiliteit met NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Omschrijving",
+      "labels": "Etiketten",
+      "liveRegions": "Levende regio's",
+      "title": "Ondersteuning voor schermlezer"
+    },
+    "simpleMode": {
+      "desc": "Vereenvoudigde interface met minder afleiding",
+      "title": "Eenvoudige modus"
+    },
+    "subtitle": "Opties om de site makkelijker te gebruiken voor iedereen",
+    "title": "Toegankelijkheid"
   }
 }

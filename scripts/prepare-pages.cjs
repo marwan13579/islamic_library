@@ -16,7 +16,7 @@ for (const entry of fs.readdirSync(ROOT, { withFileTypes: true })) {
   }
 }
 
-for (const directory of ["icons", "src", "vendor", "islamic-videos", "locales", "encyclopedia"]) {
+for (const directory of ["icons", "src", "vendor", "islamic-videos", "locales", "encyclopedia", ".well-known"]) {
   const from = path.join(ROOT, directory);
   if (!fs.existsSync(from)) continue;
   fs.cpSync(from, path.join(OUTPUT, directory), { recursive: true });

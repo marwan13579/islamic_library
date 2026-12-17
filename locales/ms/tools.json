@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Alatan & Kalkulator",
-    "subtitle": "Kalkulator Hukum, Alat Harian, dan Sumber Daya Pendidikan",
-    "categories": {
-      "calc": "Kalkulator",
-      "learn": "Belajar",
-      "dhikr": "Dhikr",
-      "quran": "Qur'an",
-      "stories": "Cerita",
-      "utils": "Utilitas"
-    },
-    "actions": {
-      "open": "Open",
-      "use": "Guna",
-      "calculate": "Akal",
-      "start": "Mula",
-      "continue": "Teruskan",
-      "reset": "KAN",
-      "save": "Simpan",
-      "export": "Ekspor",
-      "import": "Import",
-      "share": "Kongsi",
-      "download": "Muaturun",
-      "print": "Cetakan"
-    },
-    "favorites": "Favorit",
-    "addToFavorites": "Tambah ke Kegemaran",
-    "removeFromFavorites": "Hapus dari Kegemaran",
-    "notes": "Nota Peribadi",
-    "addNote": "Tambahkan Nota",
-    "recentlyUsed": "Baru Digunakan",
-    "defaultSort": "Urutan Default",
-    "zakat": {
-      "name": "Kalkulator Zakat Zakat",
-      "desc": "Menghitung Zakat dan Nisab Anda Secara Otomatis",
-      "goldPrice": "Harga Emas Per Gram (21K)",
-      "cash": "Tunai",
-      "gold": "Perak Gold &",
-      "trade": "Perdagangan Barang",
-      "debtsOwed": "Utang - Utang yang Disahkan",
-      "debtsOwe": "Utang Anda Owe",
-      "nisab": "Nisab",
-      "zakatDue": "Zakat Karena",
-      "calculate": "Akal",
-      "result": "Hasil",
-      "fitr": "Zakat al-Fitr",
-      "persons": "Sejumlah Orang",
-      "amountPerPerson": "Jumlah orang hilang per orang",
-      "total": "Total"
-    },
-    "mawarith": {
-      "name": "Kalkulator Warisan",
-      "desc": "Kegembalaan Berbagi dalam Kasus Umum",
-      "estate": "Nilai Estate",
-      "wives": "Istri",
-      "sons": "Sons",
-      "daughters": "Putri",
-      "father": "Bapa",
-      "mother": "Ibu",
-      "grandfather": "Kakek",
-      "grandmother": "Nenek",
-      "brothers": "Saudara",
-      "sisters": "Sisters",
-      "paternalUncles": "Paman - Paman Paternal",
-      "maternalUncles": "Paman - Paman yang Kejam",
-      "calculate": "Akal",
-      "shares": "Kongsi",
-      "details": "Perincian"
-    },
-    "qibla": {
-      "name": "Arah kiblat",
-      "desc": "Sudut Qibla dari Lokasi Anda, Kompas Langsung Membetulkan Deviasi Utara Magnetik",
-      "angle": "Sudut",
-      "direction": "Arah",
-      "compass": "Kompas",
-      "liveCompass": "Kompas Live",
-      "calibrate": "Kalibrasi",
-      "accuracy": "Ketepatan"
-    },
-    "prayerTimes": {
-      "name": "Masa Doa",
-      "desc": "(Inggris) Fajr to Isha, Countdown, Multiple Metode Penghitungan dan Madhab"
-    },
-    "hijri": {
-      "name": "Kalendar Baru",
-      "desc": "Hari Hijri ↔ Gregorian Constitution, Events, and Rekomendasi Puasa"
-    },
-    "qada": {
-      "name": "Penjejak Puasa yang Hilang",
-      "desc": "Catatan yang Rindu Hari dan Trek Membuat Mereka Sampai"
-    },
-    "hajj": {
-      "name": "Panduan Haji Haji & Umrah",
-      "desc": "Langkah Ritual dan Tip yang Praktis"
-    },
-    "mustajab": {
-      "name": "Masa Doa Dijawab",
-      "desc": "Masa - Masa Dua Dijawab, dan Khatm Dua"
-    },
-    "asma": {
-      "name": "Nama-nama Allah",
-      "desc": "Nama 99 Nama yang Maknanya"
-    },
-    "munasabat": {
-      "name": "Kejadian Dhikr",
-      "desc": "Perjalanan, Penyakit, Kesusahan, Rumah, Makanan"
-    },
-    "ramadan": {
-      "name": "Kalender Ramadan",
-      "desc": "Hari Dua dan Tugas, Sepuluh Malam Terakhir dan Idul Fitri"
-    },
-    "anbiya": {
-      "name": "Cerita Nabi-nabi",
-      "desc": "Nabi 25 Nabi dengan Cerita dan Pelajarannya"
-    },
-    "seerah": {
-      "name": "Biografi Nabi Muhammad",
-      "desc": "Garis waktu kehidupan Nabi"
-    },
-    "ibadat": {
-      "name": "Kisah Panduan Ibadat",
-      "desc": "Wudu, Doa Kewajiban & Sunnah, Puasa, dan Zakat"
-    },
-    "salah": {
-      "name": "Belajarlah Doa",
-      "desc": "Panduan Langkah-berdasarkan Langkah Anak-Anak & Muslim Baru"
-    },
-    "kidsAdab": {
-      "name": "Kisah - Kisah Anak - Anak Priangan",
-      "desc": "Tujuh Cerita Pendek tentang Etika yang Indah"
-    },
-    "voiceAzkar": {
-      "name": "Rekam Rekaman Suara Anda dengan Dhikr",
-      "desc": "Perekam Pribadi untuk Suara Anda Mengingat Allah"
-    },
-    "tadabbur": {
-      "name": "Jurnal Tadabbur",
-      "desc": "Tulislah Pandangan Saudara tentang Ayat - Ayat Quran"
-    },
-    "wird": {
-      "name": "Penjejak Pembaca Al Quran Harian",
-      "desc": "Jejaki Halaman Quran Harian Anda"
-    },
-    "tasbeeh": {
-      "name": "Tasbih Kumpulan",
-      "desc": "Penanggulangan yang Berpisah bagi Setiap Orang dalam Mengumpulkan"
-    },
-    "noorCompanion": {
-      "name": "Andika",
-      "desc": "Pengingat Iman yang Lembut yang Saudara Atur"
-    },
-    "cardMaker": {
-      "name": "Pembuat Kartu Dawah",
-      "desc": "Woady Mengubah Ayat - Ayat, Hadith, atau Dhikr menjadi Kartu Gambar yang Dapat Dibagikan"
-    },
-    "groupKhatma": {
-      "name": "Grup Group Khatma",
-      "desc": "Peserta dan Penyempurnaan Trek"
-    },
-    "sitesDir": {
-      "name": "Direktori Situs Islam",
-      "desc": "18 Situs Rujukan dengan Penjelasan Bagian"
-    },
-    "reciters": {
-      "name": "Reciters, Recitation & Radio",
-      "desc": "158 Reciters with Their Surah, Live Radio, Full Surah Download Offline"
-    },
-    "islamicVideos": {
-      "name": "Perpustakaan Video Islam",
-      "desc": "Saluran YouTube Terverifikasi Dikategorikan oleh Usia, Bahasa, Medan"
-    },
-    "quiz": {
-      "name": "Quizzes",
-      "desc": "5820 Pertanyaan dalam Tafsir, Fiqh, Aqidah, Hadith dengan Pembetulan Instan"
-    },
-    "athan": {
-      "name": "Australia",
-      "desc": "Doa Lima Doa di Kota Anda, Waspada dan Doa di Waktu Doa"
-    },
-    "noor": {
-      "name": "Luqman Noor al-Huda — Curriculum Pendidikan",
-      "desc": "18 Bagian: Curriculum & Figur Salaf, Pelajaran, Searah, Nabi, Nama, Dhikr, Sertifikat Quizzes &, Kids Corner"
-    },
-    "noorApp": {
-      "name": "Portal Noor — App",
-      "desc": "Mushaf, Dhikr, Masa Doa, Radio, Zakat, Kartu — Bekerja Luar Talian"
-    },
-    "quizBank": {
-      "name": "Sertifikat Quizzes &",
-      "desc": "Tiga Jenis Pertanyaan, Tantangan Mingguan, Sertifikat Penyempurnaan"
-    },
-    "noorapp": {
-      "name": "Gerbang Gerbang Kota Noor — Aplikasi",
-      "desc": "Mushaf, adhkar, waktu berdoa, radio, zakat dan kartu — bekerja luring"
-    },
-    "quizbank": {
-      "name": "Sertifikat Quizzes &",
-      "desc": "Bank pertanyaan di tiga jenis, tantangan mingguan, dan sertifikat penyelesaian yang digambar di kanvas"
-    },
-    "groupkhatma": {
-      "name": "Grup Group Khatmah",
-      "desc": "Peserta dan trek kemajuan dan dedikasi"
-    },
-    "cardmaker": {
-      "name": "Pembuat Kartu Dua Yea",
-      "desc": "Alih bait, hadits atau dhikr menjadi kartu gambar yang dapat diunduh dan dapat dibagikan"
-    },
-    "quranfull": {
-      "name": "Al-Qur'an suci",
-      "desc": "Complete Mushaf — surah, bagian, pencarian, kutipan, terjemahan dan tashir"
-    },
-    "dailysystem": {
-      "name": "Sistem Kehidupan Muslim",
-      "desc": "Harimu terikat pada doa — doa, dhikr dan Al Quran setiap waktu"
-    },
-    "adhkar": {
-      "name": "Adhkar Komprehensif",
-      "desc": "12 bagian: pagi, malam, tidur, setelah doa, wudu, istighfar dan banyak lagi"
-    },
-    "dhikrkit": {
-      "name": "Nafifi Noor dari Dhikr",
-      "desc": "Adhkar, du'as dan hadiths dalam satu tempat, dengan counter tasbeeh dan link shareable"
-    },
-    "mushaf": {
-      "name": "Mushafku",
-      "desc": "Musnahkan hafalan Quran lengkap Anda"
-    },
-    "hadithcol": {
-      "name": "Noble Hadith",
-      "desc": "Pemilihan dari Six Books, didokumentasikan dengan narator dan grade"
-    },
-    "arbaeen": {
-      "name": "Al-Arba'in al-Nawawi",
-      "desc": "Ke - 42 hadits dikumpulkan dengan penjelasan singkat"
-    },
-    "kidsadab": {
-      "name": "Adab Cerita untuk Anak - Anak",
-      "desc": "Tujuh cerita pendek tentang moral yang baik"
-    },
-    "gtasbeeh": {
-      "name": "Tasbeeh Grup",
-      "desc": "A counter terpisah untuk setiap orang dalam pengumpulan"
-    },
-    "noorcompanion": {
-      "name": "Andika",
-      "desc": "Iman yang tenang mengingatkan Anda mengkonfigurasi: interval, jenis konten dan mode tenang"
-    },
-    "visiting": {
-      "name": "Etiket Kepatuhan Kunjungan & Kepatuhan",
-      "desc": "Mengunjungi orang sakit, mengucapkan selamat dan selamat"
-    },
-    "voiceazkar": {
-      "name": "Catatan Adhkar Anda",
-      "desc": "(yaitu) suara yang lembut sedang kamu mengingat Allah,"
-    },
-    "prayertimes": {
-      "name": "Masa Doa",
-      "desc": "Fajr ke lsha, hitung mundur, metode perhitungan ganda dan sekolah"
-    },
-    "sitesdir": {
-      "name": "Direktori Situs Islam",
-      "desc": "18 situs referensi dengan penjelasan bagian masing-masing situs"
-    },
-    "libfatwa": {
-      "name": "Fatwas",
-      "desc": "Dokumen fatwa terdokumentasi diklasifikasikan dalam ibadah, transaksi, fiqh dan etiket"
-    },
-    "libtafsir": {
-      "name": "Tafsir al-Muyassar",
-      "desc": "(Di antara tiap-tiap ayat Alquran) maksudnya ayat-ayat Alquran (yang mempunyai makna) maksudnya, maksudnya ayat-ayat Alquran ( 114 surah) yakni Alquran."
-    },
-    "libsiraj": {
-      "name": "Arab Saudi",
-      "desc": "Arti kata - kata dalam bahasa Arab yang langka — 6111 istilah dalam 114 surah dengan teks ayat dan pencarian kata"
-    },
-    "libhisn": {
-      "name": "Hisn al-Muslim",
-      "desc": "Pagi, malam, tidur dan makan adhkar — 132 bab dengan audio"
-    },
-    "libkhutbah": {
-      "name": "Khutbah",
-      "desc": "Khutbah dan pelajaran dalam aqeedah, pemurnian dan etika"
-    },
-    "libtarikh": {
-      "name": "Sejarah Islam",
-      "desc": "Peristiwa-peristiwa dari Hijrah Nabi sampai akhir negara Ottoman"
-    },
-    "islamicvideos": {
-      "name": "Perpustakaan Video Islam",
-      "desc": "Belajarlah, perhatikan dan manfaat — dokumentasi saluran YouTube yang diklasifikasikan oleh usia, bahasa dan bidang"
-    },
-    "libquiz": {
-      "name": "Quizzes",
-      "desc": "5820 pertanyaan dalam tafsir, fiqh, aqeedah dan hadits, dengan koreksi instan"
-    },
-    "b0": {
-      "name": "{\\\\cH5bffff}Akan tetapi",
-      "desc": "Audio audio audio kutipan — file Anda sendiri di Drive"
-    },
-    "b1": {
-      "name": "ونناية",
-      "desc": "Ibn Kathir — file Anda sendiri di Drive"
-    },
-    "b2": {
-      "name": "Á القورة فورة",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b3": {
-      "name": "Á ر رئننن",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b4": {
-      "name": "Árائم ال ال",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b5": {
-      "name": "Aku akan pergi.",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b6": {
-      "name": "Á ر رم مح ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b7": {
-      "name": "ر ر ئ ل ل ع ع",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b8": {
-      "name": "الحريق",
-      "desc": "(Safi al-Rahman al-Mubarakpuri — file Anda sendiri di Drive"
-    },
-    "b9": {
-      "name": "ككمة",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b10": {
-      "name": "مملا عع ال ال ال                                                       ال ال    ال  ال  ال     ال ال                                                                                                                                                                               ",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b11": {
-      "name": "100 س و و و ب ب ب ف ف ف ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال ة  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b12": {
-      "name": "الفيير",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b13": {
-      "name": "القيووم الروور 2 — الققيرة البرية",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b14": {
-      "name": "أصووة",
-      "desc": "Abd Abd al-Karim Zaydan — file Anda sendiri di Drive"
-    },
-    "b15": {
-      "name": "{\\\\cH00FFFF\\\\i1\\\\cH00FFFF\\\\i1\\\\i1}Aku harus pergi.",
-      "desc": "Nasihatmu untuk memahami dan merenungkan al-Qur'ân — berkasmu sendiri"
-    },
-    "b16": {
-      "name": "Á فق  ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b17": {
-      "name": "İ موينة المووية",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b18": {
-      "name": "BAHWA BAHWA KAN KANIN BAHWA",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b19": {
-      "name": "Ş فيو الحووة",
-      "desc": "Dr. Mustafa Mahmoud — file Anda sendiri di Drive"
-    },
-    "b20": {
-      "name": "ال ال العععع لخكككككككككككككككككككككككككككككككككك كك كك  كككك كككًًًًًًًًًًًًًًًًًًًًًًً    ً       ًًًًًًًًً ًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًً ال ال الًً ال ال ال ال ال ال.",
-      "desc": "Berkas Anda sendiri di Drive"
-    },
-    "b21": {
-      "name": "م م ا ا ع ع ع ع أ أ أ أ أ أ أ أ  ال  ال  ال أ أ أ  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال م م م م م م م م م م م م م م م م م م م م م م  ال  ال م م  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال",
-      "desc": "Mereka mengubah sejarah — file Anda sendiri di Drive"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Akal",
+      "continue": "Teruskan",
+      "download": "Muaturun",
+      "export": "Ekspor",
+      "import": "[ms] Import",
+      "open": "[ms] Open",
+      "print": "Cetakan",
+      "reset": "KAN",
+      "save": "Simpan",
+      "share": "Kongsi",
+      "start": "Mula",
+      "use": "Guna"
+    },
+    "addNote": "Tambahkan Nota",
+    "addToFavorites": "Tambah ke Kegemaran",
+    "adhkar": {
+      "desc": "12 bagian: pagi, malam, tidur, setelah doa, wudu, istighfar dan banyak lagi",
+      "name": "Adhkar Komprehensif"
+    },
+    "anbiya": {
+      "desc": "Nabi 25 Nabi dengan Cerita dan Pelajarannya",
+      "name": "Cerita Nabi-nabi"
+    },
+    "arbaeen": {
+      "desc": "Ke - 42 hadits dikumpulkan dengan penjelasan singkat",
+      "name": "[ms] Al-Arba'in al-Nawawi"
+    },
+    "asma": {
+      "desc": "Nama 99 Nama yang Maknanya",
+      "name": "Nama-nama Allah"
+    },
+    "athan": {
+      "desc": "Doa Lima Doa di Kota Anda, Waspada dan Doa di Waktu Doa",
+      "name": "Australia"
+    },
+    "b0": {
+      "desc": "Audio audio audio kutipan — file Anda sendiri di Drive",
+      "name": "{\\\\cH5bffff}Akan tetapi"
+    },
+    "b1": {
+      "desc": "Ibn Kathir — file Anda sendiri di Drive",
+      "name": "ونناية"
+    },
+    "b10": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "مملا عع ال ال ال                                                       ال ال    ال  ال  ال     ال ال                                                                                                                                                                               "
+    },
+    "b11": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "100 س و و و ب ب ب ف ف ف ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع ع  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال ة  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال"
+    },
+    "b12": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "الفيير"
+    },
+    "b13": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "القيووم الروور 2 — الققيرة البرية"
+    },
+    "b14": {
+      "desc": "Abd Abd al-Karim Zaydan — file Anda sendiri di Drive",
+      "name": "أصووة"
+    },
+    "b15": {
+      "desc": "Nasihatmu untuk memahami dan merenungkan al-Qur'ân — berkasmu sendiri",
+      "name": "{\\\\cH00FFFF\\\\i1\\\\cH00FFFF\\\\i1\\\\i1}Aku harus pergi."
+    },
+    "b16": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "Á فق  ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال"
+    },
+    "b17": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "İ موينة المووية"
+    },
+    "b18": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "BAHWA BAHWA KAN KANIN BAHWA"
+    },
+    "b19": {
+      "desc": "Dr. Mustafa Mahmoud — file Anda sendiri di Drive",
+      "name": "Ş فيو الحووة"
+    },
+    "b2": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "Á القورة فورة"
+    },
+    "b20": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "ال ال العععع لخكككككككككككككككككككككككككككككككككك كك كك  كككك كككًًًًًًًًًًًًًًًًًًًًًًً    ً       ًًًًًًًًً ًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًًً ال ال الًً ال ال ال ال ال ال."
+    },
+    "b21": {
+      "desc": "Mereka mengubah sejarah — file Anda sendiri di Drive",
+      "name": "م م ا ا ع ع ع ع أ أ أ أ أ أ أ أ  ال  ال  ال أ أ أ  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال م م م م م م م م م م م م م م م م م م م م م م  ال  ال م م  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال  ال"
+    },
+    "b3": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "Á ر رئننن"
+    },
+    "b4": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "Árائم ال ال"
+    },
+    "b5": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "Aku akan pergi."
+    },
+    "b6": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "Á ر رم مح ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال ال"
+    },
+    "b7": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "ر ر ئ ل ل ع ع"
+    },
+    "b8": {
+      "desc": "(Safi al-Rahman al-Mubarakpuri — file Anda sendiri di Drive",
+      "name": "الحريق"
+    },
+    "b9": {
+      "desc": "Berkas Anda sendiri di Drive",
+      "name": "ككمة"
+    },
+    "cardMaker": {
+      "desc": "Woady Mengubah Ayat - Ayat, Hadith, atau Dhikr menjadi Kartu Gambar yang Dapat Dibagikan",
+      "name": "Pembuat Kartu Dawah"
+    },
+    "cardmaker": {
+      "desc": "Alih bait, hadits atau dhikr menjadi kartu gambar yang dapat diunduh dan dapat dibagikan",
+      "name": "Pembuat Kartu Dua Yea"
+    },
+    "categories": {
+      "calc": "Kalkulator",
+      "dhikr": "[ms] Dhikr",
+      "learn": "Belajar",
+      "quran": "Qur'an",
+      "stories": "Cerita",
+      "utils": "Utilitas"
+    },
+    "dailysystem": {
+      "desc": "Harimu terikat pada doa — doa, dhikr dan Al Quran setiap waktu",
+      "name": "Sistem Kehidupan Muslim"
+    },
+    "defaultSort": "Urutan Default",
+    "dhikrkit": {
+      "desc": "Adhkar, du'as dan hadiths dalam satu tempat, dengan counter tasbeeh dan link shareable",
+      "name": "Nafifi Noor dari Dhikr"
+    },
+    "favorites": "Favorit",
+    "groupKhatma": {
+      "desc": "Peserta dan Penyempurnaan Trek",
+      "name": "Grup Group Khatma"
+    },
+    "groupkhatma": {
+      "desc": "Peserta dan trek kemajuan dan dedikasi",
+      "name": "Grup Group Khatmah"
+    },
+    "gtasbeeh": {
+      "desc": "A counter terpisah untuk setiap orang dalam pengumpulan",
+      "name": "Tasbeeh Grup"
+    },
+    "hadithcol": {
+      "desc": "Pemilihan dari Six Books, didokumentasikan dengan narator dan grade",
+      "name": "Noble Hadith"
+    },
+    "hajj": {
+      "desc": "Langkah Ritual dan Tip yang Praktis",
+      "name": "Panduan Haji Haji & Umrah"
+    },
+    "hijri": {
+      "desc": "Hari Hijri ↔ Gregorian Constitution, Events, and Rekomendasi Puasa",
+      "name": "Kalendar Baru"
+    },
+    "ibadat": {
+      "desc": "Wudu, Doa Kewajiban & Sunnah, Puasa, dan Zakat",
+      "name": "Kisah Panduan Ibadat"
+    },
+    "islamicVideos": {
+      "desc": "Saluran YouTube Terverifikasi Dikategorikan oleh Usia, Bahasa, Medan",
+      "name": "Perpustakaan Video Islam"
+    },
+    "islamicvideos": {
+      "desc": "Belajarlah, perhatikan dan manfaat — dokumentasi saluran YouTube yang diklasifikasikan oleh usia, bahasa dan bidang",
+      "name": "Perpustakaan Video Islam"
+    },
+    "kidsAdab": {
+      "desc": "Tujuh Cerita Pendek tentang Etika yang Indah",
+      "name": "Kisah - Kisah Anak - Anak Priangan"
+    },
+    "kidsadab": {
+      "desc": "Tujuh cerita pendek tentang moral yang baik",
+      "name": "Adab Cerita untuk Anak - Anak"
+    },
+    "libfatwa": {
+      "desc": "Dokumen fatwa terdokumentasi diklasifikasikan dalam ibadah, transaksi, fiqh dan etiket",
+      "name": "[ms] Fatwas"
+    },
+    "libhisn": {
+      "desc": "Pagi, malam, tidur dan makan adhkar — 132 bab dengan audio",
+      "name": "[ms] Hisn al-Muslim"
+    },
+    "libkhutbah": {
+      "desc": "Khutbah dan pelajaran dalam aqeedah, pemurnian dan etika",
+      "name": "Khutbah"
+    },
+    "libquiz": {
+      "desc": "5820 pertanyaan dalam tafsir, fiqh, aqeedah dan hadits, dengan koreksi instan",
+      "name": "[ms] Quizzes"
+    },
+    "libsiraj": {
+      "desc": "Arti kata - kata dalam bahasa Arab yang langka — 6111 istilah dalam 114 surah dengan teks ayat dan pencarian kata",
+      "name": "Arab Saudi"
+    },
+    "libtafsir": {
+      "desc": "(Di antara tiap-tiap ayat Alquran) maksudnya ayat-ayat Alquran (yang mempunyai makna) maksudnya, maksudnya ayat-ayat Alquran ( 114 surah) yakni Alquran.",
+      "name": "[ms] Tafsir al-Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Peristiwa-peristiwa dari Hijrah Nabi sampai akhir negara Ottoman",
+      "name": "Sejarah Islam"
+    },
+    "mawarith": {
+      "brothers": "Saudara",
+      "calculate": "Akal",
+      "daughters": "Putri",
+      "desc": "Kegembalaan Berbagi dalam Kasus Umum",
+      "details": "Perincian",
+      "estate": "Nilai Estate",
+      "father": "Bapa",
+      "grandfather": "Kakek",
+      "grandmother": "Nenek",
+      "maternalUncles": "Paman - Paman yang Kejam",
+      "mother": "Ibu",
+      "name": "Kalkulator Warisan",
+      "paternalUncles": "Paman - Paman Paternal",
+      "shares": "Kongsi",
+      "sisters": "[ms] Sisters",
+      "sons": "[ms] Sons",
+      "wives": "Istri"
+    },
+    "munasabat": {
+      "desc": "Perjalanan, Penyakit, Kesusahan, Rumah, Makanan",
+      "name": "Kejadian Dhikr"
+    },
+    "mushaf": {
+      "desc": "Musnahkan hafalan Quran lengkap Anda",
+      "name": "Mushafku"
+    },
+    "mustajab": {
+      "desc": "Masa - Masa Dua Dijawab, dan Khatm Dua",
+      "name": "Masa Doa Dijawab"
+    },
+    "noor": {
+      "desc": "18 Bagian: Curriculum & Figur Salaf, Pelajaran, Searah, Nabi, Nama, Dhikr, Sertifikat Quizzes &, Kids Corner",
+      "name": "Luqman Noor al-Huda — Curriculum Pendidikan"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Masa Doa, Radio, Zakat, Kartu — Bekerja Luar Talian",
+      "name": "Portal Noor — App"
+    },
+    "noorCompanion": {
+      "desc": "Pengingat Iman yang Lembut yang Saudara Atur",
+      "name": "Andika"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, waktu berdoa, radio, zakat dan kartu — bekerja luring",
+      "name": "Gerbang Gerbang Kota Noor — Aplikasi"
+    },
+    "noorcompanion": {
+      "desc": "Iman yang tenang mengingatkan Anda mengkonfigurasi: interval, jenis konten dan mode tenang",
+      "name": "Andika"
+    },
+    "notes": "Nota Peribadi",
+    "prayerTimes": {
+      "desc": "(Inggris) Fajr to Isha, Countdown, Multiple Metode Penghitungan dan Madhab",
+      "name": "Masa Doa"
+    },
+    "prayertimes": {
+      "desc": "Fajr ke lsha, hitung mundur, metode perhitungan ganda dan sekolah",
+      "name": "Masa Doa"
+    },
+    "qada": {
+      "desc": "Catatan yang Rindu Hari dan Trek Membuat Mereka Sampai",
+      "name": "Penjejak Puasa yang Hilang"
+    },
+    "qibla": {
+      "accuracy": "Ketepatan",
+      "angle": "Sudut",
+      "calibrate": "Kalibrasi",
+      "compass": "Kompas",
+      "desc": "Sudut Qibla dari Lokasi Anda, Kompas Langsung Membetulkan Deviasi Utara Magnetik",
+      "direction": "Arah",
+      "liveCompass": "Kompas Live",
+      "name": "Arah kiblat"
+    },
+    "quiz": {
+      "desc": "5820 Pertanyaan dalam Tafsir, Fiqh, Aqidah, Hadith dengan Pembetulan Instan",
+      "name": "[ms] Quizzes"
+    },
+    "quizBank": {
+      "desc": "Tiga Jenis Pertanyaan, Tantangan Mingguan, Sertifikat Penyempurnaan",
+      "name": "Sertifikat Quizzes &"
+    },
+    "quizbank": {
+      "desc": "Bank pertanyaan di tiga jenis, tantangan mingguan, dan sertifikat penyelesaian yang digambar di kanvas",
+      "name": "Sertifikat Quizzes &"
+    },
+    "quranfull": {
+      "desc": "Complete Mushaf — surah, bagian, pencarian, kutipan, terjemahan dan tashir",
+      "name": "Al-Qur'an suci"
+    },
+    "ramadan": {
+      "desc": "Hari Dua dan Tugas, Sepuluh Malam Terakhir dan Idul Fitri",
+      "name": "Kalender Ramadan"
+    },
+    "recentlyUsed": "Baru Digunakan",
+    "reciters": {
+      "desc": "158 Reciters with Their Surah, Live Radio, Full Surah Download Offline",
+      "name": "[ms] Reciters, Recitation & Radio"
+    },
+    "removeFromFavorites": "Hapus dari Kegemaran",
+    "salah": {
+      "desc": "Panduan Langkah-berdasarkan Langkah Anak-Anak & Muslim Baru",
+      "name": "Belajarlah Doa"
+    },
+    "seerah": {
+      "desc": "Garis waktu kehidupan Nabi",
+      "name": "Biografi Nabi Muhammad"
+    },
+    "sitesDir": {
+      "desc": "18 Situs Rujukan dengan Penjelasan Bagian",
+      "name": "Direktori Situs Islam"
+    },
+    "sitesdir": {
+      "desc": "18 situs referensi dengan penjelasan bagian masing-masing situs",
+      "name": "Direktori Situs Islam"
+    },
+    "subtitle": "Kalkulator Hukum, Alat Harian, dan Sumber Daya Pendidikan",
+    "tadabbur": {
+      "desc": "Tulislah Pandangan Saudara tentang Ayat - Ayat Quran",
+      "name": "Jurnal Tadabbur"
+    },
+    "tasbeeh": {
+      "desc": "Penanggulangan yang Berpisah bagi Setiap Orang dalam Mengumpulkan",
+      "name": "Tasbih Kumpulan"
+    },
+    "title": "Alatan & Kalkulator",
+    "visiting": {
+      "desc": "Mengunjungi orang sakit, mengucapkan selamat dan selamat",
+      "name": "Etiket Kepatuhan Kunjungan & Kepatuhan"
+    },
+    "voiceAzkar": {
+      "desc": "Perekam Pribadi untuk Suara Anda Mengingat Allah",
+      "name": "Rekam Rekaman Suara Anda dengan Dhikr"
+    },
+    "voiceazkar": {
+      "desc": "(yaitu) suara yang lembut sedang kamu mengingat Allah,",
+      "name": "Catatan Adhkar Anda"
+    },
+    "wird": {
+      "desc": "Jejaki Halaman Quran Harian Anda",
+      "name": "Penjejak Pembaca Al Quran Harian"
+    },
+    "zakat": {
+      "amountPerPerson": "Jumlah orang hilang per orang",
+      "calculate": "Akal",
+      "cash": "Tunai",
+      "debtsOwe": "Utang Anda Owe",
+      "debtsOwed": "Utang - Utang yang Disahkan",
+      "desc": "Menghitung Zakat dan Nisab Anda Secara Otomatis",
+      "fitr": "[ms] Zakat al-Fitr",
+      "gold": "Perak Gold &",
+      "goldPrice": "Harga Emas Per Gram (21K)",
+      "name": "Kalkulator Zakat Zakat",
+      "nisab": "[ms] Nisab",
+      "persons": "Sejumlah Orang",
+      "result": "Hasil",
+      "total": "[ms] Total",
+      "trade": "Perdagangan Barang",
+      "zakatDue": "Zakat Karena"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

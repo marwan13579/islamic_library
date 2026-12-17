@@ -93,14 +93,9 @@ function detectLocale() {
   const saved = readStorage(STORAGE_KEY, null);
   if (saved && LANG_ROUTES[saved]) return saved;
 
-  const detected = readStorage(BROWSER_KEY, null);
-  if (detected && LANG_ROUTES[detected]) return detected;
-
-  const browser = (navigator.language || navigator.userLanguage || "ar").split("-")[0];
-  const exact = (navigator.language || "").trim();
-  if (LANG_ROUTES[exact]) return exact;
-  if (LANG_ROUTES[browser]) return browser;
-
+  // العربية هي لغة الواجهة الافتراضية للمكتبة الإسلامية عند الزيارة الأولى.
+  // لا تغيّر اختيار المستخدم وفق لغة متصفح غير ظاهرة، ولا يُفاجأ القارئ
+  // بتحويل RTL إلى LTR قبل أن يختار اللغة صراحةً.
   return "ar";
 }
 

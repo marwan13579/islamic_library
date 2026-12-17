@@ -1,387 +1,5 @@
 {
   "tools": {
-    "title": "Szerszámok és számológépek",
-    "subtitle": "Jogi kalkulátorok, napi eszközök és oktatási erőforrások",
-    "categories": {
-      "calc": "Számológépek",
-      "learn": "Tanulás",
-      "dhikr": "Dhikr",
-      "quran": "Koran",
-      "stories": "Történetek",
-      "utils": "Közművek"
-    },
-    "actions": {
-      "open": "Megnyitás",
-      "use": "Felhasználás",
-      "calculate": "Számítás",
-      "start": "Kezdés",
-      "continue": "Folytatás",
-      "reset": "Újra",
-      "save": "Mentés",
-      "export": "Exportálás",
-      "import": "Import",
-      "share": "Megosztás",
-      "download": "Letöltés",
-      "print": "Nyomtatás"
-    },
-    "favorites": "Kedvencek",
-    "addToFavorites": "Hozzáadás a kedvencekhez",
-    "removeFromFavorites": "Eltávolítás a kedvencekből",
-    "notes": "Megjegyzések",
-    "addNote": "Megjegyzés hozzáadása",
-    "recentlyUsed": "Nemrég használt",
-    "defaultSort": "Alapértelmezés",
-    "zakat": {
-      "name": "Zakat kalkulátor",
-      "desc": "A Zakat és a Nisab automatikus kiszámítása",
-      "goldPrice": "Aranyár grammonként (21K)",
-      "cash": "Készpénz",
-      "gold": "Arany és ezüst",
-      "trade": "Kereskedelmi áruk",
-      "debtsOwed": "Dedts Owed to You",
-      "debtsOwe": "Duts You Owe",
-      "nisab": "Nisab",
-      "zakatDue": "Zakat Due",
-      "calculate": "Számítás",
-      "result": "Eredmény",
-      "fitr": "Zakat al- Fitr",
-      "persons": "Személyek száma",
-      "amountPerPerson": "Összeg személyenként",
-      "total": "Összesen"
-    },
-    "mawarith": {
-      "name": "Öröklési számológép",
-      "desc": "Herir Shares in Common Cases",
-      "estate": "Tulajdoni érték",
-      "wives": "Feleség",
-      "sons": "Fiak",
-      "daughters": "Lányok",
-      "father": "Apám.",
-      "mother": "Anya!",
-      "grandfather": "Nagyapa!",
-      "grandmother": "Nagymama",
-      "brothers": "Testvérek.",
-      "sisters": "Nővérek",
-      "paternalUncles": "Apai nagybácsik",
-      "maternalUncles": "Anyai nagybácsik",
-      "calculate": "Számítás",
-      "shares": "Részvények",
-      "details": "Részletek"
-    },
-    "qibla": {
-      "name": "Qibla irány",
-      "desc": "Qibla Angle az Ön elhelyezkedéséből, Élő Compass Javító Mágneses Észak deviáció",
-      "angle": "Szögek",
-      "direction": "Irány",
-      "compass": "Compass",
-      "liveCompass": "Élő átjáró",
-      "calibrate": "Kalibrát",
-      "accuracy": "Pontosság"
-    },
-    "prayerTimes": {
-      "name": "Ima Times",
-      "desc": "Fajr Isha, Countdown, Többszörös számítási módszerek és Madhabs"
-    },
-    "hijri": {
-      "name": "Hidzsri naptár",
-      "desc": "Hijri ↔ Gregorian Conversion, Események és ajánlott böjt"
-    },
-    "qada": {
-      "name": "Kihagyott Apák nyomkövető",
-      "desc": "Rekord Kihagyott napok és a pálya Make Them Up"
-    },
-    "hajj": {
-      "name": "Hajj & Umrah útmutató",
-      "desc": "Rituális lépések és gyakorlati tippek"
-    },
-    "mustajab": {
-      "name": "Válaszolt ima Times",
-      "desc": "Times When Dua is Answered, és Khatm Dua"
-    },
-    "asma": {
-      "name": "Allah neve",
-      "desc": "A 99 Nevek Értelemmel"
-    },
-    "munasabat": {
-      "name": "Alkalmi Dhikr",
-      "desc": "Utazás, Betegség, Vészhelyzet, Otthon, Étel"
-    },
-    "ramadan": {
-      "name": "Ramadan naptár",
-      "desc": "Daily Dua and Tasks, Last Ten Nights and Eid"
-    },
-    "anbiya": {
-      "name": "Próféták történetei",
-      "desc": "25 Próféták történeteikkel és leckéikkel"
-    },
-    "seerah": {
-      "name": "Prófétaéletrajz",
-      "desc": "A Próféta életének időpontja"
-    },
-    "ibadat": {
-      "name": "Imádati útmutató",
-      "desc": "Wudu, imakötelezettségek & Sunnahs, böjt, és Zakat"
-    },
-    "salah": {
-      "name": "Tanulj meg imádkozni",
-      "desc": "Step- by- Step Guide gyerekeknek és új muszlimoknak"
-    },
-    "kidsAdab": {
-      "name": "Gyermek-modoros történetek",
-      "desc": "Hét rövid történet a gyönyörű etikáról"
-    },
-    "voiceAzkar": {
-      "name": "Hangotok rögzítése Dhikr-rel",
-      "desc": "Személyes Recorder a hangod emlékeztető Allah"
-    },
-    "tadabbur": {
-      "name": "Tadabbur Journal",
-      "desc": "Írd meg gondolataidat a Quranic versekre"
-    },
-    "wird": {
-      "name": "Napi Quran olvasó nyomkövető",
-      "desc": "Pálya Your Daily Quran Pages"
-    },
-    "tasbeeh": {
-      "name": "Tasbih csoport",
-      "desc": "Külön számláló minden egyes személy gyűjtése"
-    },
-    "noorCompanion": {
-      "name": "Zajos Társ",
-      "desc": "Gyengéd Faith emlékeztető Beállítása"
-    },
-    "cardMaker": {
-      "name": "Dawah kártya készítő",
-      "desc": "Bármely Verse, Hadith vagy Dhikr alakítása megosztható képkártyává"
-    },
-    "groupKhatma": {
-      "name": "Khatma csoport",
-      "desc": "Részletek elosztása a résztvevők között és a pálya befejezése"
-    },
-    "sitesDir": {
-      "name": "Islamic Sites Directory",
-      "desc": "18 Referenciaoldal magyarázattal"
-    },
-    "reciters": {
-      "name": "Reciters, Recitation & Radio",
-      "desc": "158 Reciters with their surahs, Live Radio, Full Surah Downloads Offline"
-    },
-    "islamicVideos": {
-      "name": "Iszlám Videó Könyvtár",
-      "desc": "Ellenőrzött YouTube csatornák kategorizált kor, nyelv, mező"
-    },
-    "quiz": {
-      "name": "Kvizz",
-      "desc": "5820 Kérdések Tafsir, Fiqh, Aqidah, Hadith azonnali korrekcióval"
-    },
-    "athan": {
-      "name": "Adhan Times",
-      "desc": "Öt ima a városodban, riadó és Adhan hang ima időben"
-    },
-    "noor": {
-      "name": "Noor al- Huda - Oktatási tanterv",
-      "desc": "18 Szekció: Tanterv & Salaf figurák, leckék, Seerah, Próféták, Nevek, Dhikr, Kvizzek & Certificates, Kids Corner"
-    },
-    "noorApp": {
-      "name": "Noor portál - App",
-      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zakat, Cards - Works Offline"
-    },
-    "quizBank": {
-      "name": "Kvizzek és tanúsítványok",
-      "desc": "Három kérdéstípus, heti kihívás, befejező bizonyítványok"
-    },
-    "noorapp": {
-      "name": "Noor Gateway - App",
-      "desc": "Mushaf, adhkar, ima, rádió, zakat és kártyák - offline működik"
-    },
-    "quizbank": {
-      "name": "Kvizzek és tanúsítványok",
-      "desc": "Kérdésbank három típusból, heti kihívás, és a vászonra rajzolt kitöltési igazolások"
-    },
-    "groupkhatma": {
-      "name": "Khatmah csoport",
-      "desc": "Részletek osztása a résztvevők között, a pálya fejlődése és elhivatottsága"
-    },
-    "cardmaker": {
-      "name": "Dua Card Maker",
-      "desc": "Bármely verset, hadith vagy dhikr letölthető, megosztható képkártyává alakít"
-    },
-    "quranfull": {
-      "name": "A Szent Korán.",
-      "desc": "Teljes Mushaf - surahs, alkatrészek, keresés, idézés, fordítás és tafsir"
-    },
-    "dailysystem": {
-      "name": "Muslim Life System",
-      "desc": "A napod imához kötött - ima, dhikr és Koran minden ima időben"
-    },
-    "adhkar": {
-      "name": "Átfogó adhkar",
-      "desc": "12 rész: reggel, este, alvás, ima után, wudu, szorít és több"
-    },
-    "dhikrkit": {
-      "name": "Dhikr noor",
-      "desc": "Adhkar, du 'as és hadiths egy helyen, a számláló tasbeeh és a megosztható link"
-    },
-    "mushaf": {
-      "name": "My Mushaf",
-      "desc": "Nyomon követni a teljes Korán memorizáció"
-    },
-    "hadithcol": {
-      "name": "A Noble Hadith",
-      "desc": "Választások a Hat Könyv, dokumentált narrátor és fokozat"
-    },
-    "arbaeen": {
-      "name": "Al- Arba 'in al- Nawawi",
-      "desc": "42 fej rövid magyarázattal"
-    },
-    "kidsadab": {
-      "name": "Adab mesék gyerekeknek",
-      "desc": "Hét rövid történet a jó erkölcsökről"
-    },
-    "gtasbeeh": {
-      "name": "Tasbeeh csoport",
-      "desc": "Külön pult minden egyes személy számára az összejövetelen"
-    },
-    "noorcompanion": {
-      "name": "Zajos Társ",
-      "desc": "A nyugodt hit emlékeztető beállítása: intervallum, tartalom típusa és nyugodt mód"
-    },
-    "visiting": {
-      "name": "Látogatás & Kondolencia Etiquette",
-      "desc": "Látogatás a betegek, részvétet és gratulálok"
-    },
-    "voiceazkar": {
-      "name": "Rögzítse Adhkar",
-      "desc": "Egy személyes hangfelvevő, míg emlékszel Allahra."
-    },
-    "prayertimes": {
-      "name": "Ima Times",
-      "desc": "Fajr Isha, visszaszámlálás, több számítási módszer és iskolák"
-    },
-    "sitesdir": {
-      "name": "Islamic Sites Directory",
-      "desc": "18 referencia-helyszín az egyes helyszínek szakaszainak magyarázatával"
-    },
-    "libfatwa": {
-      "name": "Fatwas",
-      "desc": "Dokumentált fatwas osztályozott istentisztelet, tranzakciók, fiqh és etikett"
-    },
-    "libtafsir": {
-      "name": "Tafsir al- Muyassar",
-      "desc": "Tafsir of everse of the Koran with its meaning - 114 surahs"
-    },
-    "libsiraj": {
-      "name": "Al- Siraj fi Bayan Ghareeb al- Quran",
-      "desc": "Ritka Quranic szavak tartalma - 6111 szó 114 Surahban, verses szövegekkel és szókereséssel"
-    },
-    "libhisn": {
-      "name": "His al- muzulmán",
-      "desc": "Reggel, este, alvás és étel adhkar - 132 fejezet audio"
-    },
-    "libkhutbah": {
-      "name": "Khutbahs",
-      "desc": "Khutbahs és tanulságok aqeedah, tisztítás és etika"
-    },
-    "libtarikh": {
-      "name": "Iszlám történelem",
-      "desc": "Események a Próféta Hidzsrájától az Oszmán állam végéig"
-    },
-    "islamicvideos": {
-      "name": "Iszlám Videó Könyvtár",
-      "desc": "Tanulj, figyelj és élvezz - dokumentált YouTube csatornák életkor, nyelv és terület szerint osztályozva"
-    },
-    "libquiz": {
-      "name": "Kvizz",
-      "desc": "5820 kérdés tafsir, fiqh, aqeedah és hadith, azonnali korrekcióval"
-    },
-    "b0": {
-      "name": "- Igen.",
-      "desc": "Hangfelvétel - saját fájl a Drive-on"
-    },
-    "b1": {
-      "name": "- Igen.",
-      "desc": "Ibn Kathir - saját fájl a Drive-on"
-    },
-    "b2": {
-      "name": "- Hé, hé, hé!",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b3": {
-      "name": "- Igen.",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b4": {
-      "name": "*",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b5": {
-      "name": "*",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b6": {
-      "name": "*",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b7": {
-      "name": "- Igen.",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b8": {
-      "name": "- Igen.",
-      "desc": "Safi al- Rahman al- Mubarakpuri - saját fájl a Drive-on"
-    },
-    "b9": {
-      "name": "*",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b10": {
-      "name": "- Igen.",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b11": {
-      "name": "100)}",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b12": {
-      "name": "- Igen.",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b13": {
-      "name": "- * - * * * * * * * * * * * *",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b14": {
-      "name": "*",
-      "desc": "Abd al- Karim Zaydan - saját fájl a Drive-on"
-    },
-    "b15": {
-      "name": "- Igen.",
-      "desc": "Az útmutató a megértés és a visszatükröződés a Korán - a saját fájl"
-    },
-    "b16": {
-      "name": "*",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b17": {
-      "name": "- Igen.",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b18": {
-      "name": "- Igen.",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b19": {
-      "name": "- Igen.",
-      "desc": "Dr. Mustafa Mahmoud - saját fájl a Drive-ról"
-    },
-    "b20": {
-      "name": "- Igen.",
-      "desc": "Saját fájl a Drive-ról"
-    },
-    "b21": {
-      "name": "- Igen.",
-      "desc": "Megváltoztatták a történelem menetét - a saját fájlodat a Drive-on"
-    },
     "${escapeHtml(bab.title)}": [
       "${escapeHtml(bab.title)}",
       "${escapeHtml(bab.title)}"
@@ -402,6 +20,388 @@
       "'+title+'",
       "'+title+'"
     ],
+    "actions": {
+      "calculate": "Számítás",
+      "continue": "Folytatás",
+      "download": "Letöltés",
+      "export": "Exportálás",
+      "import": "[hu] Import",
+      "open": "Megnyitás",
+      "print": "Nyomtatás",
+      "reset": "Újra",
+      "save": "Mentés",
+      "share": "Megosztás",
+      "start": "Kezdés",
+      "use": "Felhasználás"
+    },
+    "addNote": "Megjegyzés hozzáadása",
+    "addToFavorites": "Hozzáadás a kedvencekhez",
+    "adhkar": {
+      "desc": "12 rész: reggel, este, alvás, ima után, wudu, szorít és több",
+      "name": "Átfogó adhkar"
+    },
+    "anbiya": {
+      "desc": "25 Próféták történeteikkel és leckéikkel",
+      "name": "Próféták történetei"
+    },
+    "arbaeen": {
+      "desc": "42 fej rövid magyarázattal",
+      "name": "Al- Arba 'in al- Nawawi"
+    },
+    "asma": {
+      "desc": "A 99 Nevek Értelemmel",
+      "name": "Allah neve"
+    },
+    "athan": {
+      "desc": "Öt ima a városodban, riadó és Adhan hang ima időben",
+      "name": "[hu] Adhan Times"
+    },
+    "b0": {
+      "desc": "Hangfelvétel - saját fájl a Drive-on",
+      "name": "- Igen."
+    },
+    "b1": {
+      "desc": "Ibn Kathir - saját fájl a Drive-on",
+      "name": "- Igen."
+    },
+    "b10": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- Igen."
+    },
+    "b11": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "100)}"
+    },
+    "b12": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- Igen."
+    },
+    "b13": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- * - * * * * * * * * * * * *"
+    },
+    "b14": {
+      "desc": "Abd al- Karim Zaydan - saját fájl a Drive-on",
+      "name": "*"
+    },
+    "b15": {
+      "desc": "Az útmutató a megértés és a visszatükröződés a Korán - a saját fájl",
+      "name": "- Igen."
+    },
+    "b16": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "*"
+    },
+    "b17": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- Igen."
+    },
+    "b18": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- Igen."
+    },
+    "b19": {
+      "desc": "Dr. Mustafa Mahmoud - saját fájl a Drive-ról",
+      "name": "- Igen."
+    },
+    "b2": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- Hé, hé, hé!"
+    },
+    "b20": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- Igen."
+    },
+    "b21": {
+      "desc": "Megváltoztatták a történelem menetét - a saját fájlodat a Drive-on",
+      "name": "- Igen."
+    },
+    "b3": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- Igen."
+    },
+    "b4": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "*"
+    },
+    "b5": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "*"
+    },
+    "b6": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "*"
+    },
+    "b7": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "- Igen."
+    },
+    "b8": {
+      "desc": "Safi al- Rahman al- Mubarakpuri - saját fájl a Drive-on",
+      "name": "- Igen."
+    },
+    "b9": {
+      "desc": "Saját fájl a Drive-ról",
+      "name": "*"
+    },
+    "cardMaker": {
+      "desc": "Bármely Verse, Hadith vagy Dhikr alakítása megosztható képkártyává",
+      "name": "Dawah kártya készítő"
+    },
+    "cardmaker": {
+      "desc": "Bármely verset, hadith vagy dhikr letölthető, megosztható képkártyává alakít",
+      "name": "[hu] Dua Card Maker"
+    },
+    "categories": {
+      "calc": "Számológépek",
+      "dhikr": "[hu] Dhikr",
+      "learn": "Tanulás",
+      "quran": "Koran",
+      "stories": "Történetek",
+      "utils": "Közművek"
+    },
+    "dailysystem": {
+      "desc": "A napod imához kötött - ima, dhikr és Koran minden ima időben",
+      "name": "[hu] Muslim Life System"
+    },
+    "defaultSort": "Alapértelmezés",
+    "dhikrkit": {
+      "desc": "Adhkar, du 'as és hadiths egy helyen, a számláló tasbeeh és a megosztható link",
+      "name": "Dhikr noor"
+    },
+    "favorites": "Kedvencek",
+    "groupKhatma": {
+      "desc": "Részletek elosztása a résztvevők között és a pálya befejezése",
+      "name": "Khatma csoport"
+    },
+    "groupkhatma": {
+      "desc": "Részletek osztása a résztvevők között, a pálya fejlődése és elhivatottsága",
+      "name": "Khatmah csoport"
+    },
+    "gtasbeeh": {
+      "desc": "Külön pult minden egyes személy számára az összejövetelen",
+      "name": "Tasbeeh csoport"
+    },
+    "hadithcol": {
+      "desc": "Választások a Hat Könyv, dokumentált narrátor és fokozat",
+      "name": "A Noble Hadith"
+    },
+    "hajj": {
+      "desc": "Rituális lépések és gyakorlati tippek",
+      "name": "Hajj & Umrah útmutató"
+    },
+    "hijri": {
+      "desc": "Hijri ↔ Gregorian Conversion, Események és ajánlott böjt",
+      "name": "Hidzsri naptár"
+    },
+    "ibadat": {
+      "desc": "Wudu, imakötelezettségek & Sunnahs, böjt, és Zakat",
+      "name": "Imádati útmutató"
+    },
+    "islamicVideos": {
+      "desc": "Ellenőrzött YouTube csatornák kategorizált kor, nyelv, mező",
+      "name": "Iszlám Videó Könyvtár"
+    },
+    "islamicvideos": {
+      "desc": "Tanulj, figyelj és élvezz - dokumentált YouTube csatornák életkor, nyelv és terület szerint osztályozva",
+      "name": "Iszlám Videó Könyvtár"
+    },
+    "kidsAdab": {
+      "desc": "Hét rövid történet a gyönyörű etikáról",
+      "name": "Gyermek-modoros történetek"
+    },
+    "kidsadab": {
+      "desc": "Hét rövid történet a jó erkölcsökről",
+      "name": "Adab mesék gyerekeknek"
+    },
+    "libfatwa": {
+      "desc": "Dokumentált fatwas osztályozott istentisztelet, tranzakciók, fiqh és etikett",
+      "name": "[hu] Fatwas"
+    },
+    "libhisn": {
+      "desc": "Reggel, este, alvás és étel adhkar - 132 fejezet audio",
+      "name": "His al- muzulmán"
+    },
+    "libkhutbah": {
+      "desc": "Khutbahs és tanulságok aqeedah, tisztítás és etika",
+      "name": "[hu] Khutbahs"
+    },
+    "libquiz": {
+      "desc": "5820 kérdés tafsir, fiqh, aqeedah és hadith, azonnali korrekcióval",
+      "name": "Kvizz"
+    },
+    "libsiraj": {
+      "desc": "Ritka Quranic szavak tartalma - 6111 szó 114 Surahban, verses szövegekkel és szókereséssel",
+      "name": "Al- Siraj fi Bayan Ghareeb al- Quran"
+    },
+    "libtafsir": {
+      "desc": "Tafsir of everse of the Koran with its meaning - 114 surahs",
+      "name": "Tafsir al- Muyassar"
+    },
+    "libtarikh": {
+      "desc": "Események a Próféta Hidzsrájától az Oszmán állam végéig",
+      "name": "Iszlám történelem"
+    },
+    "mawarith": {
+      "brothers": "Testvérek.",
+      "calculate": "Számítás",
+      "daughters": "Lányok",
+      "desc": "Herir Shares in Common Cases",
+      "details": "Részletek",
+      "estate": "Tulajdoni érték",
+      "father": "Apám.",
+      "grandfather": "Nagyapa!",
+      "grandmother": "Nagymama",
+      "maternalUncles": "Anyai nagybácsik",
+      "mother": "Anya!",
+      "name": "Öröklési számológép",
+      "paternalUncles": "Apai nagybácsik",
+      "shares": "Részvények",
+      "sisters": "Nővérek",
+      "sons": "Fiak",
+      "wives": "Feleség"
+    },
+    "munasabat": {
+      "desc": "Utazás, Betegség, Vészhelyzet, Otthon, Étel",
+      "name": "Alkalmi Dhikr"
+    },
+    "mushaf": {
+      "desc": "Nyomon követni a teljes Korán memorizáció",
+      "name": "[hu] My Mushaf"
+    },
+    "mustajab": {
+      "desc": "Times When Dua is Answered, és Khatm Dua",
+      "name": "Válaszolt ima Times"
+    },
+    "noor": {
+      "desc": "18 Szekció: Tanterv & Salaf figurák, leckék, Seerah, Próféták, Nevek, Dhikr, Kvizzek & Certificates, Kids Corner",
+      "name": "Noor al- Huda - Oktatási tanterv"
+    },
+    "noorApp": {
+      "desc": "Mushaf, Dhikr, Prayer Times, Radio, Zakat, Cards - Works Offline",
+      "name": "Noor portál - App"
+    },
+    "noorCompanion": {
+      "desc": "Gyengéd Faith emlékeztető Beállítása",
+      "name": "Zajos Társ"
+    },
+    "noorapp": {
+      "desc": "Mushaf, adhkar, ima, rádió, zakat és kártyák - offline működik",
+      "name": "Noor Gateway - App"
+    },
+    "noorcompanion": {
+      "desc": "A nyugodt hit emlékeztető beállítása: intervallum, tartalom típusa és nyugodt mód",
+      "name": "Zajos Társ"
+    },
+    "notes": "Megjegyzések",
+    "prayerTimes": {
+      "desc": "Fajr Isha, Countdown, Többszörös számítási módszerek és Madhabs",
+      "name": "Ima Times"
+    },
+    "prayertimes": {
+      "desc": "Fajr Isha, visszaszámlálás, több számítási módszer és iskolák",
+      "name": "Ima Times"
+    },
+    "qada": {
+      "desc": "Rekord Kihagyott napok és a pálya Make Them Up",
+      "name": "Kihagyott Apák nyomkövető"
+    },
+    "qibla": {
+      "accuracy": "Pontosság",
+      "angle": "Szögek",
+      "calibrate": "Kalibrát",
+      "compass": "[hu] Compass",
+      "desc": "Qibla Angle az Ön elhelyezkedéséből, Élő Compass Javító Mágneses Észak deviáció",
+      "direction": "Irány",
+      "liveCompass": "Élő átjáró",
+      "name": "Qibla irány"
+    },
+    "quiz": {
+      "desc": "5820 Kérdések Tafsir, Fiqh, Aqidah, Hadith azonnali korrekcióval",
+      "name": "Kvizz"
+    },
+    "quizBank": {
+      "desc": "Három kérdéstípus, heti kihívás, befejező bizonyítványok",
+      "name": "Kvizzek és tanúsítványok"
+    },
+    "quizbank": {
+      "desc": "Kérdésbank három típusból, heti kihívás, és a vászonra rajzolt kitöltési igazolások",
+      "name": "Kvizzek és tanúsítványok"
+    },
+    "quranfull": {
+      "desc": "Teljes Mushaf - surahs, alkatrészek, keresés, idézés, fordítás és tafsir",
+      "name": "A Szent Korán."
+    },
+    "ramadan": {
+      "desc": "[hu] Daily Dua and Tasks, Last Ten Nights and Eid",
+      "name": "Ramadan naptár"
+    },
+    "recentlyUsed": "Nemrég használt",
+    "reciters": {
+      "desc": "158 Reciters with their surahs, Live Radio, Full Surah Downloads Offline",
+      "name": "[hu] Reciters, Recitation & Radio"
+    },
+    "removeFromFavorites": "Eltávolítás a kedvencekből",
+    "salah": {
+      "desc": "Step- by- Step Guide gyerekeknek és új muszlimoknak",
+      "name": "Tanulj meg imádkozni"
+    },
+    "seerah": {
+      "desc": "A Próféta életének időpontja",
+      "name": "Prófétaéletrajz"
+    },
+    "sitesDir": {
+      "desc": "18 Referenciaoldal magyarázattal",
+      "name": "[hu] Islamic Sites Directory"
+    },
+    "sitesdir": {
+      "desc": "18 referencia-helyszín az egyes helyszínek szakaszainak magyarázatával",
+      "name": "[hu] Islamic Sites Directory"
+    },
+    "subtitle": "Jogi kalkulátorok, napi eszközök és oktatási erőforrások",
+    "tadabbur": {
+      "desc": "Írd meg gondolataidat a Quranic versekre",
+      "name": "[hu] Tadabbur Journal"
+    },
+    "tasbeeh": {
+      "desc": "Külön számláló minden egyes személy gyűjtése",
+      "name": "Tasbih csoport"
+    },
+    "title": "Szerszámok és számológépek",
+    "visiting": {
+      "desc": "Látogatás a betegek, részvétet és gratulálok",
+      "name": "Látogatás & Kondolencia Etiquette"
+    },
+    "voiceAzkar": {
+      "desc": "Személyes Recorder a hangod emlékeztető Allah",
+      "name": "Hangotok rögzítése Dhikr-rel"
+    },
+    "voiceazkar": {
+      "desc": "Egy személyes hangfelvevő, míg emlékszel Allahra.",
+      "name": "Rögzítse Adhkar"
+    },
+    "wird": {
+      "desc": "Pálya Your Daily Quran Pages",
+      "name": "Napi Quran olvasó nyomkövető"
+    },
+    "zakat": {
+      "amountPerPerson": "Összeg személyenként",
+      "calculate": "Számítás",
+      "cash": "Készpénz",
+      "debtsOwe": "Duts You Owe",
+      "debtsOwed": "Dedts Owed to You",
+      "desc": "A Zakat és a Nisab automatikus kiszámítása",
+      "fitr": "Zakat al- Fitr",
+      "gold": "Arany és ezüst",
+      "goldPrice": "Aranyár grammonként (21K)",
+      "name": "Zakat kalkulátor",
+      "nisab": "[hu] Nisab",
+      "persons": "Személyek száma",
+      "result": "Eredmény",
+      "total": "Összesen",
+      "trade": "Kereskedelmi áruk",
+      "zakatDue": "[hu] Zakat Due"
+    },
     "آداب الزيارة والعيادة": [
       "آداب الزيارة والعيادة",
       "آداب الزيارة والعيادة"

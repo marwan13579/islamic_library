@@ -527,7 +527,7 @@
   var CSS = [
     ".noor-root{position:fixed;inset-inline:0;bottom:calc(env(safe-area-inset-bottom,0px) + 76px);",
     "z-index:130;display:flex;justify-content:center;padding-inline:12px;pointer-events:none}",
-    ".noor-card{pointer-events:none;width:100%;max-width:400px;background:var(--card,#fffaf0);",
+    ".noor-card{direction:rtl;text-align:right;pointer-events:none;width:100%;max-width:400px;background:var(--card,#fffaf0);",
     "color:var(--ink,#13322c);border:1px solid var(--line,rgba(19,50,44,.14));",
     "border-inline-start:3px solid var(--gold,#9c7420);border-radius:14px;padding:14px 16px;",
     "box-shadow:0 8px 28px rgba(0,0,0,.18);font-family:Cairo,system-ui,sans-serif;font-size:.92rem;",
@@ -563,7 +563,7 @@
     ".noor-list li{display:flex;align-items:flex-start;gap:8px;font-size:.86rem}",
     ".noor-list input{margin-top:5px;accent-color:var(--gold,#9c7420);width:16px;height:16px;flex:none}",
     ".noor-list label{cursor:pointer}",
-    ".noor-gear{position:fixed;inset-inline-end:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);",
+    ".noor-gear{position:fixed;inset-inline-end:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 78px);",
     "z-index:129;width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:1.1rem;",
     "background:var(--card,#fffaf0);color:var(--ink,#13322c);",
     "border:1px solid var(--line,rgba(19,50,44,.14));box-shadow:0 3px 12px rgba(0,0,0,.16)}",

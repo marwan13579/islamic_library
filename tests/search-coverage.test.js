@@ -58,7 +58,7 @@ test("☑ البحث: المصادر تُسجَّل مركزيًا لا في ا�
   // النافذة نفسها تستدعيه، فالصفحة التي لا تستدعيه تجد المصادر عند فتحها.
   const modal = read("src/components/search-modal.js");
   assert.match(modal, /import \{[^}]*registerDataSources[^}]*\} from "\.\.\/lib\/search-content\.js"/, "النافذة لا ترفع التسجيل");
-  assert.match(modal, /await registerDataSources\(\)\.catch/, "البحث لا ينتظر المصادر");
+  assert.match(modal, /await registerDataSources\(\)\.catch/, "البحث لا ينتظر اكتمال المصادر");
 });
 
 test("☑ البحث: كل مصدر يُعطي نتيجةً ذات عنوان ورابط لكلمة مفتاحه", async () => {

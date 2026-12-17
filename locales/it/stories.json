@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "it",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Storie islamiche",
-    "subtitle": "Storie di Profeti, Biografia Profetica, e Bambini",
-    "categories": {
-      "anbiya": "Storie dei Profeti",
-      "seerah": "Biografia profetica",
-      "kids": "Storie per bambini",
-      "sahaba": "Storie dei compagni",
-      "tabiin": "Storie di Tabi",
-      "scholars": "Storie di Scholars"
-    },
     "anbiya": {
-      "title": "Storie dei Profeti",
+      "audio": "Ascolta.",
       "count": "25 Profeti",
+      "hadithRef": "Hadith Riferimento",
+      "illustration": "Illustrazioni",
+      "lesson": "Lezione",
       "list": [
         "Adam.",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Maometto ا الله عليه وسلم"
       ],
-      "story": "Storia",
-      "lesson": "Lezione",
-      "references": "Referenze",
+      "noImages": "Nessuna deposizione dei profeti dal rispetto",
       "quranRef": "Quran Riferimento",
-      "hadithRef": "Hadith Riferimento",
-      "read": "Read Story",
-      "audio": "Ascolta.",
-      "illustration": "Illustrazioni",
-      "noImages": "Nessuna deposizione dei profeti dal rispetto"
+      "read": "[it] Read Story",
+      "references": "Referenze",
+      "story": "Storia",
+      "title": "Storie dei Profeti"
     },
-    "seerah": {
-      "title": "Biografia profetica",
-      "timeline": "Timeline",
-      "periods": {
-        "beforeProphecy": "Prima della profezia",
-        "meccan": "Meccanismo",
-        "medinan": "Medina",
-        "afterDeath": "Dopo la morte"
-      },
-      "events": "Eventi",
-      "year": "Anno",
-      "age": "Età",
-      "location": "Location",
-      "significance": "Significato",
-      "relatedEvents": "Eventi correlati",
-      "map": "Mappa",
-      "battles": "Battaglia",
-      "treaties": "Trattati",
-      "miracle": "Miracoli",
-      "family": "Famiglia",
-      "companions": "Compagni"
+    "categories": {
+      "anbiya": "Storie dei Profeti",
+      "kids": "Storie per bambini",
+      "sahaba": "Storie dei compagni",
+      "scholars": "Storie di Scholars",
+      "seerah": "Biografia profetica",
+      "tabiin": "Storie di Tabi"
     },
     "kids": {
-      "title": "Storie per bambini",
-      "age": "Età appropriata",
-      "values": "Valori imparati",
-      "questions": "Discussioni",
       "activities": "Attività",
-      "moral": "Moral",
-      "readToChild": "Leggi il tuo bambino",
+      "age": "Età appropriata",
       "audio": "Ascoltate.",
-      "print": "Stampa"
+      "moral": "[it] Moral",
+      "print": "Stampa",
+      "questions": "Discussioni",
+      "readToChild": "Leggi il tuo bambino",
+      "title": "Storie per bambini",
+      "values": "Valori imparati"
     },
     "reading": {
-      "title": "Lettura",
-      "progress": "Progressi",
-      "chapter": "Capitolo",
-      "timeLeft": "Tempo a sinistra",
       "bookmark": "Segnalibro",
+      "chapter": "Capitolo",
       "continue": "Continua",
       "finish": "Finitura",
+      "progress": "Progressi",
       "rate": "Tasso di storia",
-      "share": "Condividi"
-    }
-  },
-  "_meta": {
-    "language": "it",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "share": "Condividi",
+      "timeLeft": "Tempo a sinistra",
+      "title": "Lettura"
+    },
+    "seerah": {
+      "age": "Età",
+      "battles": "Battaglia",
+      "companions": "Compagni",
+      "events": "Eventi",
+      "family": "Famiglia",
+      "location": "[it] Location",
+      "map": "Mappa",
+      "miracle": "Miracoli",
+      "periods": {
+        "afterDeath": "Dopo la morte",
+        "beforeProphecy": "Prima della profezia",
+        "meccan": "Meccanismo",
+        "medinan": "Medina"
+      },
+      "relatedEvents": "Eventi correlati",
+      "significance": "Significato",
+      "timeline": "[it] Timeline",
+      "title": "Biografia profetica",
+      "treaties": "Trattati",
+      "year": "Anno"
+    },
+    "subtitle": "Storie di Profeti, Biografia Profetica, e Bambini",
+    "title": "Storie islamiche"
   }
 }

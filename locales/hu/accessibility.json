@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "hu",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Hozzáférhetőség",
-    "subtitle": "Lehetőségek, hogy a honlap könnyebb használni mindenki számára",
-    "language": {
-      "title": "- Nyelv",
-      "desc": "Válassza ki az interfész nyelvét"
+    "accessibilityMode": {
+      "desc": "Minden akadálymentesítés engedélyezése",
+      "disabled": "Letiltva",
+      "enabled": "Engedélyezve",
+      "title": "Az akadálymentesítés módja"
+    },
+    "captions": {
+      "desc": "Támogató feliratok audio / video tartalomhoz",
+      "enabled": "Engedélyezve",
+      "languages": "Címzett nyelvek",
+      "title": "- Captions & Transcripts",
+      "transcripts": "Teljes átiratok"
+    },
+    "colorBlind": {
+      "achromatopsia": "Akromatopszia (B / W)",
+      "desc": "Színvak biztonságos színrendszerek",
+      "deuteranopia": "Deuteranopia (zöld)",
+      "protanopia": "Protanópia (piros)",
+      "title": "A színezett vakok támogatása",
+      "tritanopia": "Tritanopia (kék)"
+    },
+    "contrast": {
+      "desc": "Színkontrasztanyagok",
+      "modes": {
+        "high": "Magas",
+        "inverted": "Fordítva",
+        "maximum": "Maximális",
+        "normal": "Normál"
+      },
+      "title": "Az Európai Unió Hivatalos Lapja"
+    },
+    "dyslexia": {
+      "desc": "Betűtípusok és eszközök diszlexiához",
+      "font": "Dyslexia Betűtípus",
+      "highlight": "Vonalkiemelés",
+      "ruler": "[hu] Reading Ruler",
+      "spacing": "Fokozott űrtartalom",
+      "title": "Dyslexia támogatás"
     },
     "fontSize": {
-      "title": "A betűméret",
       "desc": "A betűméret beállítása",
       "levels": {
-        "normal": "Normál",
-        "large": "Nagy",
         "extraLarge": "Extra nagy",
-        "huge": "Hatalmas"
-      }
+        "huge": "Hatalmas",
+        "large": "Nagy",
+        "normal": "Normál"
+      },
+      "title": "A betűméret"
     },
-    "lineHeight": {
-      "title": "A vonal magassága",
-      "desc": "A vonalak közötti távolság",
-      "levels": {
-        "normal": "Normál",
-        "relaxed": "Relaxált",
-        "loose": "Laza"
-      }
+    "keyboardNavigation": {
+      "desc": "A billentyűzet minden elemének elérhetővé tétele",
+      "focusOrder": "Logikai fókuszrend",
+      "focusVisible": "Látható fókusz",
+      "noKeyboardTraps": "Nincs billentyűzet Csapdák",
+      "tabIndex": "táblázat",
+      "title": "Keyboard Navigáció"
+    },
+    "keyboardShortcuts": {
+      "desc": "Rövidítések megtekintése és tanulása",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: A betűtípus csökkentése",
+        "increaseFont": "Ctrl + +: betűtípus növelése",
+        "openLanguage": "Alt + L: Nyitott nyelvek",
+        "openSettings": "Alt + S: Beállítások megnyitása",
+        "resetFont": "Ctrl + 0: Betűtípus újraindítása",
+        "skipToContent": "Alt + 1: Ugrás a tartalomra",
+        "skipToNav": "Alt + 2: Ugrás a navigációra",
+        "skipToSearch": "Alt + 3: Ugrás a kereséshez",
+        "toggleContrast": "Alt + C: kontraszt bekapcsolása",
+        "toggleMenu": "Alt + M: Menü bekapcsolása",
+        "toggleMotion": "Alt + R: A mozgás csökkentése",
+        "toggleSimple": "Alt + P: Egyszerű mód bekapcsolása",
+        "toggleTheme": "Alt + T: Toggle téma"
+      },
+      "showHelp": "A Súgó megjelenítése",
+      "title": "Keyboard rövidítések"
+    },
+    "language": {
+      "desc": "Válassza ki az interfész nyelvét",
+      "title": "- Nyelv"
     },
     "letterSpacing": {
-      "title": "A levél küldése",
       "desc": "A betűk közötti távolság",
       "levels": {
         "normal": "Normál",
         "wide": "Széles",
         "wider": "Szélesebb"
-      }
+      },
+      "title": "A levél küldése"
     },
-    "contrast": {
-      "title": "Az Európai Unió Hivatalos Lapja",
-      "desc": "Színkontrasztanyagok",
-      "modes": {
+    "lineHeight": {
+      "desc": "A vonalak közötti távolság",
+      "levels": {
+        "loose": "Laza",
         "normal": "Normál",
-        "high": "Magas",
-        "maximum": "Maximális",
-        "inverted": "Fordítva"
-      }
-    },
-    "accessibilityMode": {
-      "title": "Az akadálymentesítés módja",
-      "desc": "Minden akadálymentesítés engedélyezése",
-      "enabled": "Engedélyezve",
-      "disabled": "Letiltva"
-    },
-    "reduceMotion": {
-      "title": "A mozgástér csökkentése",
-      "desc": "Nem alapvető animációk leállítása",
-      "respectSystem": "A rendszer beállítása"
-    },
-    "readingMode": {
-      "title": "- Reading mode",
-      "desc": "Optimalizált betűtípusok és színek a kiterjesztett olvasáshoz",
-      "sepia": "Sepia (papír)",
-      "dark": "Sötét",
-      "light": "Fény"
-    },
-    "simpleMode": {
-      "title": "Egyszerű mód",
-      "desc": "Egyszerűsített interfész kevesebb figyelemeltereléssel"
-    },
-    "keyboardShortcuts": {
-      "title": "Keyboard rövidítések",
-      "desc": "Rövidítések megtekintése és tanulása",
-      "showHelp": "A Súgó megjelenítése",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Ugrás a tartalomra",
-        "skipToNav": "Alt + 2: Ugrás a navigációra",
-        "skipToSearch": "Alt + 3: Ugrás a kereséshez",
-        "toggleMenu": "Alt + M: Menü bekapcsolása",
-        "toggleTheme": "Alt + T: Toggle téma",
-        "openSettings": "Alt + S: Beállítások megnyitása",
-        "openLanguage": "Alt + L: Nyitott nyelvek",
-        "increaseFont": "Ctrl + +: betűtípus növelése",
-        "decreaseFont": "Ctrl + -: A betűtípus csökkentése",
-        "resetFont": "Ctrl + 0: Betűtípus újraindítása",
-        "toggleContrast": "Alt + C: kontraszt bekapcsolása",
-        "toggleMotion": "Alt + R: A mozgás csökkentése",
-        "toggleSimple": "Alt + P: Egyszerű mód bekapcsolása"
-      }
-    },
-    "screenReader": {
-      "title": "A képernyőolvasó támogatása",
-      "desc": "Az NVDA, JAWS, VoiceOver, TalkBack kompatibilitás javítása",
-      "announcements": "Állapotbejelentések",
-      "liveRegions": "Élő régiók",
-      "labels": "Címkék",
-      "descriptions": "Leírások"
-    },
-    "keyboardNavigation": {
-      "title": "Keyboard Navigáció",
-      "desc": "A billentyűzet minden elemének elérhetővé tétele",
-      "focusVisible": "Látható fókusz",
-      "focusOrder": "Logikai fókuszrend",
-      "noKeyboardTraps": "Nincs billentyűzet Csapdák",
-      "tabIndex": "táblázat"
-    },
-    "captions": {
-      "title": "- Captions & Transcripts",
-      "desc": "Támogató feliratok audio / video tartalomhoz",
-      "enabled": "Engedélyezve",
-      "languages": "Címzett nyelvek",
-      "transcripts": "Teljes átiratok"
-    },
-    "colorBlind": {
-      "title": "A színezett vakok támogatása",
-      "desc": "Színvak biztonságos színrendszerek",
-      "protanopia": "Protanópia (piros)",
-      "deuteranopia": "Deuteranopia (zöld)",
-      "tritanopia": "Tritanopia (kék)",
-      "achromatopsia": "Akromatopszia (B / W)"
-    },
-    "dyslexia": {
-      "title": "Dyslexia támogatás",
-      "desc": "Betűtípusok és eszközök diszlexiához",
-      "font": "Dyslexia Betűtípus",
-      "ruler": "Reading Ruler",
-      "spacing": "Fokozott űrtartalom",
-      "highlight": "Vonalkiemelés"
+        "relaxed": "Relaxált"
+      },
+      "title": "A vonal magassága"
     },
     "persistence": {
-      "title": "- Mentési preferenciák",
-      "desc": "A hozzáférés helyi beállításainak mentése",
       "autoSave": "Automatikus mentés",
-      "sync": "Szinkronizálás"
+      "desc": "A hozzáférés helyi beállításainak mentése",
+      "sync": "Szinkronizálás",
+      "title": "- Mentési preferenciák"
+    },
+    "readingMode": {
+      "dark": "Sötét",
+      "desc": "Optimalizált betűtípusok és színek a kiterjesztett olvasáshoz",
+      "light": "Fény",
+      "sepia": "Sepia (papír)",
+      "title": "- Reading mode"
+    },
+    "reduceMotion": {
+      "desc": "Nem alapvető animációk leállítása",
+      "respectSystem": "A rendszer beállítása",
+      "title": "A mozgástér csökkentése"
     },
     "reset": {
-      "title": "Az újraindítás",
-      "desc": "Az összes akadálymentési beállítás alapértelmezésbe állítása",
+      "button": "Újra",
       "confirm": "A visszaállítás megerősítése",
-      "button": "Újra"
-    }
-  },
-  "_meta": {
-    "language": "hu",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Az összes akadálymentési beállítás alapértelmezésbe állítása",
+      "title": "Az újraindítás"
+    },
+    "screenReader": {
+      "announcements": "Állapotbejelentések",
+      "desc": "Az NVDA, JAWS, VoiceOver, TalkBack kompatibilitás javítása",
+      "descriptions": "Leírások",
+      "labels": "Címkék",
+      "liveRegions": "Élő régiók",
+      "title": "A képernyőolvasó támogatása"
+    },
+    "simpleMode": {
+      "desc": "Egyszerűsített interfész kevesebb figyelemeltereléssel",
+      "title": "Egyszerű mód"
+    },
+    "subtitle": "Lehetőségek, hogy a honlap könnyebb használni mindenki számára",
+    "title": "Hozzáférhetőség"
   }
 }

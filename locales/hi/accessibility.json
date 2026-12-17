@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "hi",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "सुलभता",
-    "subtitle": "हर किसी के लिए साइट को आसान बनाने के विकल्प",
-    "language": {
-      "title": "The language of a language.",
-      "desc": "इंटरफ़ेस भाषा चुनें"
+    "accessibilityMode": {
+      "desc": "सभी पहुंच सुविधाओं को सक्षम करें",
+      "disabled": "विकलांग",
+      "enabled": "सक्षम",
+      "title": "A mode of Accessibility"
+    },
+    "captions": {
+      "desc": "ऑडियो / वीडियो सामग्री के लिए समर्थन कैप्शन",
+      "enabled": "सक्षम",
+      "languages": "कैप्शन भाषा",
+      "title": "A scent of captions.",
+      "transcripts": "पूर्ण ट्रांसक्रिप्ट"
+    },
+    "colorBlind": {
+      "achromatopsia": "[hi] Achromatopsia (B/W)",
+      "desc": "रंग-ब्लाइंड सुरक्षित रंग योजनाएं",
+      "deuteranopia": "[hi] Deuteranopia (Green)",
+      "protanopia": "[hi] Protanopia (Red)",
+      "title": "रंग ब्लाइंड समर्थन",
+      "tritanopia": "[hi] Tritanopia (Blue)"
+    },
+    "contrast": {
+      "desc": "रंग विपरीत मोड",
+      "modes": {
+        "high": "उच्च",
+        "inverted": "उल्टे",
+        "maximum": "अधिकतम",
+        "normal": "सामान्य"
+      },
+      "title": "A contrast."
+    },
+    "dyslexia": {
+      "desc": "डिस्लेक्सिया के लिए फ़ॉन्ट्स और उपकरण",
+      "font": "डिस्लेक्सिया फ़ॉन्ट",
+      "highlight": "लाइन हाइलाइट",
+      "ruler": "पढ़ना शासक",
+      "spacing": "बढ़ी हुई रिक्ति",
+      "title": "The support of Dyslexia"
     },
     "fontSize": {
-      "title": "To make a font-size.",
       "desc": "फ़ॉन्ट आकार समायोजित करें",
       "levels": {
-        "normal": "सामान्य",
-        "large": "बड़ा",
         "extraLarge": "अतिरिक्त बड़ा",
-        "huge": "विशाल"
-      }
+        "huge": "विशाल",
+        "large": "बड़ा",
+        "normal": "सामान्य"
+      },
+      "title": "To make a font-size."
     },
-    "lineHeight": {
-      "title": "The line of the top of the line.",
-      "desc": "रेखाओं के बीच",
-      "levels": {
-        "normal": "सामान्य",
-        "relaxed": "आराम",
-        "loose": "लूज"
-      }
+    "keyboardNavigation": {
+      "desc": "सभी तत्वों को सुलभ बनाना",
+      "focusOrder": "लॉजिकल फोकस ऑर्डर",
+      "focusVisible": "दृश्यमान फोकस",
+      "noKeyboardTraps": "कोई कुंजीपटल जाल",
+      "tabIndex": "टैब इंडेक्स",
+      "title": "कीबोर्ड नेविगेशन"
+    },
+    "keyboardShortcuts": {
+      "desc": "शॉर्टकट देखें और जानें",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: फ़ॉन्ट घटाना",
+        "increaseFont": "Ctrl +: फ़ॉन्ट बढ़ाएं",
+        "openLanguage": "Alt + L: Open Languages",
+        "openSettings": "Alt + S: Open सेटिंग्स",
+        "resetFont": "Ctrl + 0: 0 रीसेट फ़ॉन्ट",
+        "skipToContent": "Alt + 1: सामग्री पर जाएं",
+        "skipToNav": "Alt + 2: नेविगेशन पर जाएं",
+        "skipToSearch": "Alt + 3: खोज पर जाएं",
+        "toggleContrast": "Alt + C: Toggle विपरीत",
+        "toggleMenu": "Alt + M: Toggle मेनू",
+        "toggleMotion": "Alt + R: Toggle गति को कम",
+        "toggleSimple": "Alt + P: टॉगल सरल मोड",
+        "toggleTheme": "Alt + T: Toggle थीम"
+      },
+      "showHelp": "मदद दिखाएँ",
+      "title": "कीबोर्ड शॉर्टकट"
+    },
+    "language": {
+      "desc": "इंटरफ़ेस भाषा चुनें",
+      "title": "The language of a language."
     },
     "letterSpacing": {
-      "title": "To make a letter Spacing.",
       "desc": "अक्षरों के बीच अंतरिक्ष",
       "levels": {
         "normal": "सामान्य",
         "wide": "चौड़ा",
         "wider": "व्यापक"
-      }
+      },
+      "title": "To make a letter Spacing."
     },
-    "contrast": {
-      "title": "A contrast.",
-      "desc": "रंग विपरीत मोड",
-      "modes": {
+    "lineHeight": {
+      "desc": "रेखाओं के बीच",
+      "levels": {
+        "loose": "लूज",
         "normal": "सामान्य",
-        "high": "उच्च",
-        "maximum": "अधिकतम",
-        "inverted": "उल्टे"
-      }
-    },
-    "accessibilityMode": {
-      "title": "A mode of Accessibility",
-      "desc": "सभी पहुंच सुविधाओं को सक्षम करें",
-      "enabled": "सक्षम",
-      "disabled": "विकलांग"
-    },
-    "reduceMotion": {
-      "title": "The speed of the motion.",
-      "desc": "गैर आवश्यक एनिमेशन रोकें",
-      "respectSystem": "सिस्टम सेटिंग"
-    },
-    "readingMode": {
-      "title": "To reading mode.",
-      "desc": "विस्तारित पढ़ने के लिए अनुकूलित फ़ॉन्ट और रंग",
-      "sepia": "सेप्टिया (पेपर)",
-      "dark": "अंधेरा",
-      "light": "प्रकाश"
-    },
-    "simpleMode": {
-      "title": "To make a simple mode.",
-      "desc": "कम विचलन के साथ सरलीकृत इंटरफ़ेस"
-    },
-    "keyboardShortcuts": {
-      "title": "कीबोर्ड शॉर्टकट",
-      "desc": "शॉर्टकट देखें और जानें",
-      "showHelp": "मदद दिखाएँ",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: सामग्री पर जाएं",
-        "skipToNav": "Alt + 2: नेविगेशन पर जाएं",
-        "skipToSearch": "Alt + 3: खोज पर जाएं",
-        "toggleMenu": "Alt + M: Toggle मेनू",
-        "toggleTheme": "Alt + T: Toggle थीम",
-        "openSettings": "Alt + S: Open सेटिंग्स",
-        "openLanguage": "Alt + L: Open Languages",
-        "increaseFont": "Ctrl +: फ़ॉन्ट बढ़ाएं",
-        "decreaseFont": "Ctrl + -: फ़ॉन्ट घटाना",
-        "resetFont": "Ctrl + 0: 0 रीसेट फ़ॉन्ट",
-        "toggleContrast": "Alt + C: Toggle विपरीत",
-        "toggleMotion": "Alt + R: Toggle गति को कम",
-        "toggleSimple": "Alt + P: टॉगल सरल मोड"
-      }
-    },
-    "screenReader": {
-      "title": "A device for a computer program.",
-      "desc": "NVDA, JAWS, VoiceOver, Talkback के साथ संगतता में सुधार",
-      "announcements": "स्थिति घोषणा",
-      "liveRegions": "लाइव क्षेत्र",
-      "labels": "लेबल",
-      "descriptions": "विवरण"
-    },
-    "keyboardNavigation": {
-      "title": "कीबोर्ड नेविगेशन",
-      "desc": "सभी तत्वों को सुलभ बनाना",
-      "focusVisible": "दृश्यमान फोकस",
-      "focusOrder": "लॉजिकल फोकस ऑर्डर",
-      "noKeyboardTraps": "कोई कुंजीपटल जाल",
-      "tabIndex": "टैब इंडेक्स"
-    },
-    "captions": {
-      "title": "A scent of captions.",
-      "desc": "ऑडियो / वीडियो सामग्री के लिए समर्थन कैप्शन",
-      "enabled": "सक्षम",
-      "languages": "कैप्शन भाषा",
-      "transcripts": "पूर्ण ट्रांसक्रिप्ट"
-    },
-    "colorBlind": {
-      "title": "रंग ब्लाइंड समर्थन",
-      "desc": "रंग-ब्लाइंड सुरक्षित रंग योजनाएं",
-      "protanopia": "Protanopia (Red)",
-      "deuteranopia": "Deuteranopia (Green)",
-      "tritanopia": "Tritanopia (Blue)",
-      "achromatopsia": "Achromatopsia (B/W)"
-    },
-    "dyslexia": {
-      "title": "The support of Dyslexia",
-      "desc": "डिस्लेक्सिया के लिए फ़ॉन्ट्स और उपकरण",
-      "font": "डिस्लेक्सिया फ़ॉन्ट",
-      "ruler": "पढ़ना शासक",
-      "spacing": "बढ़ी हुई रिक्ति",
-      "highlight": "लाइन हाइलाइट"
+        "relaxed": "आराम"
+      },
+      "title": "The line of the top of the line."
     },
     "persistence": {
-      "title": "Preference",
-      "desc": "स्थानीय रूप से एक्सेसिबिलिटी सेटिंग सहेजें",
       "autoSave": "ऑटो सेव",
-      "sync": "Across उपकरण सिंक"
+      "desc": "स्थानीय रूप से एक्सेसिबिलिटी सेटिंग सहेजें",
+      "sync": "Across उपकरण सिंक",
+      "title": "Preference"
+    },
+    "readingMode": {
+      "dark": "अंधेरा",
+      "desc": "विस्तारित पढ़ने के लिए अनुकूलित फ़ॉन्ट और रंग",
+      "light": "प्रकाश",
+      "sepia": "सेप्टिया (पेपर)",
+      "title": "To reading mode."
+    },
+    "reduceMotion": {
+      "desc": "गैर आवश्यक एनिमेशन रोकें",
+      "respectSystem": "सिस्टम सेटिंग",
+      "title": "The speed of the motion."
     },
     "reset": {
-      "title": "A set of a set of a set.",
-      "desc": "डिफ़ॉल्ट के लिए सभी एक्सेसिबिलिटी सेटिंग्स को रीसेट करें",
+      "button": "रीसेट करें",
       "confirm": "रीसेट की पुष्टि करें",
-      "button": "रीसेट करें"
-    }
-  },
-  "_meta": {
-    "language": "hi",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "डिफ़ॉल्ट के लिए सभी एक्सेसिबिलिटी सेटिंग्स को रीसेट करें",
+      "title": "A set of a set of a set."
+    },
+    "screenReader": {
+      "announcements": "स्थिति घोषणा",
+      "desc": "NVDA, JAWS, VoiceOver, Talkback के साथ संगतता में सुधार",
+      "descriptions": "विवरण",
+      "labels": "लेबल",
+      "liveRegions": "लाइव क्षेत्र",
+      "title": "A device for a computer program."
+    },
+    "simpleMode": {
+      "desc": "कम विचलन के साथ सरलीकृत इंटरफ़ेस",
+      "title": "To make a simple mode."
+    },
+    "subtitle": "हर किसी के लिए साइट को आसान बनाने के विकल्प",
+    "title": "सुलभता"
   }
 }

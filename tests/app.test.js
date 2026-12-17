@@ -38,6 +38,26 @@ test("all twelve tabs render without unescaped markup", async () => {
   }
 });
 
+test("home quick actions have real destinations and no empty navigation", async () => {
+  const tabs = await load("app/tabs.js");
+  const html = tabs.homeTab();
+  assert.doesNotMatch(html, /data-goto=""/);
+  assert.doesNotMatch(html, /onclick=/);
+  for (const href of [
+    "../../24-ibadat.html",
+    "../../src/site/noor.html#sections",
+    "../../8-qasas-anbiya.html",
+    "../../22-qibla.html",
+    "../../13-kids-adab.html",
+    "../../41-quiz.html",
+  ]) {
+    assert.ok(html.includes(href), `وجهة سريعة مفقودة: ${href}`);
+  }
+  const encyclopedia = tabs.encyclopediaTab();
+  assert.doesNotMatch(encyclopedia, /href="\.\.\/(?!\.)/);
+  assert.match(encyclopedia, /href="\.\.\/\.\.\/30-quran-full\.html"/);
+});
+
 test("zakat calculator panel honours the four real tabs", async () => {
   const tabs = await load("app/tabs.js");
   for (const kind of ["money", "gold", "stocks", "livestock"]) {

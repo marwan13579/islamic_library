@@ -14,7 +14,7 @@
  * ملاحظة: عند كل نشر ارفع CACHE_VERSION ليتخلّص المستخدم من الكاش القديم.
  */
 
-const CACHE_VERSION = "islamic-library-v46";
+const CACHE_VERSION = "islamic-library-v47";
 const CACHE = CACHE_VERSION;
 
 /**
@@ -112,6 +112,11 @@ const SHELL = [
    "./src/lib/api.js", "./src/lib/share.js", "./src/lib/b64.js", "./src/lib/idb.js",
    "./src/lib/content-relationships.js", "./src/lib/favorites-manager.js", "./src/lib/magnetic.js",
   "./src/lib/pwa.js",
+  "./src/lib/brand.js",
+  "./src/lib/shared-config.js",
+  "./src/lib/deep-links.js",
+  "./src/lib/share-integration.js",
+  "./src/lib/sync.js",
   "./src/lib/auto-notify.js",
   "./src/components/theme.js", "./src/components/modal.js", "./src/components/toast.js",
   "./src/components/blocks.js", "./src/components/certificate.js", "./src/components/quiz.js",

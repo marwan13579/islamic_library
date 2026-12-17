@@ -474,6 +474,16 @@ function tryInitLanguageSelector() {
   window.languageSelector = new LanguageSelector({
     i18n: window.__i18n
   });
+
+  // مفرّق مركزي موثوق: حتى إن لم تُحمّل حلقة الأزرار الخاصة بالمكوّن بعد
+  // إعادة بناء القائمة، يظلّ اختيار اللغة يعمل من زرّ ذي data-lang.
+  langMenu.addEventListener('click', (event) => {
+    const option = event.target.closest?.('[data-lang]');
+    if (!option) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    window.__i18n?.setLocale?.(option.getAttribute('data-lang'));
+  }, true);
   return true;
 }
 

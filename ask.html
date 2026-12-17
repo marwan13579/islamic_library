@@ -1245,10 +1245,6 @@
       diagContent.innerHTML = `<p style="color:red">تعذر تحميل بيانات التشخيص: ${escapeHtml(err.message)}</p>`;
     }
   });
-    } catch (err) {
-      diagContent.innerHTML = `<p style="color:red">تعذر تحميل بيانات التشخيص.</p>`;
-    }
-  });
 
   closeDiagBtn?.addEventListener("click", () => {
     diagModal.style.display = "none";

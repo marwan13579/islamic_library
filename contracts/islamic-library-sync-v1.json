@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "contractName": "Islamic Library Shared Sync Contract",
+  "brand": { "ar": "المكتبة الإسلامية", "en": "Islamic Library", "websiteHost": "islamic-library-green.vercel.app" },
+  "syncProvider": { "standaloneApp": "firebase", "website": "local-first-export-import", "launcher": "local-first-export-import" },
+  "resolution": "last-write-wins",
+  "offlineFirst": true,
+  "authRequired": false,
+  "topLevelFields": ["schemaVersion", "deviceId", "updatedAt", "config", "favorites", "progress", "prayerTracker"],
+  "configFields": ["schemaVersion", "deviceId", "theme", "language", "prayerCity", "prayerMethod", "notificationsEnabled", "notifBefore", "azkarReminders", "adhanSound", "hijriOffset", "darkMode", "fontSize", "lastSyncAt", "updatedAt", "syncEnabled"],
+  "itemTypes": ["favorite", "bookmark", "reading_progress", "quran_reading", "quran_hifz", "quran_ward", "adhkar", "reminder", "prayer_tracker", "radio", "reciter", "book", "article", "academy"],
+  "allowedContentTypes": ["quran", "hadith", "tafsir", "adhkar", "dua", "book", "article", "lesson", "radio", "reciter", "academy", "family", "kids"],
+  "deepLinkSchemes": ["islamiclibrary", "https"],
+  "deprecatedNames": ["سكينة", "نور الهدى", "بوابة النور"],
+  "validation": { "schemaVersionMustBe": 1, "textLimit": 100000, "progressRange": [0, 100], "timestampsInMilliseconds": true, "secretsForbiddenInPayload": true }
+}

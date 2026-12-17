@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "fi",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Esteettömyys",
-    "subtitle": "Mahdollisuudet tehdä sivustosta helpompi käyttää kaikille",
-    "language": {
-      "title": "Kieli",
-      "desc": "Valitse käyttöliittymän kieli"
+    "accessibilityMode": {
+      "desc": "Käytä kaikkia esteettömyysominaisuuksia",
+      "disabled": "Ei käytössä",
+      "enabled": "Käytössä",
+      "title": "Esteettömyystila"
+    },
+    "captions": {
+      "desc": "Tukitekstit ääni-/videosisällölle",
+      "enabled": "Käytössä",
+      "languages": "Kuvatekstikielet",
+      "title": "Tekstitekstit ja transkriptit",
+      "transcripts": "Täydet transkriptit"
+    },
+    "colorBlind": {
+      "achromatopsia": "Akromatopsia (B/W)",
+      "desc": "Värisokea turvallinen väri kaaviot",
+      "deuteranopia": "Deuteranopia (vihreä)",
+      "protanopia": "Protanopia (punainen)",
+      "title": "Värisokea tuki",
+      "tritanopia": "Tritanopia (sininen)"
+    },
+    "contrast": {
+      "desc": "Värin kontrastitilat",
+      "modes": {
+        "high": "Korkea",
+        "inverted": "Käännetty",
+        "maximum": "Enintään",
+        "normal": "Normaali"
+      },
+      "title": "Kontrasti"
+    },
+    "dyslexia": {
+      "desc": "Fontit ja työkalut lukihäiriöihin",
+      "font": "Dyslexia-kirjasin",
+      "highlight": "Linjan korostus",
+      "ruler": "Lukeminen",
+      "spacing": "Parannettu välilyönti",
+      "title": "Dysleksia-tuki"
     },
     "fontSize": {
-      "title": "Kirjasinkoko",
       "desc": "Säädä kirjasinkokoa",
       "levels": {
-        "normal": "Normaali",
-        "large": "Suuri",
         "extraLarge": "Erittäin suuri",
-        "huge": "Valtava"
-      }
+        "huge": "Valtava",
+        "large": "Suuri",
+        "normal": "Normaali"
+      },
+      "title": "Kirjasinkoko"
     },
-    "lineHeight": {
-      "title": "Linjan korkeus",
-      "desc": "Viivojen välinen tila",
-      "levels": {
-        "normal": "Normaali",
-        "relaxed": "Rentoudu.",
-        "loose": "Irrota"
-      }
+    "keyboardNavigation": {
+      "desc": "Tehkää kaikista elementeistä helppokäyttöisiä",
+      "focusOrder": "Looginen tarkennusjärjestys",
+      "focusVisible": "Näkyvä painopiste",
+      "noKeyboardTraps": "Ei näppäimistöjä",
+      "tabIndex": "Välilehtihakemisto",
+      "title": "Näppäimistön navigointi"
+    },
+    "keyboardShortcuts": {
+      "desc": "Näytä ja opi pikanäppäimiä",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: Pienennä kirjasinta",
+        "increaseFont": "Ctrl + +: Lisää kirjasinta",
+        "openLanguage": "Alt + L: Avoimet kielet",
+        "openSettings": "Alt + S: Avaa asetukset",
+        "resetFont": "Ctrl + 0: Nollaa kirjasin",
+        "skipToContent": "Alt + 1: Siirry sisältöön",
+        "skipToNav": "Alt + 2: Siirry navigointiin",
+        "skipToSearch": "Alt + 3: Ohita haku",
+        "toggleContrast": "Alt + C: Vaihda kontrastia",
+        "toggleMenu": "Alt + M: Vaihda valikkoa",
+        "toggleMotion": "[fi] Alt + R: Toggle reduce motion",
+        "toggleSimple": "Alt + P: Vaihda yksinkertainen tila",
+        "toggleTheme": "Alt + T: Vaihda teema"
+      },
+      "showHelp": "Näytä ohje",
+      "title": "Näppäimistön pikanäppäimet"
+    },
+    "language": {
+      "desc": "Valitse käyttöliittymän kieli",
+      "title": "Kieli"
     },
     "letterSpacing": {
-      "title": "🔠 Letter Spacing",
       "desc": "Kirjainten väli",
       "levels": {
         "normal": "Normaali",
         "wide": "Laaja",
         "wider": "Laajempi"
-      }
+      },
+      "title": "[fi] 🔠 Letter Spacing"
     },
-    "contrast": {
-      "title": "Kontrasti",
-      "desc": "Värin kontrastitilat",
-      "modes": {
+    "lineHeight": {
+      "desc": "Viivojen välinen tila",
+      "levels": {
+        "loose": "Irrota",
         "normal": "Normaali",
-        "high": "Korkea",
-        "maximum": "Enintään",
-        "inverted": "Käännetty"
-      }
-    },
-    "accessibilityMode": {
-      "title": "Esteettömyystila",
-      "desc": "Käytä kaikkia esteettömyysominaisuuksia",
-      "enabled": "Käytössä",
-      "disabled": "Ei käytössä"
-    },
-    "reduceMotion": {
-      "title": "- Vähennä esitystä",
-      "desc": "Lopeta epäolennaiset animaatiot",
-      "respectSystem": "Kunnioittava järjestelmäasetus"
-    },
-    "readingMode": {
-      "title": "Lukutila",
-      "desc": "Optimoidut kirjasimet ja värit laajennettuun lukemiseen",
-      "sepia": "Sepia (Paperi)",
-      "dark": "Tumma",
-      "light": "Valo"
-    },
-    "simpleMode": {
-      "title": "Yksinkertainen tila",
-      "desc": "Yksinkertaistettu käyttöliittymä, jossa on vähemmän häiriötekijöitä"
-    },
-    "keyboardShortcuts": {
-      "title": "Näppäimistön pikanäppäimet",
-      "desc": "Näytä ja opi pikanäppäimiä",
-      "showHelp": "Näytä ohje",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Siirry sisältöön",
-        "skipToNav": "Alt + 2: Siirry navigointiin",
-        "skipToSearch": "Alt + 3: Ohita haku",
-        "toggleMenu": "Alt + M: Vaihda valikkoa",
-        "toggleTheme": "Alt + T: Vaihda teema",
-        "openSettings": "Alt + S: Avaa asetukset",
-        "openLanguage": "Alt + L: Avoimet kielet",
-        "increaseFont": "Ctrl + +: Lisää kirjasinta",
-        "decreaseFont": "Ctrl + -: Pienennä kirjasinta",
-        "resetFont": "Ctrl + 0: Nollaa kirjasin",
-        "toggleContrast": "Alt + C: Vaihda kontrastia",
-        "toggleMotion": "Alt + R: Toggle reduce motion",
-        "toggleSimple": "Alt + P: Vaihda yksinkertainen tila"
-      }
-    },
-    "screenReader": {
-      "title": "Näytönlukijatuki",
-      "desc": "Yhteensopivuuden parantaminen NVDA:n, JAWS:n, VoiceOverin, TalkBackin kanssa",
-      "announcements": "Tilailmoitukset",
-      "liveRegions": "Elävät alueet",
-      "labels": "Merkit",
-      "descriptions": "Kuvaus"
-    },
-    "keyboardNavigation": {
-      "title": "Näppäimistön navigointi",
-      "desc": "Tehkää kaikista elementeistä helppokäyttöisiä",
-      "focusVisible": "Näkyvä painopiste",
-      "focusOrder": "Looginen tarkennusjärjestys",
-      "noKeyboardTraps": "Ei näppäimistöjä",
-      "tabIndex": "Välilehtihakemisto"
-    },
-    "captions": {
-      "title": "Tekstitekstit ja transkriptit",
-      "desc": "Tukitekstit ääni-/videosisällölle",
-      "enabled": "Käytössä",
-      "languages": "Kuvatekstikielet",
-      "transcripts": "Täydet transkriptit"
-    },
-    "colorBlind": {
-      "title": "Värisokea tuki",
-      "desc": "Värisokea turvallinen väri kaaviot",
-      "protanopia": "Protanopia (punainen)",
-      "deuteranopia": "Deuteranopia (vihreä)",
-      "tritanopia": "Tritanopia (sininen)",
-      "achromatopsia": "Akromatopsia (B/W)"
-    },
-    "dyslexia": {
-      "title": "Dysleksia-tuki",
-      "desc": "Fontit ja työkalut lukihäiriöihin",
-      "font": "Dyslexia-kirjasin",
-      "ruler": "Lukeminen",
-      "spacing": "Parannettu välilyönti",
-      "highlight": "Linjan korostus"
+        "relaxed": "Rentoudu."
+      },
+      "title": "Linjan korkeus"
     },
     "persistence": {
-      "title": "Tallenna asetukset",
-      "desc": "Tallenna esteettömyysasetukset paikallisesti",
       "autoSave": "Automaattinen tallennus",
-      "sync": "Synkronoi laitteet"
+      "desc": "Tallenna esteettömyysasetukset paikallisesti",
+      "sync": "Synkronoi laitteet",
+      "title": "Tallenna asetukset"
+    },
+    "readingMode": {
+      "dark": "Tumma",
+      "desc": "Optimoidut kirjasimet ja värit laajennettuun lukemiseen",
+      "light": "Valo",
+      "sepia": "Sepia (Paperi)",
+      "title": "Lukutila"
+    },
+    "reduceMotion": {
+      "desc": "Lopeta epäolennaiset animaatiot",
+      "respectSystem": "Kunnioittava järjestelmäasetus",
+      "title": "- Vähennä esitystä"
     },
     "reset": {
-      "title": "Nollaa",
-      "desc": "Nollaa kaikki esteettömyysasetukset oletusarvoihin",
+      "button": "Nollaa",
       "confirm": "Vahvista Palautus",
-      "button": "Nollaa"
-    }
-  },
-  "_meta": {
-    "language": "fi",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Nollaa kaikki esteettömyysasetukset oletusarvoihin",
+      "title": "Nollaa"
+    },
+    "screenReader": {
+      "announcements": "Tilailmoitukset",
+      "desc": "Yhteensopivuuden parantaminen NVDA:n, JAWS:n, VoiceOverin, TalkBackin kanssa",
+      "descriptions": "Kuvaus",
+      "labels": "Merkit",
+      "liveRegions": "Elävät alueet",
+      "title": "Näytönlukijatuki"
+    },
+    "simpleMode": {
+      "desc": "Yksinkertaistettu käyttöliittymä, jossa on vähemmän häiriötekijöitä",
+      "title": "Yksinkertainen tila"
+    },
+    "subtitle": "Mahdollisuudet tehdä sivustosta helpompi käyttää kaikille",
+    "title": "Esteettömyys"
   }
 }

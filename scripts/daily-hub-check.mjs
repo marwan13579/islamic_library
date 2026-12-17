@@ -342,9 +342,9 @@ async function skipIntro(page) {
 
   // الإنجليزية: النافذة المفتوحة تتبع لغة الفهرس.
   await page.evaluate(() => {
-    document.querySelector('#langMenu button:nth-child(2)')?.click();
+    document.querySelector('#langMenu button[data-lang="en"]')?.click();
   });
-  await page.waitForTimeout(200);
+  await page.waitForTimeout(1000);
   const english = await page.evaluate(() => {
     const titles = Object.values(window.SiteIntro.STR.en.steps).map((step) => step.title);
     const title = document.getElementById("itTitle")?.textContent?.trim() || "";

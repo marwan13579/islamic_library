@@ -331,7 +331,7 @@ html.rtl .accpanel{right:auto;left:14px}
   </svg>
   <h1 id="siteTitle">المكتبة الإسلامية</h1>
   <div class="install-top">
-    <a class="sortbtn" id="installBtn" type="button" download="sakina-launcher.apk" href="sakina-launcher.apk">📲 تثبيت التطبيق</a>
+    <button class="sortbtn" id="installBtn" type="button">📲 تثبيت التطبيق</button>
   </div>
   <p id="siteSubtitle">كل الأدوات في مكان واحد — أذكار، قرآن، تعليم، قصص، وحاسبات شرعية. صدقة جارية تنتشر.</p>
   <input class="search" id="search" type="search" placeholder="ماذا تبحث عنه أو ماذا تحتاج؟" aria-label="البحث الشامل في الموقع">
@@ -910,12 +910,7 @@ function renderCatsNav(){
 document.getElementById("search").addEventListener("input", async e => {
   const q = e.target.value.trim();
   if (typeof openSearchModal === "function") {
-    await openSearchModal();
-    const input = document.getElementById("searchModalInput");
-    if (input) {
-      input.value = q;
-      input.dispatchEvent(new Event("input"));
-    }
+    await openSearchModal(q);
   }
 });
 document.getElementById("search").addEventListener("focus", () => {
@@ -1160,29 +1155,30 @@ import("./src/lib/auto-notify.js")
     e.preventDefault();
     installPrompt = e;
   });
-  btn.addEventListener("click", function(){
+  btn.addEventListener("click", function(e){
     if(installPrompt){
+      e.preventDefault();
       installPrompt.prompt();
-      installPrompt.userChoice.then(function(choice){
+      installPrompt.userChoice.then(function(){
         installPrompt = null;
+        btn.hidden = true;
       });
       return;
     }
-    var toast = document.getElementById("installToast");
-    if(!toast){
-      var div = document.createElement("div");
-      div.id = "installToast";
-      div.style.cssText = "position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:rgba(13,50,44,.92);color:#fff;padding:12px 20px;border-radius:12px;font-family:Cairo,sans-serif;font-size:.85rem;z-index:9999;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.3)";
-      div.style.direction = "rtl";
-      div.innerHTML = isIOS
-        ? t("installToastIOS")
-        : t("installToast");
-      document.body.appendChild(div);
-      toast = div;
+    e.preventDefault();
+    var isAndroidChrome = /android/i.test(navigator.userAgent) && /chrome\//i.test(navigator.userAgent);
+    var apk = "./sakina-launcher.apk";
+    if(isAndroidChrome){
+      // اربط الموقع بالتطبيق الأصلي: افتحه إن كان مثبّتًا، وإلا حمِّل ملفه
+      location.href = "intent://com.sakina.launcher.MainActivity#Intent;package=com.sakina.launcher;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;S.browser_fallback_url=" + encodeURIComponent(location.origin + apk) + ";end";
+      return;
     }
-    toast.style.opacity = "1";
-    clearTimeout(toast._hide);
-    toast._hide = setTimeout(function(){ toast.style.opacity = "0"; }, 4500);
+    var link = document.createElement("a");
+    link.href = apk;
+    link.download = "sakina-launcher.apk";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   });
 })();
 </script>

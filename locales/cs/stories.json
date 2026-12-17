@@ -1,18 +1,16 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "cs",
+    "status": "needs_translation"
+  },
   "stories": {
-    "title": "Islámské příběhy",
-    "subtitle": "Prorocké příběhy, prorocká biografie a Dětské manýry",
-    "categories": {
-      "anbiya": "Příběhy proroků",
-      "seerah": "Prorocká biografie",
-      "kids": "Dětské příběhy",
-      "sahaba": "Příběhy o společnících",
-      "tabiin": "Příběhy Tabi 'in",
-      "scholars": "Příběhy učenců"
-    },
     "anbiya": {
-      "title": "Příběhy proroků",
+      "audio": "Poslouchej.",
       "count": "25 Proroků",
+      "hadithRef": "Odkaz na Hadith",
+      "illustration": "Ilustrace",
+      "lesson": "Lekce",
       "list": [
         "Adame.",
         "Idris",
@@ -40,64 +38,66 @@
         "Isa",
         "Muhammad Ibrahim"
       ],
-      "story": "Příběh",
-      "lesson": "Lekce",
-      "references": "Odkazy",
+      "noImages": "Žádné potlačování proroků z úcty",
       "quranRef": "Odkaz na Korán",
-      "hadithRef": "Odkaz na Hadith",
       "read": "Přečtěte si příběh",
-      "audio": "Poslouchej.",
-      "illustration": "Ilustrace",
-      "noImages": "Žádné potlačování proroků z úcty"
+      "references": "Odkazy",
+      "story": "Příběh",
+      "title": "Příběhy proroků"
     },
-    "seerah": {
-      "title": "Prorocká biografie",
-      "timeline": "Časová osa",
-      "periods": {
-        "beforeProphecy": "Před Proroctvím",
-        "meccan": "Mekan",
-        "medinan": "Medinan",
-        "afterDeath": "Po smrti"
-      },
-      "events": "Události",
-      "year": "Rok",
-      "age": "Věk",
-      "location": "Umístění",
-      "significance": "Význam",
-      "relatedEvents": "Související události",
-      "map": "Mapa",
-      "battles": "Bitvy",
-      "treaties": "Smlouvy",
-      "miracle": "Zázraky",
-      "family": "Rodina",
-      "companions": "Společníci"
+    "categories": {
+      "anbiya": "Příběhy proroků",
+      "kids": "Dětské příběhy",
+      "sahaba": "Příběhy o společnících",
+      "scholars": "Příběhy učenců",
+      "seerah": "Prorocká biografie",
+      "tabiin": "Příběhy Tabi 'in"
     },
     "kids": {
-      "title": "Dětské manýry",
-      "age": "Vhodný věk",
-      "values": "Učené hodnoty",
-      "questions": "Diskuse",
       "activities": "Činnosti",
-      "moral": "Morální",
-      "readToChild": "Přečtěte si Vaše dítě",
+      "age": "Vhodný věk",
       "audio": "Poslouchejte spolu.",
-      "print": "Tisk"
+      "moral": "Morální",
+      "print": "Tisk",
+      "questions": "Diskuse",
+      "readToChild": "Přečtěte si Vaše dítě",
+      "title": "Dětské manýry",
+      "values": "Učené hodnoty"
     },
     "reading": {
-      "title": "Čtení",
-      "progress": "Pokrok",
-      "chapter": "Kapitola",
-      "timeLeft": "Čas vlevo",
       "bookmark": "Záložka",
+      "chapter": "Kapitola",
       "continue": "Pokračovat",
       "finish": "Dokončit",
+      "progress": "Pokrok",
       "rate": "Hodnotit příběh",
-      "share": "Sdílet"
-    }
-  },
-  "_meta": {
-    "language": "cs",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "share": "Sdílet",
+      "timeLeft": "Čas vlevo",
+      "title": "Čtení"
+    },
+    "seerah": {
+      "age": "Věk",
+      "battles": "Bitvy",
+      "companions": "Společníci",
+      "events": "Události",
+      "family": "Rodina",
+      "location": "Umístění",
+      "map": "Mapa",
+      "miracle": "Zázraky",
+      "periods": {
+        "afterDeath": "Po smrti",
+        "beforeProphecy": "Před Proroctvím",
+        "meccan": "Mekan",
+        "medinan": "[cs] Medinan"
+      },
+      "relatedEvents": "Související události",
+      "significance": "Význam",
+      "timeline": "Časová osa",
+      "title": "Prorocká biografie",
+      "treaties": "Smlouvy",
+      "year": "Rok"
+    },
+    "subtitle": "Prorocké příběhy, prorocká biografie a Dětské manýry",
+    "title": "Islámské příběhy"
   }
 }

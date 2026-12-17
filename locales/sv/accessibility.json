@@ -1,146 +1,146 @@
 {
+  "_meta": {
+    "baseLanguage": "en",
+    "language": "sv",
+    "status": "needs_translation"
+  },
   "accessibility": {
-    "title": "Tillgänglighet",
-    "subtitle": "Alternativ för att göra webbplatsen lättare att använda för alla",
-    "language": {
-      "title": "Språk",
-      "desc": "Välj gränssnittsspråk"
-    },
-    "fontSize": {
-      "title": "Font Size",
-      "desc": "Justera teckenstorlek",
-      "levels": {
-        "normal": "Normal",
-        "large": "Stor",
-        "extraLarge": "Extra stor",
-        "huge": "Stor"
-      }
-    },
-    "lineHeight": {
-      "title": "Linjehöjd",
-      "desc": "Utrymme mellan linjer",
-      "levels": {
-        "normal": "Normal",
-        "relaxed": "Avslappnad",
-        "loose": "Lösa"
-      }
-    },
-    "letterSpacing": {
-      "title": "Letter Spacing",
-      "desc": "Utrymme mellan brev",
-      "levels": {
-        "normal": "Normal",
-        "wide": "bred",
-        "wider": "Wider"
-      }
-    },
-    "contrast": {
-      "title": "Kontrast",
-      "desc": "Färgkontrastlägen",
-      "modes": {
-        "normal": "Normal",
-        "high": "Hög",
-        "maximum": "Maximum",
-        "inverted": "Inverterad"
-      }
-    },
     "accessibilityMode": {
-      "title": "Tillgänglighetsläge",
       "desc": "Aktivera alla tillgänglighetsfunktioner",
-      "enabled": "Enabled",
-      "disabled": "Inaktiverad"
-    },
-    "reduceMotion": {
-      "title": "Reduce Motion",
-      "desc": "Sluta icke-väsentliga animationer",
-      "respectSystem": "Respektsysteminställning"
-    },
-    "readingMode": {
-      "title": "Läsa läge",
-      "desc": "Optimerade teckensnitt och färger för utökad läsning",
-      "sepia": "Sepia (papper)",
-      "dark": "Mörk",
-      "light": "Ljus ljus"
-    },
-    "simpleMode": {
-      "title": "Enkelt läge",
-      "desc": "Förenklat gränssnitt med mindre distraktion"
-    },
-    "keyboardShortcuts": {
-      "title": "Keyboard Shortcuts",
-      "desc": "Visa och lära genvägar",
-      "showHelp": "Visa hjälp",
-      "shortcuts": {
-        "skipToContent": "Alt + 1: Hoppa till innehåll",
-        "skipToNav": "Alt + 2: Hoppa till navigering",
-        "skipToSearch": "Alt + 3: Hoppa för att söka",
-        "toggleMenu": "Alt + M: Toggle meny",
-        "toggleTheme": "Alt + T: Toggle tema",
-        "openSettings": "Alt + S: Öppna inställningar",
-        "openLanguage": "Alt + L: Öppna språk",
-        "increaseFont": "Ctrl + +: Öka teckensnittet",
-        "decreaseFont": "Ctrl + -: Minska teckensnittet",
-        "resetFont": "Ctrl + 0: Återställ typsnitt",
-        "toggleContrast": "Alt + C: Växla kontrast",
-        "toggleMotion": "Alt + R: Toggle reducerar rörelsen",
-        "toggleSimple": "Alt + P: Växla enkelt läge"
-      }
-    },
-    "screenReader": {
-      "title": "Screen Reader Support",
-      "desc": "Förbättra kompatibiliteten med NVDA, JAWS, VoiceOver, TalkBack",
-      "announcements": "Statusmeddelanden",
-      "liveRegions": "Live Regions",
-      "labels": "Etiketter",
-      "descriptions": "Beskrivning"
-    },
-    "keyboardNavigation": {
-      "title": "Keyboard Navigation",
-      "desc": "Gör alla element tangentbord tillgänglig",
-      "focusVisible": "Synlig fokus",
-      "focusOrder": "Logisk fokusorder",
-      "noKeyboardTraps": "Inga tangentbordsfällor",
-      "tabIndex": "Tab Index"
+      "disabled": "Inaktiverad",
+      "enabled": "[sv] Enabled",
+      "title": "Tillgänglighetsläge"
     },
     "captions": {
-      "title": "Captions & Transcripts",
       "desc": "Stödtexter för ljud/videoinnehåll",
-      "enabled": "Enabled",
+      "enabled": "[sv] Enabled",
       "languages": "Fånga språk",
+      "title": "Captions & Transcripts",
       "transcripts": "Full transkript"
     },
     "colorBlind": {
-      "title": "Färgblindt stöd",
+      "achromatopsia": "[sv] Achromatopsia (B/W)",
       "desc": "Färgblind säkra färgscheman",
-      "protanopia": "Protanopia (Red)",
       "deuteranopia": "Deuteranopia (gröna)",
-      "tritanopia": "Tritanopia (Blå)",
-      "achromatopsia": "Achromatopsia (B/W)"
+      "protanopia": "[sv] Protanopia (Red)",
+      "title": "Färgblindt stöd",
+      "tritanopia": "Tritanopia (Blå)"
+    },
+    "contrast": {
+      "desc": "Färgkontrastlägen",
+      "modes": {
+        "high": "Hög",
+        "inverted": "Inverterad",
+        "maximum": "[sv] Maximum",
+        "normal": "[sv] Normal"
+      },
+      "title": "Kontrast"
     },
     "dyslexia": {
-      "title": "Dyslexi stöd",
       "desc": "Fonts och verktyg för dyslexi",
       "font": "Dyslexi Font",
+      "highlight": "[sv] Line Highlight",
       "ruler": "Läsa Ruler",
       "spacing": "Förbättrad spacing",
-      "highlight": "Line Highlight"
+      "title": "Dyslexi stöd"
+    },
+    "fontSize": {
+      "desc": "Justera teckenstorlek",
+      "levels": {
+        "extraLarge": "Extra stor",
+        "huge": "Stor",
+        "large": "Stor",
+        "normal": "[sv] Normal"
+      },
+      "title": "Font Size"
+    },
+    "keyboardNavigation": {
+      "desc": "Gör alla element tangentbord tillgänglig",
+      "focusOrder": "Logisk fokusorder",
+      "focusVisible": "Synlig fokus",
+      "noKeyboardTraps": "Inga tangentbordsfällor",
+      "tabIndex": "[sv] Tab Index",
+      "title": "Keyboard Navigation"
+    },
+    "keyboardShortcuts": {
+      "desc": "Visa och lära genvägar",
+      "shortcuts": {
+        "decreaseFont": "Ctrl + -: Minska teckensnittet",
+        "increaseFont": "Ctrl + +: Öka teckensnittet",
+        "openLanguage": "Alt + L: Öppna språk",
+        "openSettings": "Alt + S: Öppna inställningar",
+        "resetFont": "Ctrl + 0: Återställ typsnitt",
+        "skipToContent": "Alt + 1: Hoppa till innehåll",
+        "skipToNav": "Alt + 2: Hoppa till navigering",
+        "skipToSearch": "Alt + 3: Hoppa för att söka",
+        "toggleContrast": "Alt + C: Växla kontrast",
+        "toggleMenu": "Alt + M: Toggle meny",
+        "toggleMotion": "Alt + R: Toggle reducerar rörelsen",
+        "toggleSimple": "Alt + P: Växla enkelt läge",
+        "toggleTheme": "Alt + T: Toggle tema"
+      },
+      "showHelp": "Visa hjälp",
+      "title": "Keyboard Shortcuts"
+    },
+    "language": {
+      "desc": "Välj gränssnittsspråk",
+      "title": "Språk"
+    },
+    "letterSpacing": {
+      "desc": "Utrymme mellan brev",
+      "levels": {
+        "normal": "[sv] Normal",
+        "wide": "bred",
+        "wider": "[sv] Wider"
+      },
+      "title": "Letter Spacing"
+    },
+    "lineHeight": {
+      "desc": "Utrymme mellan linjer",
+      "levels": {
+        "loose": "Lösa",
+        "normal": "[sv] Normal",
+        "relaxed": "Avslappnad"
+      },
+      "title": "Linjehöjd"
     },
     "persistence": {
-      "title": "Spara preferenser",
-      "desc": "Spara tillgänglighetsinställningar lokalt",
       "autoSave": "Auto Spara",
-      "sync": "Synkronisera över enheter"
+      "desc": "Spara tillgänglighetsinställningar lokalt",
+      "sync": "Synkronisera över enheter",
+      "title": "Spara preferenser"
+    },
+    "readingMode": {
+      "dark": "Mörk",
+      "desc": "Optimerade teckensnitt och färger för utökad läsning",
+      "light": "Ljus ljus",
+      "sepia": "Sepia (papper)",
+      "title": "Läsa läge"
+    },
+    "reduceMotion": {
+      "desc": "Sluta icke-väsentliga animationer",
+      "respectSystem": "Respektsysteminställning",
+      "title": "Reduce Motion"
     },
     "reset": {
-      "title": "Återställ",
-      "desc": "Återställ alla tillgänglighetsinställningar till standarder",
+      "button": "Återställ",
       "confirm": "Bekräfta återställning",
-      "button": "Återställ"
-    }
-  },
-  "_meta": {
-    "language": "sv",
-    "status": "needs_translation",
-    "baseLanguage": "en"
+      "desc": "Återställ alla tillgänglighetsinställningar till standarder",
+      "title": "Återställ"
+    },
+    "screenReader": {
+      "announcements": "Statusmeddelanden",
+      "desc": "Förbättra kompatibiliteten med NVDA, JAWS, VoiceOver, TalkBack",
+      "descriptions": "Beskrivning",
+      "labels": "Etiketter",
+      "liveRegions": "[sv] Live Regions",
+      "title": "Screen Reader Support"
+    },
+    "simpleMode": {
+      "desc": "Förenklat gränssnitt med mindre distraktion",
+      "title": "Enkelt läge"
+    },
+    "subtitle": "Alternativ för att göra webbplatsen lättare att använda för alla",
+    "title": "Tillgänglighet"
   }
 }
